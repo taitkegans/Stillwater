@@ -3,23 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; frame-src https://www.google.com; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex, nofollow">
 <title>Taqueria El Arenal | Taco truck on S Stallard St, Stillwater OK</title>
 <meta name="description" content="Taqueria El Arenal is a taco truck at 520 S Stallard St in Stillwater, OK. Street tacos, birria, carnitas, quesadillas, tortas and wet burritos. Open daily 11 AM to 9 PM. Call (572) 220-1342.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Taqueria El Arenal, Stillwater OK">
 <meta property="og:description" content="Taco truck outside the Mexican grocery at 520 S Stallard St, with a lit patio. Open daily 11 AM to 9 PM.">
+<meta property="og:url" content="https://taitkegans.github.io/Stillwater/taqueria-el-arenal/">
 <meta name="theme-color" content="#10172C">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2319213B'/%3E%3Cpath d='M4 7q12 9 24 0' stroke='%23ECD9B0' stroke-width='1.5' fill='none'/%3E%3Cellipse cx='16' cy='19' rx='6' ry='8' fill='%23FFC74D'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&amp;family=Chivo:ital,wght@0,400;0,600;0,800;1,400&amp;display=swap" rel="stylesheet">
+<script src="site.js" defer></script>
+<link rel="preload" href="fonts/alfa-slab-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Restaurant",
   "name": "Taqueria El Arenal",
-  "description": "Taco truck outside a small Mexican grocery, with a lit patio and seating.",
+  "description": "Taco truck outside a small Mexican grocery, with a lit patio and seating. Street tacos, birria, carnitas, quesadillas, tortas and wet burritos.",
   "servesCuisine": "Mexican",
   "telephone": "+1-572-220-1342",
   "address": {
@@ -38,37 +40,46 @@
       "closes": "21:00"
     }
   ],
+  "sameAs": ["https://www.facebook.com/profile.php?id=61554922703574"],
   "hasMap": "https://www.google.com/maps/search/?api=1&query=Taqueria%20El%20Arenal%20520%20S%20Stallard%20St%20Stillwater%20OK%2074074"
 }
 </script>
 <style>
+@font-face{font-family:"Alfa Slab One";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/alfa-slab-one-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Chivo";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/chivo-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Chivo";font-style:italic;font-weight:400;font-display:swap;src:url(fonts/chivo-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"Chivo";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/chivo-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Chivo";font-style:normal;font-weight:800;font-display:swap;src:url(fonts/chivo-latin-800-normal.woff2) format("woff2")}
 :root{
   --night:#19213B; --deep:#10172C; --sand:#ECD9B0; --sand-dim:#B9AC8E;
-  --bulb:#FFC74D; --verde:#7DB356; --rojo:#E0553A; --wire:#4B5578; --line:#2A3355;
+  --bulb:#FFC74D; --bulb-hi:#FFD98A; --verde:#7DB356; --rojo:#E0553A; --wire:#4B5578; --line:#2A3355; --bulb-off:#323B5C;
   --slab:"Alfa Slab One", Rockwell, "Roboto Slab", Georgia, serif;
   --body:"Chivo", "Segoe UI", system-ui, sans-serif;
   --r1:4px; --r2:8px;
   --head:4rem;
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;touch-action:manipulation;-webkit-tap-highlight-color:rgba(255,199,77,.25);scroll-behavior:smooth}
-body{margin:0;background:var(--night);color:var(--sand);font:400 1.0625rem/1.55 var(--body)}
+html{color-scheme:dark;-webkit-text-size-adjust:100%;touch-action:manipulation;-webkit-tap-highlight-color:rgba(255,199,77,.25);scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--sand);font:400 1.0625rem/1.55 var(--body);overflow-wrap:break-word}
 a{color:var(--bulb)}
-a:hover{color:#FFD98A}
+a:hover{color:var(--bulb-hi)}
 :focus-visible{outline:3px solid var(--bulb);outline-offset:3px;border-radius:var(--r1)}
+main:focus{outline:none}
 h1,h2,h3{font-family:var(--slab);font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
 h2{font-size:clamp(1.75rem,5vw,2.5rem);margin-bottom:1rem}
 p{margin:0 0 1rem}
 .wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+.vh{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .skip{position:absolute;left:-999px;top:0}
 .skip:focus{left:1rem;top:1rem;background:var(--bulb);color:var(--deep);padding:.5rem 1rem;z-index:50}
 [id]{scroll-margin-top:calc(var(--head) + 1rem)}
+.i{width:1.15em;height:1.15em;flex:none}
 
 /* concept notice */
 .concept{background:var(--sand);color:var(--deep);font-size:.875rem;line-height:1.35}
 .concept .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.4rem;padding-bottom:.4rem}
 .concept p{margin:0}
-.concept button{flex:none;width:2rem;height:2rem;border:0;border-radius:var(--r1);background:transparent;color:inherit;font:400 1.4rem/1 var(--body);cursor:pointer}
+.concept button{flex:none;display:grid;place-items:center;width:2.25rem;height:2.25rem;border:0;border-radius:var(--r1);background:transparent;color:inherit;cursor:pointer}
 .concept button:hover{background:rgba(16,23,44,.1)}
 .concept button:focus-visible{outline-color:var(--deep)}
 
@@ -79,27 +90,27 @@ p{margin:0 0 1rem}
 .logo span{color:var(--bulb)}
 .logo:hover{color:var(--sand)}
 .nav{display:flex;gap:1rem}
-.nav a{color:var(--sand);text-decoration:none;font-weight:600;font-size:.95rem;padding:.4rem 0}
+.nav a{color:var(--sand);text-decoration:none;font-weight:600;font-size:.95rem;padding:.6rem 0}
 .nav a:hover{color:var(--bulb);text-decoration:underline;text-underline-offset:.25em}
 .site-head .head-call{display:none}
 
 /* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:3.25rem;padding:.8rem 1.35rem;border-radius:var(--r2);font:800 1.0625rem/1 var(--body);text-decoration:none;border:2px solid var(--bulb);transition:background-color .15s,color .15s,border-color .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:3.25rem;padding:.8rem 1.35rem;border-radius:var(--r2);font:800 1.0625rem/1 var(--body);text-decoration:none;border:2px solid var(--bulb);cursor:pointer;transition:background-color .15s,color .15s,border-color .15s}
 .btn-main{background:var(--bulb);color:var(--deep)}
-.btn-main:hover{background:#FFD98A;border-color:#FFD98A;color:var(--deep)}
+.btn-main:hover{background:var(--bulb-hi);border-color:var(--bulb-hi);color:var(--deep)}
 .btn-alt{color:var(--sand);border-color:var(--sand-dim);background:transparent}
 .btn-alt:hover{border-color:var(--sand);color:var(--sand);background:rgba(236,217,176,.08)}
-.btn svg{width:1.15em;height:1.15em;flex:none}
-.btn-sm{min-height:2.5rem;padding:.5rem .9rem;font-size:.95rem}
+.btn-sm{min-height:2.75rem;padding:.5rem .9rem;font-size:.95rem}
+.btn:active{transform:translateY(1px)}
 
 /* hero */
 .hero{padding:0 0 3.5rem;overflow:hidden}
 .lights{display:block;width:100%;height:auto;min-width:560px;margin-left:50%;transform:translateX(-50%)}
 .lights .wire{stroke:var(--wire);stroke-width:2;fill:none}
 .lights .cap{fill:#2C3556}
-.lights .b{fill:#323B5C}
+.lights .b{fill:var(--bulb-off)}
 .is-open .lights .b{fill:var(--bulb);animation:on .4s steps(2,end) both;animation-delay:calc(var(--i) * 80ms + 200ms)}
-@keyframes on{0%{fill:#323B5C}100%{fill:var(--bulb)}}
+@keyframes on{0%{fill:var(--bulb-off)}100%{fill:var(--bulb)}}
 .hero h1{font-size:clamp(2.4rem,8.5vw,4.75rem);max-width:14ch;margin-top:.5rem}
 .lede{font-size:clamp(1.125rem,2.4vw,1.3rem);max-width:40ch;margin:1.25rem 0 1.25rem}
 .status{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.125rem;margin:0 0 1.5rem}
@@ -124,6 +135,8 @@ section{padding:4rem 0}
 .salsas h3{font:800 1rem/1.3 var(--body);margin-bottom:.5rem}
 .salsas li{display:flex;align-items:center;gap:.6rem;margin:.35rem 0}
 .salsas i{width:.9rem;height:.9rem;border-radius:50%;flex:none}
+.salsas .verde{background:var(--verde)}
+.salsas .rojo{background:var(--rojo)}
 .menu{list-style:none;margin:0;padding:0;border-top:1px solid var(--wire)}
 .menu li{padding:1rem 0;border-bottom:1px solid var(--line)}
 .menu .en{display:block;font:400 clamp(1.35rem,3.4vw,1.65rem)/1.15 var(--slab)}
@@ -131,24 +144,39 @@ section{padding:4rem 0}
 
 /* location */
 .visit{display:grid;gap:2.5rem}
-.map{position:relative;aspect-ratio:3/2;border-radius:var(--r2);overflow:hidden;background:var(--deep);border:1px solid var(--line)}
-.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map{position:relative;width:100%;height:17rem;border-radius:var(--r2);overflow:hidden;background:var(--deep);border:1px solid var(--line)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;visibility:hidden}
+.map.is-loaded iframe{visibility:visible}
+.map-face{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:1rem;padding:1.5rem}
+.map-face::before{content:"";position:absolute;left:-5%;right:-5%;top:1.25rem;height:3.5rem;border-bottom:2px dashed var(--wire);border-radius:0 0 50% 50%}
+.map-pin{display:flex;align-items:flex-start;gap:.6rem;font:400 clamp(1.3rem,3.2vw,1.6rem)/1.2 var(--slab);margin:0}
+.map-pin .i{color:var(--bulb);margin-top:.1rem}
+.map-note{color:var(--sand-dim);font-size:.95rem;margin:0}
+.map-face .btn{align-self:flex-start}
+.map.is-loaded .map-face{display:none}
+.map .spin{display:none}
+.map.is-loading .spin{display:block;animation:spin 1s linear infinite}
+.map.is-loading .show-ico{display:none}
+.map.is-loading .btn{cursor:progress}
+@keyframes spin{to{transform:rotate(360deg)}}
 address{font-style:normal;font-size:1.25rem;line-height:1.45;margin-bottom:.75rem}
 .muted{color:var(--sand-dim)}
 .visit h3{font:800 1.125rem/1.3 var(--body);margin:2rem 0 .5rem}
 table{border-collapse:collapse;width:100%;max-width:24rem;font-variant-numeric:tabular-nums}
-td{padding:.5rem .75rem;border-bottom:1px solid var(--line)}
-td:last-child{text-align:right}
-tr.today td{background:var(--bulb);color:var(--deep);font-weight:800;border-color:transparent}
-tr.today td:first-child{border-radius:var(--r1) 0 0 var(--r1)}
-tr.today td:last-child{border-radius:0 var(--r1) var(--r1) 0}
+th,td{padding:.5rem .75rem;border-bottom:1px solid var(--line);font-weight:400;text-align:left}
+td{text-align:right}
+tr.today th,tr.today td{background:var(--bulb);color:var(--deep);font-weight:800;border-color:transparent}
+tr.today th{border-radius:var(--r1) 0 0 var(--r1)}
+tr.today td{border-radius:0 var(--r1) var(--r1) 0}
 .visit .links{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem;margin-top:1.75rem}
+.tlink{display:inline-flex;align-items:center;gap:.45rem;padding:.5rem 0;font-weight:600}
 
 /* footer */
 footer{background:var(--deep);padding:3rem 0 2rem;border-top:1px solid var(--line);font-size:.95rem}
 .foot{display:grid;gap:1.5rem}
 .foot p{margin:0 0 .35rem}
 .foot .name{font:400 1.25rem/1.2 var(--slab);margin-bottom:.5rem}
+.foot a{display:inline-block;padding:.25rem 0}
 .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--line);color:var(--sand-dim);font-size:.875rem}
 .legal p{margin:.2rem 0}
 
@@ -173,6 +201,7 @@ body{padding-bottom:calc(4.5rem + env(safe-area-inset-bottom))}
   .menu-grid{grid-template-columns:minmax(16rem,1fr) 1.6fr;gap:4rem}
   .menu{display:grid;grid-template-columns:1fr 1fr;column-gap:2.5rem}
   .visit{grid-template-columns:1.35fr 1fr;gap:3.5rem;align-items:start}
+  .map{height:auto;aspect-ratio:3/2}
   .foot{grid-template-columns:1.2fr 1fr 1fr}
 }
 @media (prefers-reduced-motion:reduce){
@@ -187,13 +216,9 @@ body{padding-bottom:calc(4.5rem + env(safe-area-inset-bottom))}
 <div class="concept" id="concept" role="region" aria-label="About this site">
   <div class="wrap">
     <p>Concept site for Taqueria El Arenal, made by Tait Kegans. Not the official site yet.</p>
-    <button type="button" id="concept-x" aria-label="Dismiss notice">×</button>
+    <button type="button" id="concept-x" aria-label="Dismiss notice"><svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
   </div>
 </div>
-<script>
-(function(){var b=document.getElementById("concept");try{if(sessionStorage.getItem("concept-dismissed")==="1")b.hidden=true;}catch(e){}
-document.getElementById("concept-x").addEventListener("click",function(){b.hidden=true;try{sessionStorage.setItem("concept-dismissed","1");}catch(e){}});})();
-</script>
 
 <header class="site-head">
   <div class="wrap">
@@ -203,13 +228,13 @@ document.getElementById("concept-x").addEventListener("click",function(){b.hidde
       <a href="#hours">Hours</a>
       <a href="#location">Location</a>
     </nav>
-    <a class="btn btn-alt btn-sm head-call" href="tel:+15722201342"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(572) 220-1342</a>
+    <a class="btn btn-alt btn-sm head-call" href="tel:+15722201342"><svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>(572) 220-1342</a>
   </div>
 </header>
 
-<main id="main">
+<main id="main" tabindex="-1">
   <section class="hero" id="top" aria-labelledby="hero-h">
-    <svg class="lights" viewBox="0 0 1000 70" aria-hidden="true" focusable="false">
+    <svg class="lights" viewBox="0 0 1000 70" width="1000" height="70" aria-hidden="true" focusable="false">
       <path class="wire" d="M-20 2 Q500 84 1020 2"/>
       <g transform="translate(50 12)"><rect class="cap" x="-3.5" y="2" width="7" height="6" rx="1.5"/><ellipse class="b" style="--i:0" cy="15" rx="6" ry="8"/></g>
       <g transform="translate(150 23)"><rect class="cap" x="-3.5" y="2" width="7" height="6" rx="1.5"/><ellipse class="b" style="--i:1" cy="15" rx="6" ry="8"/></g>
@@ -226,10 +251,10 @@ document.getElementById("concept-x").addEventListener("click",function(){b.hidde
       <div>
       <h1 id="hero-h">Street tacos and birria on South Stallard</h1>
       <p class="lede">The truck is outside the Mexican grocery at 520&nbsp;S&nbsp;Stallard&nbsp;St, with a lit patio to eat on.</p>
-      <p class="status"><i aria-hidden="true"></i><span id="status" aria-live="polite">Open daily, 11 AM to 9 PM</span></p>
+      <p class="status"><i aria-hidden="true"></i><span id="status" aria-live="polite">Open daily, 11 AM to 9 PM. Hours below.</span></p>
       <div class="actions" id="hero-actions">
-        <a class="btn btn-main" href="tel:+15722201342"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (572) 220-1342</a>
-        <a class="btn btn-alt" href="https://www.google.com/maps/dir/?api=1&amp;destination=520%20S%20Stallard%20St%2C%20Stillwater%2C%20OK%2074074">Get directions</a>
+        <a class="btn btn-main" href="tel:+15722201342"><svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Call (572) 220-1342</a>
+        <a class="btn btn-alt" href="https://www.google.com/maps/dir/?api=1&amp;destination=520%20S%20Stallard%20St%2C%20Stillwater%2C%20OK%2074074" rel="noopener"><svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/></svg>Get directions</a>
       </div>
       </div>
       <dl class="glance">
@@ -249,8 +274,8 @@ document.getElementById("concept-x").addEventListener("click",function(){b.hidde
         <div class="salsas">
           <h3>Salsas</h3>
           <ul>
-            <li><i style="background:var(--verde)" aria-hidden="true"></i><span lang="es">Salsa verde</span></li>
-            <li><i style="background:var(--rojo)" aria-hidden="true"></i>Hot red salsa</li>
+            <li><i class="verde" aria-hidden="true"></i><span lang="es">Salsa verde</span></li>
+            <li><i class="rojo" aria-hidden="true"></i>Hot red salsa</li>
           </ul>
         </div>
       </div>
@@ -270,28 +295,34 @@ document.getElementById("concept-x").addEventListener("click",function(){b.hidde
     <div class="wrap">
       <h2 id="loc-h">Hours and location</h2>
       <div class="visit">
-        <div class="map">
-          <iframe src="https://www.google.com/maps?q=Taqueria+El+Arenal+520+S+Stallard+St+Stillwater+OK+74074&amp;output=embed" loading="lazy" title="Map to Taqueria El Arenal, 520 S Stallard St" width="600" height="400" style="border:0" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="map" id="map" data-src="https://www.google.com/maps?q=Taqueria+El+Arenal+520+S+Stallard+St+Stillwater+OK+74074&amp;output=embed" data-title="Map to Taqueria El Arenal, 520 S Stallard St">
+          <div class="map-face">
+            <p class="map-pin"><svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg><span>520 S Stallard St, Stillwater</span></p>
+            <p class="map-note">The map comes from Google and only loads when you ask for it.</p>
+            <button type="button" class="btn btn-alt btn-sm" id="map-btn" aria-describedby="map-msg"><svg class="i show-ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></svg><svg class="i spin" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg><span class="label">Show map</span></button>
+            <p class="vh" id="map-msg" aria-live="polite"></p>
+          </div>
         </div>
         <div>
           <address>520 S Stallard St<br>Stillwater, OK 74074</address>
           <p class="muted">The truck is parked outside the Mexican grocery. There’s a lit patio with seating.</p>
           <h3 id="hours">Hours</h3>
           <table>
-            <caption class="skip">Opening hours</caption>
+            <caption class="vh">Opening hours</caption>
             <tbody id="hours-rows">
-              <tr data-d="1"><td>Monday</td><td>11 AM – 9 PM</td></tr>
-              <tr data-d="2"><td>Tuesday</td><td>11 AM – 9 PM</td></tr>
-              <tr data-d="3"><td>Wednesday</td><td>11 AM – 9 PM</td></tr>
-              <tr data-d="4"><td>Thursday</td><td>11 AM – 9 PM</td></tr>
-              <tr data-d="5"><td>Friday</td><td>11 AM – 9 PM</td></tr>
-              <tr data-d="6"><td>Saturday</td><td>11 AM – 9 PM</td></tr>
-              <tr data-d="0"><td>Sunday</td><td>11 AM – 9 PM</td></tr>
+              <tr data-d="1"><th scope="row">Monday</th><td>11 AM – 9 PM</td></tr>
+              <tr data-d="2"><th scope="row">Tuesday</th><td>11 AM – 9 PM</td></tr>
+              <tr data-d="3"><th scope="row">Wednesday</th><td>11 AM – 9 PM</td></tr>
+              <tr data-d="4"><th scope="row">Thursday</th><td>11 AM – 9 PM</td></tr>
+              <tr data-d="5"><th scope="row">Friday</th><td>11 AM – 9 PM</td></tr>
+              <tr data-d="6"><th scope="row">Saturday</th><td>11 AM – 9 PM</td></tr>
+              <tr data-d="0"><th scope="row">Sunday</th><td>11 AM – 9 PM</td></tr>
             </tbody>
           </table>
           <div class="links">
-            <a class="btn btn-main" href="https://www.google.com/maps/dir/?api=1&amp;destination=520%20S%20Stallard%20St%2C%20Stillwater%2C%20OK%2074074">Get directions</a>
-            <a href="tel:+15722201342">Call (572) 220-1342</a>
+            <a class="btn btn-main" href="https://www.google.com/maps/dir/?api=1&amp;destination=520%20S%20Stallard%20St%2C%20Stillwater%2C%20OK%2074074" rel="noopener"><svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/></svg>Get directions</a>
+            <a class="tlink" href="tel:+15722201342">Call (572) 220-1342</a>
+            <a class="tlink" href="https://www.facebook.com/profile.php?id=61554922703574" rel="noopener">Facebook page<svg class="i" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
           </div>
         </div>
       </div>
@@ -312,7 +343,8 @@ document.getElementById("concept-x").addEventListener("click",function(){b.hidde
         <p>11 AM – 9 PM</p>
       </div>
       <div>
-        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Taqueria%20El%20Arenal%20520%20S%20Stallard%20St%20Stillwater%20OK%2074074">See our reviews on Google</a></p>
+        <p><a href="https://www.facebook.com/profile.php?id=61554922703574" rel="noopener">Taqueria El Arenal on Facebook</a></p>
+        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Taqueria%20El%20Arenal%20520%20S%20Stallard%20St%20Stillwater%20OK%2074074" rel="noopener">See our reviews on Google</a></p>
       </div>
     </div>
     <div class="legal">
@@ -324,45 +356,8 @@ document.getElementById("concept-x").addEventListener("click",function(){b.hidde
 
 <nav class="mbar" id="mbar" aria-label="Quick actions">
   <a class="btn btn-main" href="tel:+15722201342">Call</a>
-  <a class="btn btn-alt" href="https://www.google.com/maps/dir/?api=1&amp;destination=520%20S%20Stallard%20St%2C%20Stillwater%2C%20OK%2074074">Get directions</a>
+  <a class="btn btn-alt" href="https://www.google.com/maps/dir/?api=1&amp;destination=520%20S%20Stallard%20St%2C%20Stillwater%2C%20OK%2074074" rel="noopener">Get directions</a>
 </nav>
 
-<script>
-(function(){
-  // minutes after midnight, index 0 = Sunday. Daily 11 AM to 9 PM.
-  var H=[[660,1260],[660,1260],[660,1260],[660,1260],[660,1260],[660,1260],[660,1260]];
-  var DAYS=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
-  function fmt(m){var h=Math.floor(m/60)%24,mm=m%60,ap=h>=12?"PM":"AM";h=h%12||12;return h+(mm?":"+(mm<10?"0":"")+mm:"")+" "+ap;}
-  function local(d){
-    var p={};
-    new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",weekday:"short",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(d).forEach(function(x){p[x.type]=x.value;});
-    return {day:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(p.weekday),min:(parseInt(p.hour,10)%24)*60+parseInt(p.minute,10)};
-  }
-  function status(d){
-    var n=local(d),t=H[n.day];
-    if(t&&n.min>=t[0]&&n.min<t[1]){
-      return {open:true,day:n.day,text:(t[1]-n.min<=30?"Open now, closing at ":"Open now until ")+fmt(t[1])};
-    }
-    if(t&&n.min<t[0]) return {open:false,day:n.day,text:"Closed now. Opens today at "+fmt(t[0])};
-    for(var i=1;i<=7;i++){var k=(n.day+i)%7;if(H[k]) return {open:false,day:n.day,text:"Closed now. Opens "+(i===1?"tomorrow":DAYS[k])+" at "+fmt(H[k][0])};}
-    return {open:false,day:n.day,text:"Call for hours"};
-  }
-  window.__status=status;
-  var el=document.getElementById("status");
-  function paint(){
-    var s=status(new Date());
-    if(el.textContent!==s.text) el.textContent=s.text;
-    document.body.classList.toggle("is-open",s.open);
-    var rows=document.querySelectorAll("#hours-rows tr");
-    for(var i=0;i<rows.length;i++){var on=+rows[i].getAttribute("data-d")===s.day;rows[i].classList.toggle("today",on);if(on)rows[i].setAttribute("aria-current","date");else rows[i].removeAttribute("aria-current");}
-  }
-  paint();setInterval(paint,60000);
-
-  var bar=document.getElementById("mbar"),cta=document.getElementById("hero-actions");
-  if("IntersectionObserver" in window){
-    new IntersectionObserver(function(e){bar.classList.toggle("show",!e[0].isIntersecting);}).observe(cta);
-  }else{bar.classList.add("show");}
-})();
-</script>
 </body>
 </html>

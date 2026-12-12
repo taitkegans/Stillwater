@@ -3,24 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; frame-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Evergreen Lawn &amp; Landscape | Stillwater, OK</title>
-<meta name="description" content="Sprinkler and irrigation repair, flower beds, rock borders, misters, tree planting and holiday lights for homes and businesses in Stillwater, OK. Call (405) 747-1674 for a quote.">
+<meta name="description" content="Rain Bird and Hunter sprinkler systems put in without trenches, sprinkler repair, mowing, fertilization, landscape design and lighting, and holiday lights. Based in Stillwater, OK. Call (405) 747-1674 for a quote.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Evergreen Lawn &amp; Landscape, Stillwater, OK">
-<meta property="og:description" content="Sprinkler repair, flower beds, rock borders, misters, tree planting and holiday lights. Homes and businesses. Call (405) 747-1674 for a quote.">
+<meta property="og:description" content="Sprinkler systems without trenches, lawn care, landscape design and lighting, holiday lights. Stillwater, Oklahoma City, Tulsa and beyond. Call (405) 747-1674.">
 <meta name="theme-color" content="#F2F6F0">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23173A2B'/%3E%3Cpath d='M6 26A20 20 0 0 1 26 6' fill='none' stroke='%237FB3D6' stroke-width='2.5' stroke-dasharray='3 3'/%3E%3Ccircle cx='6' cy='26' r='3' fill='%23F2F6F0'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "HomeAndConstructionBusiness",
   "name": "Evergreen Lawn & Landscape",
-  "description": "Irrigation and sprinkler repair, flower beds, rock borders, misters, tree planting and holiday lights for residential and commercial properties.",
+  "description": "Rain Bird and Hunter sprinkler systems installed by vibratory plow, sprinkler repair, mowing, trimming and edging, spraying and fertilization, landscape design, landscape lighting design, flower beds, rock borders, misters, tree planting and holiday lights for homes and businesses.",
   "telephone": "+1-405-747-1674",
+  "email": "Wanlesslawns@yahoo.com",
+  "founder": { "@type": "Person", "name": "Kyle Wanless" },
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Stillwater",
@@ -28,7 +30,11 @@
     "postalCode": "74074",
     "addressCountry": "US"
   },
-  "areaServed": { "@type": "City", "name": "Stillwater, Oklahoma" },
+  "areaServed": [
+    { "@type": "City", "name": "Stillwater, Oklahoma" },
+    { "@type": "City", "name": "Oklahoma City, Oklahoma" },
+    { "@type": "City", "name": "Tulsa, Oklahoma" }
+  ],
   "openingHoursSpecification": [
     {
       "@type": "OpeningHoursSpecification",
@@ -40,34 +46,37 @@
 }
 </script>
 <style>
+@font-face{font-family:"Archivo";font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(fonts/archivo-latin-wdth-normal.woff2) format("woff2-variations"),url(fonts/archivo-latin-wdth-normal.woff2) format("woff2")}
 :root{
   --spruce:#173A2B; --turf:#3F7D34; --turf-dk:#2F6127; --water:#2A6F9E; --sheet:#F2F6F0;
-  --line:#B9C9B6; --muted:#4A6355; --white:#fff;
+  --line:#B9C9B6; --muted:#4A6355; --white:#fff; --amber:#FFD58A;
   --wide:"wdth" 125; --body:"wdth" 100;
   --r-sm:3px; --r-md:6px;
   --head-h:64px;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;touch-action:manipulation;-webkit-tap-highlight-color:rgba(63,125,52,.18)}
-body{margin:0;background:var(--sheet);color:var(--spruce);font-family:"Archivo",system-ui,sans-serif;font-variation-settings:var(--body);font-size:1.0625rem;line-height:1.55}
+body{margin:0;background:var(--sheet);color:var(--spruce);font-family:"Archivo",system-ui,sans-serif;font-variation-settings:var(--body);font-size:1.0625rem;line-height:1.55;overflow-wrap:break-word}
 a{color:var(--water);text-underline-offset:.18em}
 a:hover{color:var(--spruce)}
 :focus-visible{outline:3px solid var(--water);outline-offset:3px}
-h1,h2,h3{font-variation-settings:var(--wide);font-weight:800;line-height:1.05;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h1,h2,h3,h4{font-variation-settings:var(--wide);font-weight:800;line-height:1.05;margin:0;letter-spacing:-.01em;text-wrap:balance}
 h2{font-size:clamp(1.6rem,4.2vw,2.4rem);margin-bottom:.6em}
-h3{font-size:1.1rem;line-height:1.2}
+h3{font-size:1.25rem;line-height:1.15}
+h4{font-size:1.05rem;line-height:1.2}
 p{margin:0 0 1em;max-width:60ch}
+.i{width:20px;height:20px;flex:none}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 .skip{position:absolute;left:-999px;top:8px;z-index:50;background:var(--white);color:var(--spruce);padding:8px 12px;border-radius:var(--r-md)}
 .skip:focus{left:12px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-section[id],[id="hours"]{scroll-margin-top:calc(var(--head-h) + 16px)}
+section[id],[id="hours"],#quote h2{scroll-margin-top:calc(var(--head-h) + 16px)}
 
 /* concept notice */
 .notice{background:var(--spruce);color:#DCE8DF;font-size:.9rem}
 .notice .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:40px}
 .notice p{margin:0;padding:8px 0}
-.notice button{flex:none;display:grid;place-items:center;width:36px;height:36px;background:none;border:0;color:#fff;cursor:pointer;border-radius:var(--r-md)}
+.notice button{flex:none;display:grid;place-items:center;width:40px;height:40px;background:none;border:0;color:#fff;cursor:pointer;border-radius:var(--r-md)}
 .notice button:hover{background:rgba(255,255,255,.1)}
 .notice button:focus-visible{outline-color:#fff}
 
@@ -75,11 +84,11 @@ section[id],[id="hours"]{scroll-margin-top:calc(var(--head-h) + 16px)}
 .site-head{position:sticky;top:0;z-index:20;background:var(--sheet);border-bottom:1px solid var(--line)}
 .site-head .wrap{display:flex;align-items:center;gap:20px;min-height:var(--head-h)}
 .mark{display:flex;align-items:center;gap:10px;font-weight:800;font-variation-settings:var(--wide);text-decoration:none;color:var(--spruce);font-size:1.05rem;margin-right:auto}
-.mark span{font-weight:600}
 .nav{display:none;gap:22px}
 .nav a{color:var(--spruce);text-decoration:none;font-weight:600;font-size:.98rem}
 .nav a:hover{text-decoration:underline}
-.head-call{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:2px solid var(--spruce);border-radius:var(--r-md);color:var(--spruce);font-weight:700;text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums}
+.head-call{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:2px solid var(--spruce);border-radius:var(--r-md);color:var(--spruce);font-weight:700;text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums}
+.head-call .i{width:18px;height:18px}
 .head-call:hover{background:var(--white);color:var(--spruce)}
 
 /* hero */
@@ -87,12 +96,13 @@ section[id],[id="hours"]{scroll-margin-top:calc(var(--head-h) + 16px)}
 .hero .wrap{display:grid;gap:32px}
 .hero h1{font-size:clamp(2.3rem,8.5vw,4rem);font-weight:850;letter-spacing:-.025em}
 .hero h1 span{display:block;font-size:.5em;letter-spacing:0;font-weight:700;margin-top:.25em;color:var(--turf-dk)}
-.lede{font-size:1.2rem;margin:18px 0 14px;max-width:36ch}
+.lede{font-size:1.2rem;margin:18px 0 14px;max-width:38ch}
 .status{display:flex;align-items:center;gap:10px;font-weight:600;margin:0 0 22px}
 .status i{width:10px;height:10px;border-radius:50%;background:#8C978C;flex:none}
 .status.open i{background:#2E9A3A}
 .actions{display:flex;flex-wrap:wrap;gap:10px}
-.btn{flex:1 1 150px;display:inline-flex;flex-direction:column;justify-content:center;min-height:56px;padding:9px 20px;border-radius:var(--r-md);text-decoration:none;font-weight:700;font-size:1.06rem;line-height:1.2;border:2px solid var(--turf);transition:background-color .15s,border-color .15s,color .15s}
+.btn{flex:1 1 220px;display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:9px 20px;border-radius:var(--r-md);text-decoration:none;font:inherit;font-weight:700;font-size:1.06rem;line-height:1.2;border:2px solid var(--turf);cursor:pointer;transition:background-color .15s,border-color .15s,color .15s}
+.btn span{display:flex;flex-direction:column}
 .btn small{font-weight:500;font-size:.85rem;opacity:.92;font-variant-numeric:tabular-nums}
 .btn.primary{background:var(--turf);color:var(--white)}
 .btn.primary:hover{background:var(--turf-dk);border-color:var(--turf-dk);color:var(--white)}
@@ -113,15 +123,17 @@ section[id],[id="hours"]{scroll-margin-top:calc(var(--head-h) + 16px)}
 /* services */
 section{padding:56px 0}
 .band{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.sub{margin:-.2em 0 1.6em;color:var(--muted)}
-.legend{list-style:none;margin:0;padding:0;display:grid;border-top:1.5px solid var(--spruce)}
-.legend li{display:grid;grid-template-columns:56px 1fr;gap:16px;align-items:start;padding:18px 0;border-bottom:1px solid var(--line)}
+.sub{margin:-.2em 0 1.8em;color:var(--muted)}
+.groups{display:grid;gap:36px}
+.group h3{padding-bottom:10px;border-bottom:1.5px solid var(--spruce)}
+.legend{list-style:none;margin:0;padding:0}
+.legend li{display:grid;grid-template-columns:56px 1fr;gap:16px;align-items:start;padding:16px 0;border-bottom:1px solid var(--line)}
 .legend svg{width:56px;height:44px}
 .legend p{margin:.3em 0 0;font-size:1rem}
 
 /* area + hours */
 .area{display:grid;gap:44px}
-.place{font-variation-settings:var(--wide);font-weight:800;font-size:clamp(1.5rem,5vw,2.2rem);line-height:1.1;margin:0 0 .5em;color:var(--turf-dk)}
+.place{font-variation-settings:var(--wide);font-weight:800;font-size:clamp(1.5rem,5vw,2.2rem);line-height:1.1;margin:0 0 .5em;color:var(--turf-dk);max-width:20ch}
 .who{list-style:none;padding:0;margin:0 0 1.2em;max-width:52ch}
 .who li{padding:10px 0;border-bottom:1px solid var(--line)}
 .who li:first-child{border-top:1px solid var(--line)}
@@ -135,13 +147,45 @@ section{padding:56px 0}
 /* quote */
 .quote{background:var(--spruce);color:var(--sheet)}
 .quote h2{color:var(--white)}
-.quote ul{padding-left:1.2em;margin:0 0 26px;max-width:52ch}
-.quote li{margin-bottom:.45em}
+.quote a{color:var(--white)}
+.quote a:hover{color:var(--amber)}
+.quote :focus-visible{outline-color:var(--amber)}
+.quote-grid{display:grid;gap:40px}
+.direct{list-style:none;padding:0;margin:0}
+.direct li{border-top:1px solid rgba(255,255,255,.25)}
+.direct li:last-child{border-bottom:1px solid rgba(255,255,255,.25)}
+.direct a{display:flex;align-items:center;gap:12px;min-height:56px;padding:8px 0;font-weight:700;text-decoration:none;font-variant-numeric:tabular-nums}
+.direct a span{display:flex;flex-direction:column}
+.direct small{font-weight:500;font-size:.88rem;color:#C9DACD}
+.direct a:hover span>:first-child{text-decoration:underline}
+form{display:grid;gap:18px;max-width:560px}
+.field{display:grid;gap:6px}
+label,legend{font-weight:700;font-variation-settings:var(--wide);font-size:1rem}
+.hint{font-size:.9rem;color:#C9DACD;margin:0}
+input[type=text],textarea{width:100%;min-height:48px;padding:10px 12px;border:2px solid #9FB8A8;border-radius:var(--r-md);background:var(--white);color:var(--spruce);font:inherit;font-variation-settings:var(--body)}
+textarea{min-height:120px;resize:vertical}
+input[type=text]:focus-visible,textarea:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{padding:0;margin-bottom:6px}
+.radios{display:flex;flex-wrap:wrap;gap:10px}
+.radios label{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 16px;border:2px solid #9FB8A8;border-radius:var(--r-md);cursor:pointer;font-variation-settings:var(--body);font-weight:600}
+.radios input{width:20px;height:20px;margin:0;accent-color:var(--turf)}
+.radios label:has(input:checked){border-color:var(--white);background:rgba(255,255,255,.1)}
+.radios label:has(input:focus-visible){outline:3px solid var(--amber);outline-offset:2px}
+.err{display:flex;gap:8px;align-items:flex-start;color:var(--amber);font-weight:600;font-size:.95rem;margin:0}
+.err[hidden]{display:none}
+.err .i{width:18px;height:18px;margin-top:2px}
+[aria-invalid=true]{border-color:var(--amber)!important}
+fieldset[aria-invalid=true] .radios label{border-color:var(--amber)}
+.send{display:flex;flex-wrap:wrap;gap:10px}
 .quote .btn.primary{background:var(--white);color:var(--spruce);border-color:var(--white)}
 .quote .btn.primary:hover{background:#DCE8DF;border-color:#DCE8DF;color:var(--spruce)}
 .quote .btn.ghost{color:var(--white);border-color:rgba(255,255,255,.75)}
 .quote .btn.ghost:hover{background:rgba(255,255,255,.1);color:var(--white)}
-.quote :focus-visible{outline-color:var(--white)}
+.result{margin:0;padding:14px 16px;border-left:4px solid var(--amber);background:rgba(255,255,255,.08)}
+.result[hidden]{display:none}
+.result p{margin:0 0 .4em}
+.result p:last-child{margin:0}
 
 /* footer */
 footer{padding:40px 0 calc(112px + env(safe-area-inset-bottom));font-size:.95rem}
@@ -154,12 +198,13 @@ footer{padding:40px 0 calc(112px + env(safe-area-inset-bottom));font-size:.95rem
 /* mobile action bar */
 .mbar{position:fixed;left:0;right:0;bottom:0;z-index:15;display:grid;grid-template-columns:1.4fr 1fr;gap:8px;padding:10px max(12px,env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));background:var(--spruce);transition:transform .2s ease-out,visibility 0s}
 .mbar.away{transform:translateY(110%);visibility:hidden;transition:transform .2s ease-in,visibility 0s .2s}
-.mbar a{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:var(--r-md);font-weight:700;text-decoration:none;font-size:1rem}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:var(--r-md);font-weight:700;text-decoration:none;font-size:1rem}
 .mbar .c{background:var(--white);color:var(--spruce)}
 .mbar .t{color:var(--white);border:2px solid rgba(255,255,255,.7)}
 .mbar :focus-visible{outline-color:var(--white)}
 @media (prefers-reduced-motion:reduce){.mbar,.mbar.away{transition:none}}
 
+@media (max-width:400px){.head-call .i{display:none}.head-call{padding:0 10px}}
 @media (min-width:760px){
   .nav{display:flex}
 }
@@ -167,9 +212,9 @@ footer{padding:40px 0 calc(112px + env(safe-area-inset-bottom));font-size:.95rem
   .btn{flex:0 0 auto}
   .hero{padding:56px 0 72px}
   .hero .wrap{grid-template-columns:6fr 5fr;align-items:center;gap:56px}
-  .legend{grid-template-columns:1fr 1fr;column-gap:48px}
+  .groups{grid-template-columns:1fr 1fr;column-gap:56px;row-gap:44px}
   .area{grid-template-columns:7fr 5fr;gap:72px}
-  .quote .wrap{max-width:1180px}
+  .quote-grid{grid-template-columns:5fr 6fr;gap:72px;align-items:start}
   .foot{grid-template-columns:repeat(3,auto);justify-content:start;gap:72px}
   .mbar{display:none}
   footer{padding-bottom:40px}
@@ -198,7 +243,7 @@ footer{padding:40px 0 calc(112px + env(safe-area-inset-bottom));font-size:.95rem
       <a href="#hours">Hours</a>
       <a href="#quote">Get a quote</a>
     </nav>
-    <a class="head-call" href="tel:+14057471674">(405) 747-1674</a>
+    <a class="head-call" href="tel:+14057471674"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>(405) 747-1674</a>
   </div>
 </header>
 
@@ -207,11 +252,11 @@ footer{padding:40px 0 calc(112px + env(safe-area-inset-bottom));font-size:.95rem
   <div class="wrap">
     <div>
       <h1>Evergreen <span>Lawn &amp; Landscape</span></h1>
-      <p class="lede">Sprinkler repair, flower beds, rock borders and tree planting for homes and businesses in Stillwater.</p>
-      <p class="status" id="status" role="status" aria-live="polite"><i aria-hidden="true"></i><span>Open Monday to Friday, 8 AM to 5 PM</span></p>
+      <p class="lede">Sprinkler systems put in without trenches, lawn care, landscape design and lighting for homes and businesses.</p>
+      <p class="status" id="status" role="status" aria-live="polite"><i aria-hidden="true"></i><span><a href="#hours">Hours below</a></span></p>
       <div class="actions" id="heroActions">
-        <a class="btn primary" href="tel:+14057471674">Call for a quote<small>(405) 747-1674</small></a>
-        <a class="btn ghost" href="sms:+14057471674">Text us<small>Send a photo of the job</small></a>
+        <a class="btn primary" href="tel:+14057471674"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg><span>Call for a quote<small>(405) 747-1674</small></span></a>
+        <a class="btn ghost" href="sms:+14057471674"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></svg><span>Text us<small>Send a photo of the job</small></span></a>
       </div>
     </div>
 
@@ -270,32 +315,72 @@ footer{padding:40px 0 calc(112px + env(safe-area-inset-bottom));font-size:.95rem
   <div class="wrap">
     <h2 id="svcH">Services</h2>
     <p class="sub">For homes and commercial properties.</p>
-    <ul class="legend">
-      <li>
-        <svg viewBox="0 0 56 44" aria-hidden="true"><path d="M6 40 L6 8 A32 32 0 0 1 38 40 Z" fill="rgba(42,111,158,.1)" stroke="#2A6F9E" stroke-width="1.6" stroke-dasharray="4 3"/><circle cx="6" cy="40" r="4" fill="#fff" stroke="#2A6F9E" stroke-width="2.2"/></svg>
-        <div><h3>Irrigation and sprinkler repair</h3><p>Broken heads, leaks and systems that need fixing.</p></div>
-      </li>
-      <li>
-        <svg viewBox="0 0 56 44" aria-hidden="true"><g fill="#B4536B" stroke="#173A2B" stroke-width=".8"><circle cx="14" cy="22" r="8"/><circle cx="30" cy="16" r="8"/><circle cx="44" cy="26" r="8"/></g><g fill="#fff"><circle cx="14" cy="22" r="2"/><circle cx="30" cy="16" r="2"/><circle cx="44" cy="26" r="2"/></g></svg>
-        <div><h3>Flower beds</h3><p>New beds put in and old ones cleaned up.</p></div>
-      </li>
-      <li>
-        <svg viewBox="0 0 56 44" aria-hidden="true"><path d="M4 30 C16 14 36 38 52 18" fill="none" stroke="#CFC8B8" stroke-width="9" stroke-linecap="round" stroke-dasharray="0 10"/><path d="M4 30 C16 14 36 38 52 18" fill="none" stroke="#8D8675" stroke-width="1"/></svg>
-        <div><h3>Rock borders</h3><p>Rock edging around beds, trees and walks.</p></div>
-      </li>
-      <li>
-        <svg viewBox="0 0 56 44" aria-hidden="true"><line x1="4" y1="12" x2="52" y2="12" stroke="#2A6F9E" stroke-width="2"/><g fill="#2A6F9E"><circle cx="14" cy="12" r="3"/><circle cx="28" cy="12" r="3"/><circle cx="42" cy="12" r="3"/></g><g stroke="#2A6F9E" stroke-width="1"><path d="M14 16v14M10 16l-4 12M18 16l4 12M28 16v14M24 16l-4 12M32 16l4 12M42 16v14M38 16l-4 12M46 16l4 12"/></g></svg>
-        <div><h3>Misters</h3><p>Mister lines for a patio or porch.</p></div>
-      </li>
-      <li>
-        <svg viewBox="0 0 56 44" aria-hidden="true"><circle cx="28" cy="22" r="18" fill="rgba(63,125,52,.22)" stroke="#2F6127" stroke-width="1.6" stroke-dasharray="7 3"/><circle cx="28" cy="22" r="3" fill="#2F6127"/></svg>
-        <div><h3>Tree planting</h3><p>New trees planted for shade or a screen.</p></div>
-      </li>
-      <li>
-        <svg viewBox="0 0 56 44" aria-hidden="true"><path d="M2 18 Q28 30 54 18" fill="none" stroke="#173A2B"/><g fill="#E0A92E" stroke="#173A2B" stroke-width=".8"><circle cx="9" cy="21" r="4.5"/><circle cx="21" cy="24.5" r="4.5"/><circle cx="35" cy="24.5" r="4.5"/><circle cx="47" cy="21" r="4.5"/></g></svg>
-        <div><h3>Holiday lights</h3><p>Lights hung on rooflines, trees and storefronts.</p></div>
-      </li>
-    </ul>
+    <div class="groups">
+      <div class="group">
+        <h3>Sprinklers</h3>
+        <ul class="legend">
+          <li>
+            <svg viewBox="0 0 56 44" aria-hidden="true"><path d="M2 30 H54" stroke="#173A2B" stroke-width="1"/><path d="M28 30 V40" stroke="#2A6F9E" stroke-width="2.4"/><path d="M6 40 H50" stroke="#2A6F9E" stroke-width="2.4" stroke-linecap="round"/><path d="M28 30 L24 4 M28 30 L32 4" stroke="#173A2B" stroke-width="1.4"/><path d="M24 4 H32" stroke="#173A2B" stroke-width="1.4"/></svg>
+            <div><h4>New sprinkler systems</h4><p>Rain Bird and Hunter systems, put in with a vibratory plow. The line is pulled underground, so there are no trenches across your yard.</p></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 56 44" aria-hidden="true"><path d="M6 40 L6 8 A32 32 0 0 1 38 40 Z" fill="rgba(42,111,158,.1)" stroke="#2A6F9E" stroke-width="1.6" stroke-dasharray="4 3"/><circle cx="6" cy="40" r="4" fill="#fff" stroke="#2A6F9E" stroke-width="2.2"/></svg>
+            <div><h4>Sprinkler repair</h4><p>Broken heads, leaks and systems that need fixing.</p></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 56 44" aria-hidden="true"><line x1="4" y1="12" x2="52" y2="12" stroke="#2A6F9E" stroke-width="2"/><g fill="#2A6F9E"><circle cx="14" cy="12" r="3"/><circle cx="28" cy="12" r="3"/><circle cx="42" cy="12" r="3"/></g><g stroke="#2A6F9E" stroke-width="1"><path d="M14 16v14M10 16l-4 12M18 16l4 12M28 16v14M24 16l-4 12M32 16l4 12M42 16v14M38 16l-4 12M46 16l4 12"/></g></svg>
+            <div><h4>Misters</h4><p>Mister lines for a patio or porch.</p></div>
+          </li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>Lawn care</h3>
+        <ul class="legend">
+          <li>
+            <svg viewBox="0 0 56 44" aria-hidden="true"><g fill="#3F7D34"><rect x="4" y="6" width="9" height="32" opacity=".35"/><rect x="13" y="6" width="9" height="32" opacity=".6"/><rect x="22" y="6" width="9" height="32" opacity=".35"/><rect x="31" y="6" width="9" height="32" opacity=".6"/><rect x="40" y="6" width="9" height="32" opacity=".35"/></g><path d="M4 38 H52" stroke="#173A2B" stroke-width="2"/></svg>
+            <div><h4>Mowing, trimming and edging</h4><p>Regular cuts with clean edges along walks and beds.</p></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 56 44" aria-hidden="true"><rect x="4" y="6" width="48" height="32" fill="url(#grass)" stroke="#B9C9B6"/><g fill="#2F6127"><circle cx="12" cy="14" r="1.6"/><circle cx="22" cy="20" r="1.6"/><circle cx="34" cy="13" r="1.6"/><circle cx="44" cy="22" r="1.6"/><circle cx="16" cy="30" r="1.6"/><circle cx="30" cy="30" r="1.6"/><circle cx="42" cy="32" r="1.6"/></g></svg>
+            <div><h4>Spraying and fertilization</h4><p>Weed spraying and feeding to keep the lawn thick and green.</p></div>
+          </li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>Landscape</h3>
+        <ul class="legend">
+          <li>
+            <svg viewBox="0 0 56 44" aria-hidden="true"><path d="M4 6 H52 V38 H4 Z" fill="none" stroke="#173A2B" stroke-width="1.2" stroke-dasharray="4 3"/><path d="M10 32 C18 20 30 34 46 14" fill="none" stroke="#3F7D34" stroke-width="2"/><circle cx="40" cy="28" r="5" fill="rgba(63,125,52,.22)" stroke="#2F6127"/></svg>
+            <div><h4>Landscape design</h4><p>A plan for the whole yard before anything goes in the ground.</p></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 56 44" aria-hidden="true"><g fill="#B4536B" stroke="#173A2B" stroke-width=".8"><circle cx="14" cy="22" r="8"/><circle cx="30" cy="16" r="8"/><circle cx="44" cy="26" r="8"/></g><g fill="#fff"><circle cx="14" cy="22" r="2"/><circle cx="30" cy="16" r="2"/><circle cx="44" cy="26" r="2"/></g></svg>
+            <div><h4>Flower beds</h4><p>New beds put in and old ones cleaned up.</p></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 56 44" aria-hidden="true"><path d="M4 30 C16 14 36 38 52 18" fill="none" stroke="#CFC8B8" stroke-width="9" stroke-linecap="round" stroke-dasharray="0 10"/><path d="M4 30 C16 14 36 38 52 18" fill="none" stroke="#8D8675" stroke-width="1"/></svg>
+            <div><h4>Rock borders</h4><p>Rock edging around beds, trees and walks.</p></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 56 44" aria-hidden="true"><circle cx="28" cy="22" r="18" fill="rgba(63,125,52,.22)" stroke="#2F6127" stroke-width="1.6" stroke-dasharray="7 3"/><circle cx="28" cy="22" r="3" fill="#2F6127"/></svg>
+            <div><h4>Tree planting</h4><p>New trees planted for shade or a screen.</p></div>
+          </li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>Lighting</h3>
+        <ul class="legend">
+          <li>
+            <svg viewBox="0 0 56 44" aria-hidden="true"><g fill="rgba(224,169,46,.2)" stroke="#B9871C" stroke-width="1" stroke-dasharray="3 2"><circle cx="14" cy="24" r="11"/><circle cx="42" cy="24" r="11"/></g><g fill="#E0A92E" stroke="#173A2B" stroke-width=".8"><circle cx="14" cy="24" r="3.5"/><circle cx="42" cy="24" r="3.5"/></g><path d="M14 24 H42" stroke="#173A2B" stroke-width="1"/></svg>
+            <div><h4>Landscape lighting design</h4><p>Lights laid out for paths, beds, trees and the front of the house.</p></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 56 44" aria-hidden="true"><path d="M2 18 Q28 30 54 18" fill="none" stroke="#173A2B"/><g fill="#E0A92E" stroke="#173A2B" stroke-width=".8"><circle cx="9" cy="21" r="4.5"/><circle cx="21" cy="24.5" r="4.5"/><circle cx="35" cy="24.5" r="4.5"/><circle cx="47" cy="21" r="4.5"/></g></svg>
+            <div><h4>Holiday lights</h4><p>Lights hung on rooflines, trees and storefronts.</p></div>
+          </li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -303,17 +388,17 @@ footer{padding:40px 0 calc(112px + env(safe-area-inset-bottom));font-size:.95rem
   <div class="wrap area">
     <div>
       <h2 id="areaH">Service area</h2>
-      <p class="place">Stillwater, OK 74074</p>
-      <p>We come to you. There’s no shop to visit: the work happens at your home or business.</p>
+      <p class="place">Stillwater, Oklahoma&nbsp;City, Tulsa and beyond</p>
+      <p>Based in Stillwater. We come to you: there’s no shop to visit, and the work happens at your home or business.</p>
       <ul class="who">
         <li><b>Homes:</b> front yards, backyards and beds around the house</li>
-        <li><b>Businesses:</b> commercial properties in town</li>
+        <li><b>Businesses:</b> commercial properties and storefronts</li>
       </ul>
-      <p>Outside Stillwater? Call and ask whether we can get to you.</p>
+      <p>Not sure we reach your town? Call and ask.</p>
     </div>
     <div>
-      <h2>Hours</h2>
-      <table class="hours" id="hours">
+      <h2 id="hoursH">Hours</h2>
+      <table class="hours" id="hours" aria-labelledby="hoursH">
         <caption class="vh">Business hours, Central Time</caption>
         <tbody>
           <tr data-d="1"><th scope="row">Monday</th><td>8 AM to 5 PM</td></tr>
@@ -330,18 +415,48 @@ footer{padding:40px 0 calc(112px + env(safe-area-inset-bottom));font-size:.95rem
 </section>
 
 <section class="quote" id="quote" aria-labelledby="quoteH">
-  <div class="wrap">
-    <h2 id="quoteH">Get a quote</h2>
-    <p>Evergreen is owned by Kyle. Call or text and tell him:</p>
-    <ul>
-      <li>Your address</li>
-      <li>What you need done: a sprinkler fix, a new bed, a tree, lights</li>
-      <li>Whether it’s a home or a business</li>
-    </ul>
-    <div class="actions">
-      <a class="btn primary" href="tel:+14057471674">Call (405) 747-1674</a>
-      <a class="btn ghost" href="sms:+14057471674">Text a photo of the job</a>
+  <div class="wrap quote-grid">
+    <div>
+      <h2 id="quoteH">Get a quote</h2>
+      <p>Evergreen is owned by Kyle Wanless. Fill in the form and send it to him as a text or an email, or reach him directly.</p>
+      <ul class="direct">
+        <li><a href="tel:+14057471674"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg><span><span>Call (405) 747-1674</span><small>Monday to Friday, 8 AM to 5 PM</small></span></a></li>
+        <li><a href="sms:+14057471674"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></svg><span><span>Text a photo of the job</span><small>Pictures help with a quote</small></span></a></li>
+        <li><a href="mailto:Wanlesslawns@yahoo.com"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg><span><span translate="no">Wanlesslawns@yahoo.com</span><small>Email Kyle</small></span></a></li>
+      </ul>
     </div>
+
+    <form id="quoteForm" novalidate>
+      <div class="field">
+        <label for="qName">Your name</label>
+        <input type="text" id="qName" name="name" autocomplete="name" placeholder="First and last name…" aria-describedby="qNameErr">
+        <p class="err" id="qNameErr" hidden><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg><span>Add your name so Kyle knows who’s asking.</span></p>
+      </div>
+      <div class="field">
+        <label for="qAddr">Job address or town</label>
+        <input type="text" id="qAddr" name="address" autocomplete="address-line1" placeholder="123 W Main St, Stillwater…" aria-describedby="qAddrErr">
+        <p class="err" id="qAddrErr" hidden><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg><span>Add the address or at least the town, so Kyle knows where the job is.</span></p>
+      </div>
+      <fieldset class="field" id="qKind" aria-describedby="qKindErr">
+        <legend>Home or business?</legend>
+        <div class="radios">
+          <label><input type="radio" name="kind" value="Home"> Home</label>
+          <label><input type="radio" name="kind" value="Business"> Business</label>
+        </div>
+        <p class="err" id="qKindErr" hidden><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg><span>Pick home or business.</span></p>
+      </fieldset>
+      <div class="field">
+        <label for="qJob">What do you need done?</label>
+        <p class="hint" id="qJobHint">A new sprinkler system, a repair, mowing, a bed, lights. Rough yard size helps.</p>
+        <textarea id="qJob" name="job" autocomplete="off" placeholder="Front yard sprinkler system, about a quarter acre…" aria-describedby="qJobHint qJobErr"></textarea>
+        <p class="err" id="qJobErr" hidden><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg><span>Tell Kyle what you need done, even in a few words.</span></p>
+      </div>
+      <div class="send">
+        <button class="btn primary" type="submit" value="sms"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></svg><span>Text this to Kyle</span></button>
+        <button class="btn ghost" type="submit" value="email"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg><span>Email this to Kyle</span></button>
+      </div>
+      <div class="result" id="qResult" role="status" aria-live="polite" hidden></div>
+    </form>
   </div>
 </section>
 </main>
@@ -349,9 +464,9 @@ footer{padding:40px 0 calc(112px + env(safe-area-inset-bottom));font-size:.95rem
 <footer>
   <div class="wrap">
     <div class="foot">
-      <p><strong>Evergreen Lawn &amp; Landscape</strong><br>Serving Stillwater, OK 74074</p>
-      <p><a href="tel:+14057471674">(405) 747-1674</a><br>Monday to Friday, 8 AM to 5 PM</p>
-      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Evergreen%20Lawn%20%26%20Landscape%2C%20Stillwater%2C%20OK%2074074">See our reviews on Google</a></p>
+      <p><strong>Evergreen Lawn &amp; Landscape</strong><br>Based in Stillwater, OK 74074<br>Serving Stillwater, Oklahoma City, Tulsa and beyond</p>
+      <p><a href="tel:+14057471674">(405) 747-1674</a><br><a href="mailto:Wanlesslawns@yahoo.com" translate="no">Wanlesslawns@yahoo.com</a><br>Monday to Friday, 8 AM to 5 PM</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Evergreen%20Lawn%20%26%20Landscape%2C%20Stillwater%2C%20OK%2074074" rel="noopener">See our reviews on Google</a></p>
     </div>
     <div class="legal">
       <p>© 2026 Evergreen Lawn &amp; Landscape</p>
@@ -361,53 +476,10 @@ footer{padding:40px 0 calc(112px + env(safe-area-inset-bottom));font-size:.95rem
 </footer>
 
 <nav class="mbar" id="mbar" aria-label="Quick contact">
-  <a class="c" href="tel:+14057471674">Call for a quote</a>
-  <a class="t" href="sms:+14057471674">Text us</a>
+  <a class="c" href="tel:+14057471674"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Call for a quote</a>
+  <a class="t" href="sms:+14057471674"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></svg>Text us</a>
 </nav>
 
-<script>
-(function(){
-  // Concept notice: dismissed for this browser session.
-  var notice=document.getElementById("notice");
-  try{if(sessionStorage.getItem("conceptNoticeDismissed")==="1")notice.hidden=true;}catch(e){}
-  notice.querySelector("button").addEventListener("click",function(){
-    notice.hidden=true;
-    try{sessionStorage.setItem("conceptNoticeDismissed","1");}catch(e){}
-    document.querySelector(".mark").focus();
-  });
-
-  // Mobile bar only once the hero buttons scroll away.
-  var mbar=document.getElementById("mbar"),ha=document.getElementById("heroActions");
-  if("IntersectionObserver" in window){
-    new IntersectionObserver(function(es){mbar.classList.toggle("away",es[0].isIntersecting);}).observe(ha);
-  }
-
-  // Hours by weekday, 0 = Sunday. [open, close] in minutes after midnight, Central Time.
-  var H=[null,[480,1020],[480,1020],[480,1020],[480,1020],[480,1020],null];
-  var DAYS=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
-  function fmt(m){var h=Math.floor(m/60),mm=m%60,ap=h>=12?"PM":"AM";h=h%12||12;return h+(mm?":"+(mm<10?"0":"")+mm:"")+" "+ap;}
-  function status(d,m){
-    var t=H[d];
-    if(t&&m>=t[0]&&m<t[1])return{open:true,text:"Open now until "+fmt(t[1])};
-    if(t&&m<t[0])return{open:false,text:"Closed now. Opens today at "+fmt(t[0])};
-    for(var i=1;i<=7;i++){var n=(d+i)%7;if(H[n])return{open:false,text:"Closed now. Opens "+(i===1?"tomorrow":DAYS[n])+" at "+fmt(H[n][0])};}
-    return{open:false,text:"Call for hours"};
-  }
-  function nowCT(){
-    var p=new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",weekday:"short",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(new Date()),o={};
-    p.forEach(function(x){o[x.type]=x.value;});
-    return{d:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(o.weekday),m:(+o.hour%24)*60+(+o.minute)};
-  }
-  window.evergreenStatus=status;
-  function paint(){
-    var n=nowCT(),s=status(n.d,n.m),el=document.getElementById("status"),sp=el.querySelector("span");
-    el.className="status"+(s.open?" open":"");
-    if(sp.textContent!==s.text)sp.textContent=s.text;
-    var rows=document.querySelectorAll("#hours tr");
-    for(var i=0;i<rows.length;i++){rows[i].classList.toggle("today",+rows[i].getAttribute("data-d")===n.d);}
-  }
-  try{paint();setInterval(paint,60000);}catch(e){}
-})();
-</script>
+<script src="site.js" defer></script>
 </body>
 </html>

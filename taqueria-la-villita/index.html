@@ -3,17 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; frame-src https://www.google.com; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex, nofollow">
 <title>Taqueria Express La Villita #2 | Taco truck on E 6th Ave, Stillwater OK</title>
 <meta name="description" content="Taqueria Express La Villita #2 is Raul’s taco truck in the AutoZone lot at 1023 E 6th Ave, Stillwater, OK. Al pastor tacos, tortas, quesadillas, quesabirria and aguas frescas. Open daily 10:30 AM to 9 PM.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Taqueria Express La Villita #2, Stillwater OK">
 <meta property="og:description" content="Al pastor tacos, quesabirria and aguas frescas in the AutoZone lot on E 6th Ave. Open daily 10:30 AM to 9 PM.">
+<meta property="og:url" content="https://taitkegans.github.io/Stillwater/taqueria-la-villita/">
 <meta name="theme-color" content="#222428">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23B5165A'/%3E%3Crect x='4' y='14' width='24' height='13' rx='1' fill='%23FBFBF8'/%3E%3Ctext x='16' y='25' font-family='Arial' font-weight='900' font-size='11' text-anchor='middle' fill='%2316171A'%3E%232%3C/text%3E%3Crect x='4' y='5' width='24' height='5' fill='%23F2C522'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bungee&amp;family=Work+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%239E124E'/%3E%3Crect x='4' y='14' width='24' height='13' rx='1' fill='%23FBFBF8'/%3E%3Ctext x='16' y='25' font-family='Arial' font-weight='900' font-size='11' text-anchor='middle' fill='%2316171A'%3E%232%3C/text%3E%3Crect x='4' y='5' width='24' height='5' fill='%23F2C522'/%3E%3C/svg%3E">
+<script src="site.js" defer></script>
+<link rel="preload" href="fonts/work-sans-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -38,13 +40,17 @@
       "closes": "21:00"
     }
   ],
-  "founder": {"@type": "Person", "name": "Raul"},
   "hasMap": "https://www.google.com/maps/search/?api=1&query=Taqueria%20Express%20La%20Villita%20%232%201023%20E%206th%20Ave%20Stillwater%20OK%2074074"
 }
 </script>
 <style>
+@font-face{font-family:"Bungee";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/bungee-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Work Sans";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/work-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Work Sans";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/work-sans-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Work Sans";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/work-sans-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Work Sans";font-style:normal;font-weight:800;font-display:swap;src:url(fonts/work-sans-latin-800-normal.woff2) format("woff2")}
 :root{
-  --asphalt:#2C2E33; --tar:#222428; --stripe:#F2C522; --jamaica:#B5165A; --jamaica-dk:#8E1046;
+  --asphalt:#2C2E33; --tar:#222428; --stripe:#F2C522; --stripe-hi:#F7D85E; --jamaica:#9E124E; --jamaica-dk:#7A0D3C;
   --board:#FBFBF8; --ink:#16171A; --curb:#A9ADB4; --white:#F4F4F1; --line:#3C3F46;
   --sign:"Bungee", "Arial Black", Impact, sans-serif;
   --body:"Work Sans", "Segoe UI", system-ui, sans-serif;
@@ -52,24 +58,27 @@
   --head:4rem;
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;touch-action:manipulation;-webkit-tap-highlight-color:rgba(242,197,34,.25);scroll-behavior:smooth}
-body{margin:0;background:var(--asphalt);color:var(--white);font:400 1.0625rem/1.55 var(--body)}
+html{color-scheme:dark;-webkit-text-size-adjust:100%;touch-action:manipulation;-webkit-tap-highlight-color:rgba(242,197,34,.25);scroll-behavior:smooth}
+body{margin:0;background:var(--asphalt);color:var(--white);font:400 1.0625rem/1.55 var(--body);overflow-wrap:break-word}
 a{color:var(--stripe)}
-a:hover{color:#F7D85E}
+a:hover{color:var(--stripe-hi)}
 :focus-visible{outline:3px solid var(--stripe);outline-offset:3px;border-radius:var(--r1)}
+main:focus{outline:none}
 h1,h2,h3{margin:0;line-height:1.1;text-wrap:balance}
 h2{font:800 clamp(1.75rem,5vw,2.4rem)/1.1 var(--body);letter-spacing:-.02em;margin-bottom:1rem}
 p{margin:0 0 1rem}
 .wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+.vh{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .skip{position:absolute;left:-999px;top:0}
 .skip:focus{left:1rem;top:1rem;background:var(--stripe);color:var(--ink);padding:.5rem 1rem;z-index:50}
 [id]{scroll-margin-top:calc(var(--head) + 1rem)}
+.i{width:1.15em;height:1.15em;flex:none}
 
 /* concept notice */
 .concept{background:var(--board);color:var(--ink);font-size:.875rem;line-height:1.35}
 .concept .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.4rem;padding-bottom:.4rem}
 .concept p{margin:0}
-.concept button{flex:none;width:2rem;height:2rem;border:0;border-radius:var(--r1);background:transparent;color:inherit;font:400 1.4rem/1 var(--body);cursor:pointer}
+.concept button{flex:none;display:grid;place-items:center;width:2.25rem;height:2.25rem;border:0;border-radius:var(--r1);background:transparent;color:inherit;cursor:pointer}
 .concept button:hover{background:rgba(22,23,26,.08)}
 .concept button:focus-visible{outline-color:var(--jamaica)}
 
@@ -80,18 +89,18 @@ p{margin:0 0 1rem}
 .logo:hover{color:var(--board)}
 .logo b{font-weight:400;color:var(--stripe)}
 .nav{display:flex;gap:1rem}
-.nav a{color:var(--white);text-decoration:none;font-weight:700;font-size:.95rem;padding:.4rem 0}
+.nav a{color:var(--white);text-decoration:none;font-weight:700;font-size:.95rem;padding:.6rem 0}
 .nav a:hover{color:var(--stripe);text-decoration:underline;text-underline-offset:.25em}
 .site-head .head-call{display:none}
 
 /* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:3.25rem;padding:.8rem 1.35rem;border-radius:var(--r2);font:800 1.0625rem/1 var(--body);text-decoration:none;border:2px solid var(--stripe);transition:background-color .15s,color .15s,border-color .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:3.25rem;padding:.8rem 1.35rem;border-radius:var(--r2);font:800 1.0625rem/1 var(--body);text-decoration:none;border:2px solid var(--stripe);cursor:pointer;transition:background-color .15s,color .15s,border-color .15s}
 .btn-main{background:var(--stripe);color:var(--ink)}
-.btn-main:hover{background:#F7D85E;border-color:#F7D85E;color:var(--ink)}
+.btn-main:hover{background:var(--stripe-hi);border-color:var(--stripe-hi);color:var(--ink)}
 .btn-alt{color:var(--white);border-color:var(--curb);background:transparent}
 .btn-alt:hover{color:var(--white);border-color:var(--white);background:rgba(255,255,255,.06)}
-.btn svg{width:1.15em;height:1.15em;flex:none}
-.btn-sm{min-height:2.5rem;padding:.5rem .9rem;font-size:.95rem}
+.btn-sm{min-height:2.75rem;padding:.5rem .9rem;font-size:.95rem}
+.btn:active{transform:translateY(1px)}
 
 /* hero */
 .hero{padding:2.5rem 0 3.5rem}
@@ -129,23 +138,39 @@ section{padding:4rem 0}
 
 /* location */
 .visit{display:grid;gap:2.5rem}
-.map{position:relative;aspect-ratio:3/2;border-radius:var(--r2);overflow:hidden;background:var(--tar);border:1px solid var(--line)}
-.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map{position:relative;width:100%;height:17rem;border-radius:var(--r2);overflow:hidden;background:var(--tar);border:1px solid var(--line)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;visibility:hidden}
+.map.is-loaded iframe{visibility:visible}
+.map-face{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:1rem;padding:1.5rem}
+/* painted parking stalls, like the lot the truck sits in */
+.map-face::before{content:"";position:absolute;left:0;right:0;top:0;height:4.5rem;background:repeating-linear-gradient(90deg,var(--stripe) 0 4px,transparent 4px 72px);background-position:24px 0;opacity:.85}
+.map-pin{display:flex;align-items:flex-start;gap:.6rem;font:800 clamp(1.3rem,3.2vw,1.6rem)/1.2 var(--body);letter-spacing:-.01em;margin:0}
+.map-pin .i{color:var(--stripe);margin-top:.15rem}
+.map-note{color:var(--curb);font-size:.95rem;margin:0}
+.map-face .btn{align-self:flex-start}
+.map.is-loaded .map-face{display:none}
+.map .spin{display:none}
+.map.is-loading .spin{display:block;animation:spin 1s linear infinite}
+.map.is-loading .show-ico{display:none}
+.map.is-loading .btn{cursor:progress}
+@keyframes spin{to{transform:rotate(360deg)}}
 address{font-style:normal;font-size:1.25rem;line-height:1.45;margin-bottom:.75rem}
 .visit h3{font:800 1.125rem/1.3 var(--body);margin:2rem 0 .5rem}
 table{border-collapse:collapse;width:100%;max-width:24rem;font-variant-numeric:tabular-nums}
-td{padding:.5rem .75rem;border-bottom:1px solid var(--line)}
-td:last-child{text-align:right}
-tr.today td{background:var(--stripe);color:var(--ink);font-weight:800;border-color:transparent}
-tr.today td:first-child{border-radius:var(--r1) 0 0 var(--r1)}
-tr.today td:last-child{border-radius:0 var(--r1) var(--r1) 0}
+th,td{padding:.5rem .75rem;border-bottom:1px solid var(--line);font-weight:400;text-align:left}
+td{text-align:right}
+tr.today th,tr.today td{background:var(--stripe);color:var(--ink);font-weight:800;border-color:transparent}
+tr.today th{border-radius:var(--r1) 0 0 var(--r1)}
+tr.today td{border-radius:0 var(--r1) var(--r1) 0}
 .links{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem;margin-top:1.75rem}
+.tlink{display:inline-flex;align-items:center;gap:.45rem;padding:.5rem 0;font-weight:700}
 
 /* footer */
 footer{background:var(--tar);padding:3rem 0 2rem;font-size:.95rem}
 .foot{display:grid;gap:1.5rem}
 .foot p{margin:0 0 .35rem}
 .foot .name{font-weight:800;font-size:1.125rem;margin-bottom:.5rem}
+.foot a{display:inline-block;padding:.25rem 0}
 .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--line);color:var(--curb);font-size:.875rem}
 .legal p{margin:.2rem 0}
 
@@ -158,6 +183,12 @@ body{padding-bottom:calc(4.5rem + env(safe-area-inset-bottom))}
 @media (max-width:420px){
   .logo .long{display:none}
   .nav{gap:.85rem}
+}
+@media (max-width:380px){
+  .site-head .wrap{gap:.6rem}
+  .logo{font-size:.9rem;padding:.3rem .45rem}
+  .nav{gap:.65rem}
+  .nav a{font-size:.9rem}
 }
 @media (min-width:800px){
   body{padding-bottom:0}
@@ -173,6 +204,7 @@ body{padding-bottom:calc(4.5rem + env(safe-area-inset-bottom))}
   section{padding:5rem 0}
   .two{grid-template-columns:minmax(16rem,1fr) 1.4fr;gap:4rem}
   .visit{grid-template-columns:1.35fr 1fr;gap:3.5rem;align-items:start}
+  .map{height:auto;aspect-ratio:3/2}
   .foot{grid-template-columns:1.2fr 1fr 1fr}
 }
 @media (prefers-reduced-motion:reduce){
@@ -187,13 +219,9 @@ body{padding-bottom:calc(4.5rem + env(safe-area-inset-bottom))}
 <div class="concept" id="concept" role="region" aria-label="About this site">
   <div class="wrap">
     <p>Concept site for Taqueria Express La Villita #2, made by Tait Kegans. Not the official site yet.</p>
-    <button type="button" id="concept-x" aria-label="Dismiss notice">×</button>
+    <button type="button" id="concept-x" aria-label="Dismiss notice"><svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
   </div>
 </div>
-<script>
-(function(){var b=document.getElementById("concept");try{if(sessionStorage.getItem("concept-dismissed")==="1")b.hidden=true;}catch(e){}
-document.getElementById("concept-x").addEventListener("click",function(){b.hidden=true;try{sessionStorage.setItem("concept-dismissed","1");}catch(e){}});})();
-</script>
 
 <header class="site-head">
   <div class="wrap">
@@ -203,27 +231,27 @@ document.getElementById("concept-x").addEventListener("click",function(){b.hidde
       <a href="#hours">Hours</a>
       <a href="#location">Location</a>
     </nav>
-    <a class="btn btn-alt btn-sm head-call" href="tel:+14055006483"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(405) 500-6483</a>
+    <a class="btn btn-alt btn-sm head-call" href="tel:+14055006483"><svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>(405) 500-6483</a>
   </div>
 </header>
 
-<main id="main">
+<main id="main" tabindex="-1">
   <section class="hero" id="top" aria-labelledby="hero-h">
     <div class="wrap hero-grid">
       <div>
         <h1 id="hero-h">Al pastor tacos in the AutoZone lot on East 6th</h1>
         <p class="lede">Raul’s truck at 1023&nbsp;E&nbsp;6th&nbsp;Ave serves tacos, tortas, quesadillas, quesabirria and aguas frescas, every day of the week.</p>
-        <p class="status"><i aria-hidden="true"></i><span id="status" aria-live="polite">Open daily, 10:30 AM to 9 PM</span></p>
+        <p class="status"><i aria-hidden="true"></i><span id="status" aria-live="polite">Open daily, 10:30 AM to 9 PM. Hours below.</span></p>
         <div class="actions" id="hero-actions">
-          <a class="btn btn-main" href="tel:+14055006483"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (405) 500-6483</a>
-          <a class="btn btn-alt" href="https://www.google.com/maps/dir/?api=1&amp;destination=1023%20E%206th%20Ave%2C%20Stillwater%2C%20OK%2074074">Get directions</a>
+          <a class="btn btn-main" href="tel:+14055006483"><svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Call (405) 500-6483</a>
+          <a class="btn btn-alt" href="https://www.google.com/maps/dir/?api=1&amp;destination=1023%20E%206th%20Ave%2C%20Stillwater%2C%20OK%2074074" rel="noopener"><svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/></svg>Get directions</a>
         </div>
       </div>
       <div class="sign" aria-hidden="true">
         <div class="cabinet"><span>Taqueria Express</span><strong>La Villita <b>#2</b></strong></div>
         <div class="letterboard">
-          <div class="line" data-t="AL PASTOR"></div>
-          <div class="line live" id="board-live" data-t="10:30 TO 9"></div>
+          <div class="line" data-t="AL PASTOR" data-shown="AL PASTOR"><span>A</span><span>L</span><span class="sp"></span><span>P</span><span>A</span><span>S</span><span>T</span><span>O</span><span>R</span></div>
+          <div class="line live" id="board-live" data-t="10:30 TO 9" data-shown="10:30 TO 9"><span>1</span><span>0</span><span>:</span><span>3</span><span>0</span><span class="sp"></span><span>T</span><span>O</span><span class="sp"></span><span>9</span></div>
         </div>
         <div class="post"></div>
       </div>
@@ -238,10 +266,10 @@ document.getElementById("concept-x").addEventListener("click",function(){b.hidde
       </div>
       <ul class="menu">
         <li>Al pastor tacos</li>
-        <li>Quesabirria</li>
-        <li>Tortas</li>
-        <li>Quesadillas</li>
-        <li>Aguas frescas</li>
+        <li lang="es">Quesabirria</li>
+        <li lang="es">Tortas</li>
+        <li lang="es">Quesadillas</li>
+        <li lang="es">Aguas frescas</li>
       </ul>
     </div>
   </section>
@@ -250,28 +278,33 @@ document.getElementById("concept-x").addEventListener("click",function(){b.hidde
     <div class="wrap">
       <h2 id="loc-h">Hours and location</h2>
       <div class="visit">
-        <div class="map">
-          <iframe src="https://www.google.com/maps?q=Taqueria+Express+La+Villita+%232+1023+E+6th+Ave+Stillwater+OK+74074&amp;output=embed" loading="lazy" title="Map to Taqueria Express La Villita #2, 1023 E 6th Ave" width="600" height="400" style="border:0" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="map" id="map" data-src="https://www.google.com/maps?q=Taqueria+Express+La+Villita+%232+1023+E+6th+Ave+Stillwater+OK+74074&amp;output=embed" data-title="Map to Taqueria Express La Villita #2, 1023 E 6th Ave">
+          <div class="map-face">
+            <p class="map-pin"><svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg><span>AutoZone lot, 1023 E 6th Ave</span></p>
+            <p class="map-note">The map comes from Google and only loads when you ask for it.</p>
+            <button type="button" class="btn btn-alt btn-sm" id="map-btn" aria-describedby="map-msg"><svg class="i show-ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></svg><svg class="i spin" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg><span class="label">Show map</span></button>
+            <p class="vh" id="map-msg" aria-live="polite"></p>
+          </div>
         </div>
         <div>
           <address>1023 E 6th Ave<br>Stillwater, OK 74074</address>
           <p class="muted">The truck is in the AutoZone parking lot.</p>
           <h3 id="hours">Hours</h3>
           <table>
-            <caption class="skip">Opening hours</caption>
+            <caption class="vh">Opening hours</caption>
             <tbody id="hours-rows">
-              <tr data-d="1"><td>Monday</td><td>10:30 AM – 9 PM</td></tr>
-              <tr data-d="2"><td>Tuesday</td><td>10:30 AM – 9 PM</td></tr>
-              <tr data-d="3"><td>Wednesday</td><td>10:30 AM – 9 PM</td></tr>
-              <tr data-d="4"><td>Thursday</td><td>10:30 AM – 9 PM</td></tr>
-              <tr data-d="5"><td>Friday</td><td>10:30 AM – 9 PM</td></tr>
-              <tr data-d="6"><td>Saturday</td><td>10:30 AM – 9 PM</td></tr>
-              <tr data-d="0"><td>Sunday</td><td>10:30 AM – 9 PM</td></tr>
+              <tr data-d="1"><th scope="row">Monday</th><td>10:30 AM – 9 PM</td></tr>
+              <tr data-d="2"><th scope="row">Tuesday</th><td>10:30 AM – 9 PM</td></tr>
+              <tr data-d="3"><th scope="row">Wednesday</th><td>10:30 AM – 9 PM</td></tr>
+              <tr data-d="4"><th scope="row">Thursday</th><td>10:30 AM – 9 PM</td></tr>
+              <tr data-d="5"><th scope="row">Friday</th><td>10:30 AM – 9 PM</td></tr>
+              <tr data-d="6"><th scope="row">Saturday</th><td>10:30 AM – 9 PM</td></tr>
+              <tr data-d="0"><th scope="row">Sunday</th><td>10:30 AM – 9 PM</td></tr>
             </tbody>
           </table>
           <div class="links">
-            <a class="btn btn-main" href="https://www.google.com/maps/dir/?api=1&amp;destination=1023%20E%206th%20Ave%2C%20Stillwater%2C%20OK%2074074">Get directions</a>
-            <a href="tel:+14055006483">Call (405) 500-6483</a>
+            <a class="btn btn-main" href="https://www.google.com/maps/dir/?api=1&amp;destination=1023%20E%206th%20Ave%2C%20Stillwater%2C%20OK%2074074" rel="noopener"><svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/></svg>Get directions</a>
+            <a class="tlink" href="tel:+14055006483">Call (405) 500-6483</a>
           </div>
         </div>
       </div>
@@ -292,7 +325,7 @@ document.getElementById("concept-x").addEventListener("click",function(){b.hidde
         <p>10:30 AM – 9 PM</p>
       </div>
       <div>
-        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Taqueria%20Express%20La%20Villita%20%232%201023%20E%206th%20Ave%20Stillwater%20OK%2074074">See our reviews on Google</a></p>
+        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Taqueria%20Express%20La%20Villita%20%232%201023%20E%206th%20Ave%20Stillwater%20OK%2074074" rel="noopener">See our reviews on Google</a></p>
       </div>
     </div>
     <div class="legal">
@@ -304,51 +337,7 @@ document.getElementById("concept-x").addEventListener("click",function(){b.hidde
 
 <nav class="mbar" id="mbar" aria-label="Quick actions">
   <a class="btn btn-main" href="tel:+14055006483">Call</a>
-  <a class="btn btn-alt" href="https://www.google.com/maps/dir/?api=1&amp;destination=1023%20E%206th%20Ave%2C%20Stillwater%2C%20OK%2074074">Get directions</a>
+  <a class="btn btn-alt" href="https://www.google.com/maps/dir/?api=1&amp;destination=1023%20E%206th%20Ave%2C%20Stillwater%2C%20OK%2074074" rel="noopener">Get directions</a>
 </nav>
-
-<script>
-(function(){
-  // minutes after midnight, index 0 = Sunday. Daily 10:30 AM to 9 PM.
-  var H=[[630,1260],[630,1260],[630,1260],[630,1260],[630,1260],[630,1260],[630,1260]];
-  var DAYS=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
-  function fmt(m){var h=Math.floor(m/60)%24,mm=m%60,ap=h>=12?"PM":"AM";h=h%12||12;return h+(mm?":"+(mm<10?"0":"")+mm:"")+" "+ap;}
-  function local(d){
-    var p={};
-    new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",weekday:"short",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(d).forEach(function(x){p[x.type]=x.value;});
-    return {day:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(p.weekday),min:(parseInt(p.hour,10)%24)*60+parseInt(p.minute,10)};
-  }
-  function status(d){
-    var n=local(d),t=H[n.day];
-    if(t&&n.min>=t[0]&&n.min<t[1]) return {open:true,day:n.day,board:"OPEN TIL "+fmt(t[1]),text:(t[1]-n.min<=30?"Open now, closing at ":"Open now until ")+fmt(t[1])};
-    if(t&&n.min<t[0]) return {open:false,day:n.day,board:"OPENS "+fmt(t[0]),text:"Closed now. Opens today at "+fmt(t[0])};
-    for(var i=1;i<=7;i++){var k=(n.day+i)%7;if(H[k]) return {open:false,day:n.day,board:"OPENS "+fmt(H[k][0]),text:"Closed now. Opens "+(i===1?"tomorrow":DAYS[k])+" at "+fmt(H[k][0])};}
-    return {open:false,day:n.day,board:"CALL US",text:"Call for hours"};
-  }
-  window.__status=status;
-  function tiles(el,txt){
-    if(el.getAttribute("data-shown")===txt) return;
-    el.textContent="";el.setAttribute("data-shown",txt);
-    for(var i=0;i<txt.length;i++){var s=document.createElement("span");if(txt[i]===" ")s.className="sp";else s.textContent=txt[i];el.appendChild(s);}
-  }
-  var lines=document.querySelectorAll(".line");
-  for(var i=0;i<lines.length;i++) tiles(lines[i],lines[i].getAttribute("data-t"));
-  var live=document.getElementById("board-live"),el=document.getElementById("status");
-  function paint(){
-    var s=status(new Date());
-    if(el.textContent!==s.text) el.textContent=s.text;
-    tiles(live,s.board);
-    document.body.classList.toggle("is-open",s.open);
-    var rows=document.querySelectorAll("#hours-rows tr");
-    for(var j=0;j<rows.length;j++){var on=+rows[j].getAttribute("data-d")===s.day;rows[j].classList.toggle("today",on);if(on)rows[j].setAttribute("aria-current","date");else rows[j].removeAttribute("aria-current");}
-  }
-  paint();setInterval(paint,60000);
-
-  var bar=document.getElementById("mbar"),cta=document.getElementById("hero-actions");
-  if("IntersectionObserver" in window){
-    new IntersectionObserver(function(e){bar.classList.toggle("show",!e[0].isIntersecting);}).observe(cta);
-  }else{bar.classList.add("show");}
-})();
-</script>
 </body>
 </html>

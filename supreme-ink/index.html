@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; frame-src https://www.google.com; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Supreme Ink Stillwater | Custom tattoos in Stillwater, OK</title>
-<meta name="description" content="Supreme Ink Stillwater: custom tattoos, portraits and line work by Kristian. 2324 W 7th Ave, Stillwater, OK. Private studio, by appointment. Call (405) 492-2568 to book a consult.">
+<meta name="description" content="Supreme Ink Stillwater: a private tattoo studio at 2324 W 7th Ave, Stillwater, OK. Custom tattoos, portraits and line work by Kristian, by appointment only. Call (405) 492-2568 to book a consult.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Supreme Ink Stillwater">
-<meta property="og:description" content="Custom tattoos, portraits and line work by Kristian. 2324 W 7th Ave, Stillwater, OK. Call (405) 492-2568 to book a consult.">
+<meta property="og:description" content="Private tattoo studio, by appointment only. Custom tattoos, portraits and line work by Kristian. Call (405) 492-2568 to book a consult.">
 <meta name="theme-color" content="#F5F4F8">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F5F4F8'/%3E%3Cpath d='M4 22C10 22 12 8 17 9S15 24 21 22 26 12 28 12' fill='none' stroke='%235436A8' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Hanken+Grotesk:wght@400..700&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/bodoni-moda-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "TattooParlor",
   "name": "Supreme Ink Stillwater",
-  "description": "Custom tattoos, portraits and line work.",
+  "description": "Private tattoo studio, by appointment only. Custom tattoos, portraits and line work.",
   "telephone": "+1-405-492-2568",
   "address": {
     "@type": "PostalAddress",
@@ -29,18 +29,13 @@
     "postalCode": "74074",
     "addressCountry": "US"
   },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      "opens": "12:00",
-      "closes": "21:00"
-    }
-  ],
   "employee": { "@type": "Person", "name": "Kristian", "jobTitle": "Tattoo artist" }
 }
 </script>
 <style>
+@font-face{font-family:"Bodoni Moda";font-style:normal;font-display:swap;font-weight:400 900;src:url(fonts/bodoni-moda-latin-opsz-normal.woff2) format("woff2-variations"),url(fonts/bodoni-moda-latin-opsz-normal.woff2) format("woff2")}
+@font-face{font-family:"Bodoni Moda";font-style:italic;font-display:swap;font-weight:400 900;src:url(fonts/bodoni-moda-latin-opsz-italic.woff2) format("woff2-variations"),url(fonts/bodoni-moda-latin-opsz-italic.woff2) format("woff2")}
+@font-face{font-family:"Hanken Grotesk";font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/hanken-grotesk-latin-wght-normal.woff2) format("woff2-variations"),url(fonts/hanken-grotesk-latin-wght-normal.woff2) format("woff2")}
 :root{
   --paper:#F5F4F8; --sheet:#FFFFFF; --violet:#5436A8; --violet-dk:#3F2785; --ink:#1F1833; --lilac:#CBC4E0; --blush:#EFD9CF; --muted:#5B5470;
   --serif:"Bodoni Moda",Didot,"Bodoni 72",Georgia,serif; --sans:"Hanken Grotesk",system-ui,sans-serif;
@@ -49,7 +44,7 @@
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;touch-action:manipulation;-webkit-tap-highlight-color:rgba(84,54,168,.15)}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:1.0625rem;line-height:1.6}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:1.0625rem;line-height:1.6;overflow-wrap:break-word}
 a{color:var(--violet);text-underline-offset:.2em}
 a:hover{color:var(--violet-dk)}
 :focus-visible{outline:2px solid var(--violet);outline-offset:3px}
@@ -57,6 +52,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;line-height:1.05;font
 h2{font-size:clamp(2rem,5.5vw,3rem);letter-spacing:-.015em;margin-bottom:.5em}
 h3{font-size:1.4rem}
 p{margin:0 0 1em;max-width:58ch}
+.i{width:20px;height:20px;flex:none}
 .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
 .skip{position:absolute;left:-999px;top:8px;z-index:50;background:var(--sheet);color:var(--ink);padding:8px 12px;border-radius:var(--r-md)}
 .skip:focus{left:12px}
@@ -68,7 +64,7 @@ a[href^="tel:"]{white-space:nowrap}
 .notice{background:var(--ink);color:#DCD6EC;font-size:.9rem}
 .notice .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:40px}
 .notice p{margin:0;padding:8px 0}
-.notice button{flex:none;display:grid;place-items:center;width:36px;height:36px;background:none;border:0;color:#fff;cursor:pointer;border-radius:var(--r-md)}
+.notice button{flex:none;display:grid;place-items:center;width:40px;height:40px;background:none;border:0;color:#fff;cursor:pointer;border-radius:var(--r-md)}
 .notice button:hover{background:rgba(255,255,255,.1)}
 .notice button:focus-visible{outline-color:#fff}
 
@@ -79,7 +75,8 @@ a[href^="tel:"]{white-space:nowrap}
 .nav{display:none;gap:24px}
 .nav a{color:var(--ink);text-decoration:none;font-weight:500}
 .nav a:hover{color:var(--violet);text-decoration:underline}
-.head-call{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1.5px solid var(--violet);border-radius:var(--r-md);color:var(--violet);font-weight:600;text-decoration:none;font-variant-numeric:tabular-nums}
+.head-call{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1.5px solid var(--violet);border-radius:var(--r-md);color:var(--violet);font-weight:600;text-decoration:none;font-variant-numeric:tabular-nums}
+.head-call .i{width:18px;height:18px}
 .head-call:hover{background:var(--sheet)}
 
 /* hero */
@@ -94,18 +91,18 @@ a[href^="tel:"]{white-space:nowrap}
 }
 .intro{display:grid;gap:28px;margin-top:22px}
 .lede{font-size:1.25rem;line-height:1.45;max-width:32ch;margin:0 0 14px}
-.status{display:flex;align-items:center;gap:10px;font-weight:600;margin:0 0 20px}
-.status i{width:9px;height:9px;border-radius:50%;background:#A39DB5;flex:none}
-.status.open i{background:#2F8F5B}
+.appt{display:flex;align-items:center;gap:10px;font-weight:600;margin:0 0 20px;color:var(--violet-dk)}
 .actions{display:flex;flex-wrap:wrap;gap:10px}
-.btn{flex:1 1 160px;display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:10px 24px;border-radius:var(--r-md);font-weight:600;font-size:1.05rem;text-decoration:none;border:1.5px solid var(--violet);text-align:center;line-height:1.2;transition:background-color .15s,color .15s}
+.btn{flex:1 1 160px;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:10px 24px;border-radius:var(--r-md);font:inherit;font-weight:600;font-size:1.05rem;text-decoration:none;border:1.5px solid var(--violet);text-align:center;line-height:1.2;cursor:pointer;transition:background-color .15s,color .15s}
 .btn.primary{background:var(--violet);color:#fff}
 .btn.primary:hover{background:var(--violet-dk);color:#fff}
 .btn.ghost{color:var(--violet);background:transparent}
 .btn.ghost:hover{background:var(--sheet)}
+.btn[disabled]{cursor:progress;color:var(--muted);border-color:var(--muted);background:var(--paper)}
 .visit-card{border-top:1px solid var(--lilac);padding-top:18px;font-size:1rem;color:var(--muted)}
 .visit-card p{margin:0 0 .5em}
 .visit-card strong{color:var(--ink);font-weight:600}
+.visit-card a{display:inline-flex;align-items:center;gap:8px;min-height:44px}
 
 section{padding:64px 0}
 .rule{border-top:1px solid var(--lilac)}
@@ -125,15 +122,19 @@ section{padding:64px 0}
 .steps h3{font-size:1.3rem;margin-bottom:.25em}
 .steps p{margin:0}
 
-/* hours + location */
+/* location */
 .visit{display:grid;gap:40px}
-.hours{border-collapse:collapse;width:100%;max-width:420px;font-variant-numeric:tabular-nums;margin-bottom:28px}
-.hours th,.hours td{text-align:left;padding:9px 4px;border-bottom:1px solid var(--lilac);font-weight:400}
-.hours tr.today th,.hours tr.today td{font-weight:700;color:var(--violet-dk)}
-.hours tr.today th::after{content:" (today)";font-weight:400}
-address{font-style:normal;font-size:1.2rem;line-height:1.45;margin-bottom:18px}
-.map{position:relative;aspect-ratio:4/3;background:#E8E5F0;border:1px solid var(--lilac);border-radius:var(--r-md);overflow:hidden}
+.by-appt{font-family:var(--serif);font-size:clamp(1.5rem,4vw,2rem);font-style:italic;line-height:1.15;margin:0 0 .4em;color:var(--violet-dk)}
+address{font-style:normal;font-size:1.2rem;line-height:1.45;margin:24px 0 18px}
+.map{position:relative;width:100%;aspect-ratio:4/3;min-height:300px;background-color:#EEEBF4;background-image:linear-gradient(#DDD8EA 2px,transparent 2px),linear-gradient(90deg,#DDD8EA 2px,transparent 2px),linear-gradient(#E6E2EF 1px,transparent 1px),linear-gradient(90deg,#E6E2EF 1px,transparent 1px);background-size:96px 96px,96px 96px,24px 24px,24px 24px;border:1px solid var(--lilac);border-radius:var(--r-md);overflow:hidden}
 .map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map-facade{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px;text-align:center}
+.map.loaded .map-facade{display:none}
+.pin{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--violet);color:#fff}
+.pin .i{width:24px;height:24px}
+.map-facade p{margin:0;background:var(--sheet);padding:6px 12px;border-radius:var(--r-md);line-height:1.4}
+.map-facade .btn{flex:0 0 auto;background:var(--sheet)}
+.map-facade .map-note{font-size:.88rem;color:var(--muted);background:var(--sheet)}
 
 /* footer */
 footer{padding:40px 0 calc(112px + env(safe-area-inset-bottom));border-top:1px solid var(--lilac);font-size:.95rem;color:var(--muted)}
@@ -149,6 +150,7 @@ footer{padding:40px 0 calc(112px + env(safe-area-inset-bottom));border-top:1px s
 .mbar .btn{min-height:50px;font-size:1rem;padding:8px 12px}
 @media (prefers-reduced-motion:reduce){.mbar,.mbar.away{transition:none}}
 
+@media (max-width:400px){.head-call .i{display:none}.head-call{padding:0 10px}}
 @media (min-width:760px){.nav{display:flex}}
 @media (min-width:860px){
   .hero{padding:56px 0 76px}
@@ -181,31 +183,31 @@ footer{padding:40px 0 calc(112px + env(safe-area-inset-bottom));border-top:1px s
     <nav class="nav" aria-label="Main">
       <a href="#kristian">Kristian</a>
       <a href="#consult">Consults</a>
-      <a href="#visit">Hours &amp; location</a>
+      <a href="#visit">Location</a>
     </nav>
-    <a class="head-call" href="tel:+14054922568">(405) 492-2568</a>
+    <a class="head-call" href="tel:+14054922568"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>(405) 492-2568</a>
   </div>
 </header>
 
 <main id="main">
 <div class="hero" id="top">
   <div class="wrap">
-    <h1><span translate="no">Supreme Ink</span><small>Tattoo studio in Stillwater, Oklahoma</small></h1>
+    <h1><span translate="no">Supreme Ink</span><small>Private tattoo studio in Stillwater, Oklahoma</small></h1>
     <svg class="stroke" viewBox="0 0 760 80" preserveAspectRatio="none" aria-hidden="true">
       <path pathLength="1" d="M4 58 C90 56 160 62 230 50 C290 39 320 14 356 18 C392 22 386 66 356 69 C326 72 328 30 378 32 C450 36 480 64 570 58 C640 53 690 28 726 32 C752 35 756 58 738 60 C724 62 722 46 734 42 C744 39 752 41 758 44"/>
     </svg>
     <div class="intro">
       <div>
         <p class="lede">Custom tattoos by Kristian: portraits, line work and pieces drawn for you.</p>
-        <p class="status" id="status" role="status" aria-live="polite"><i aria-hidden="true"></i><span>Open Monday to Saturday, noon to 9 PM</span></p>
+        <p class="appt"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v3"/><path d="M16 2v3"/><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/></svg>By appointment only</p>
         <div class="actions" id="heroActions">
-          <a class="btn primary" href="tel:+14054922568">Call to book a consult</a>
-          <a class="btn ghost" href="sms:+14054922568">Text your idea</a>
+          <a class="btn primary" href="tel:+14054922568"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Call to book a consult</a>
+          <a class="btn ghost" href="sms:+14054922568"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></svg>Text your idea</a>
         </div>
       </div>
       <div class="visit-card">
         <p><strong>2324 W 7th Ave</strong><br>Stillwater, OK 74074</p>
-        <p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Supreme%20Ink%20Stillwater%2C%202324%20W%207th%20Ave%2C%20Stillwater%2C%20OK%2074074">Get directions</a></p>
+        <p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Supreme%20Ink%20Stillwater%2C%202324%20W%207th%20Ave%2C%20Stillwater%2C%20OK%2074074" rel="noopener"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/></svg>Get directions</a></p>
       </div>
     </div>
   </div>
@@ -239,26 +241,22 @@ footer{padding:40px 0 calc(112px + env(safe-area-inset-bottom));border-top:1px s
 <section id="visit" aria-labelledby="visitH">
   <div class="wrap visit">
     <div>
-      <h2 id="visitH">Hours &amp; location</h2>
-      <table class="hours" id="hours">
-        <caption class="vh">Studio hours, Central Time</caption>
-        <tbody>
-          <tr data-d="1"><th scope="row">Monday</th><td>Noon to 9 PM</td></tr>
-          <tr data-d="2"><th scope="row">Tuesday</th><td>Noon to 9 PM</td></tr>
-          <tr data-d="3"><th scope="row">Wednesday</th><td>Noon to 9 PM</td></tr>
-          <tr data-d="4"><th scope="row">Thursday</th><td>Noon to 9 PM</td></tr>
-          <tr data-d="5"><th scope="row">Friday</th><td>Noon to 9 PM</td></tr>
-          <tr data-d="6"><th scope="row">Saturday</th><td>Noon to 9 PM</td></tr>
-          <tr data-d="0"><th scope="row">Sunday</th><td>Closed</td></tr>
-        </tbody>
-      </table>
+      <h2 id="visitH">Location</h2>
+      <p class="by-appt">By appointment only</p>
+      <p>Supreme Ink is a private studio with no walk-in hours. Call or text to set up a consult, and come in at the time you book.</p>
       <address>2324 W 7th Ave<br>Stillwater, OK 74074</address>
       <div class="actions">
-        <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Supreme%20Ink%20Stillwater%2C%202324%20W%207th%20Ave%2C%20Stillwater%2C%20OK%2074074">Get directions</a>
+        <a class="btn primary" href="tel:+14054922568"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Call to book a consult</a>
+        <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Supreme%20Ink%20Stillwater%2C%202324%20W%207th%20Ave%2C%20Stillwater%2C%20OK%2074074" rel="noopener"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/></svg>Get directions</a>
       </div>
     </div>
-    <div class="map">
-      <iframe src="https://www.google.com/maps?q=Supreme%20Ink%20Stillwater%2C%202324%20W%207th%20Ave%2C%20Stillwater%2C%20OK%2074074&amp;output=embed" loading="lazy" title="Map to Supreme Ink Stillwater, 2324 W 7th Ave" width="600" height="400" style="border:0" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <div class="map" id="map">
+      <div class="map-facade">
+        <span class="pin"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg></span>
+        <p><strong>Supreme Ink Stillwater</strong><br>2324 W 7th Ave, Stillwater</p>
+        <button type="button" class="btn ghost" id="mapBtn" data-src="https://www.google.com/maps?q=Supreme%20Ink%20Stillwater%2C%202324%20W%207th%20Ave%2C%20Stillwater%2C%20OK%2074074&amp;output=embed" data-title="Map to Supreme Ink Stillwater, 2324 W 7th Ave"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></svg><span>Show map</span></button>
+        <p class="map-note" id="mapNote" role="status" aria-live="polite">The map loads from Google when you ask for it.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -268,8 +266,8 @@ footer{padding:40px 0 calc(112px + env(safe-area-inset-bottom));border-top:1px s
   <div class="wrap">
     <div class="foot">
       <p><strong translate="no">Supreme Ink Stillwater</strong><br>2324 W 7th Ave<br>Stillwater, OK 74074</p>
-      <p><a href="tel:+14054922568">(405) 492-2568</a><br>Monday to Saturday, noon to 9 PM<br>Closed Sunday</p>
-      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Supreme%20Ink%20Stillwater%2C%202324%20W%207th%20Ave%2C%20Stillwater%2C%20OK%2074074">See our reviews on Google</a></p>
+      <p><a href="tel:+14054922568">(405) 492-2568</a><br>By appointment only</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Supreme%20Ink%20Stillwater%2C%202324%20W%207th%20Ave%2C%20Stillwater%2C%20OK%2074074" rel="noopener">See our reviews on Google</a></p>
     </div>
     <div class="legal">
       <p>© 2026 Supreme Ink Stillwater</p>
@@ -279,51 +277,10 @@ footer{padding:40px 0 calc(112px + env(safe-area-inset-bottom));border-top:1px s
 </footer>
 
 <nav class="mbar" id="mbar" aria-label="Quick contact">
-  <a class="btn primary" href="tel:+14054922568">Book a consult</a>
-  <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Supreme%20Ink%20Stillwater%2C%202324%20W%207th%20Ave%2C%20Stillwater%2C%20OK%2074074">Directions</a>
+  <a class="btn primary" href="tel:+14054922568"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Book a consult</a>
+  <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Supreme%20Ink%20Stillwater%2C%202324%20W%207th%20Ave%2C%20Stillwater%2C%20OK%2074074" rel="noopener"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/></svg>Directions</a>
 </nav>
 
-<script>
-(function(){
-  var notice=document.getElementById("notice");
-  try{if(sessionStorage.getItem("conceptNoticeDismissed")==="1")notice.hidden=true;}catch(e){}
-  notice.querySelector("button").addEventListener("click",function(){
-    notice.hidden=true;
-    try{sessionStorage.setItem("conceptNoticeDismissed","1");}catch(e){}
-    document.querySelector(".mark").focus();
-  });
-
-  var mbar=document.getElementById("mbar"),ha=document.getElementById("heroActions");
-  if("IntersectionObserver" in window){
-    new IntersectionObserver(function(es){mbar.classList.toggle("away",es[0].isIntersecting);}).observe(ha);
-  }
-
-  // 0 = Sunday. [open, close] in minutes after midnight, Central Time.
-  var H=[null,[720,1260],[720,1260],[720,1260],[720,1260],[720,1260],[720,1260]];
-  var DAYS=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
-  function fmt(m){if(m===720)return"noon";var h=Math.floor(m/60),mm=m%60,ap=h>=12?"PM":"AM";h=h%12||12;return h+(mm?":"+(mm<10?"0":"")+mm:"")+" "+ap;}
-  function status(d,m){
-    var t=H[d];
-    if(t&&m>=t[0]&&m<t[1])return{open:true,text:"Open now until "+fmt(t[1])};
-    if(t&&m<t[0])return{open:false,text:"Closed now. Opens today at "+fmt(t[0])};
-    for(var i=1;i<=7;i++){var n=(d+i)%7;if(H[n])return{open:false,text:"Closed now. Opens "+(i===1?"tomorrow":DAYS[n])+" at "+fmt(H[n][0])};}
-    return{open:false,text:"Call for hours"};
-  }
-  function nowCT(){
-    var p=new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",weekday:"short",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(new Date()),o={};
-    p.forEach(function(x){o[x.type]=x.value;});
-    return{d:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(o.weekday),m:(+o.hour%24)*60+(+o.minute)};
-  }
-  window.supremeStatus=status;
-  function paint(){
-    var n=nowCT(),s=status(n.d,n.m),el=document.getElementById("status"),sp=el.querySelector("span");
-    el.className="status"+(s.open?" open":"");
-    if(sp.textContent!==s.text)sp.textContent=s.text;
-    var rows=document.querySelectorAll("#hours tr");
-    for(var i=0;i<rows.length;i++){rows[i].classList.toggle("today",+rows[i].getAttribute("data-d")===n.d);}
-  }
-  try{paint();setInterval(paint,60000);}catch(e){}
-})();
-</script>
+<script src="site.js" defer></script>
 </body>
 </html>

@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-GlMXA/eyoxQCDtidyXp+QIhTNr556bzWkTvD1BddWvc='; frame-src https://www.google.com; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex, nofollow">
 <title>Roscoe’s Feed Shack | Homestyle cafeteria on W 6th Ave, Stillwater</title>
-<meta name="description" content="Roscoe’s Feed Shack at 523 W 6th Ave, Stillwater, OK. Homestyle cafeteria line with family recipes; the food changes every day. Mon–Sat 10:30 AM–8 PM. Call (405) 338-9330.">
+<meta name="description" content="Roscoe’s Feed Shack at 523 W 6th Ave, Stillwater, OK. Homestyle cafeteria line with family recipes; the food changes every day. Mon–Fri 10:30 AM–8 PM, Sat 7:30 AM–8 PM with breakfast. Call (405) 338-9330.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Roscoe’s Feed Shack, Stillwater, OK">
 <meta property="og:description" content="Welcome home. A homestyle cafeteria line on West 6th, cooking from family recipes. (405) 338-9330.">
 <meta name="theme-color" content="#1E3A2B">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231E3A2B'/%3E%3Crect x='8' y='24' width='48' height='26' rx='3' fill='%23C5CACE'/%3E%3Crect x='6' y='40' width='52' height='12' fill='%23EDE2BF' transform='rotate(-4 32 46)'/%3E%3Ctext x='32' y='20' font-family='Georgia' font-weight='700' font-size='16' text-anchor='middle' fill='%23F2CF5B'%3ER%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&amp;family=Zilla+Slab:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/zilla-slab-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -21,6 +21,8 @@
   "name": "Roscoe's Feed Shack",
   "telephone": "+1-405-338-9330",
   "servesCuisine": "Homestyle",
+  "email": "contactus@roscoesfeedshack.com",
+  "foundingDate": "2020-11",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "523 W 6th Ave",
@@ -30,13 +32,19 @@
     "addressCountry": "US"
   },
   "openingHoursSpecification": [
-    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "10:30", "closes": "20:00"}
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "10:30", "closes": "20:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "07:30", "closes": "20:00"}
   ],
-  "founder": {"@type": "Person", "name": "Roscoe"},
+  "founder": {"@type": "Person", "name": "Ross Hendren", "alternateName": "Roscoe"},
   "hasMap": "https://www.google.com/maps/search/?api=1&query=Roscoe%27s%20Feed%20Shack%2C%20523%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074"
 }
 </script>
+<script src="site.js" defer></script>
 <style>
+@font-face{font-family:"Zilla Slab";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/zilla-slab-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Zilla Slab";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/zilla-slab-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Zilla Slab";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/zilla-slab-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Permanent Marker";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/permanent-marker-latin-400-normal.woff2) format("woff2")}
 :root{
   --green:#1E3A2B; --green-2:#2A4D3A; --butter:#F2CF5B; --butter-2:#F7DD88; --sage:#E8ECE0; --sage-2:#D5DCCB;
   --ink:#1E2A22; --muted:#46544A; --steel:#C5CACE; --steel-2:#9AA1A6; --steel-3:#5F676D;
@@ -47,7 +55,7 @@
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;touch-action:manipulation;scroll-padding-top:calc(var(--head) + 1rem)}
-body{margin:0;background:var(--sage);color:var(--ink);font:400 1.125rem/1.6 var(--slab);-webkit-tap-highlight-color:rgba(30,58,43,.15)}
+body{margin:0;background:var(--sage);color:var(--ink);font:400 1.125rem/1.6 var(--slab);-webkit-tap-highlight-color:rgba(30,58,43,.15);overflow-wrap:break-word}
 a{color:var(--green)}
 a:hover{color:var(--green-2)}
 :focus-visible{outline:3px solid var(--focus);outline-offset:3px}
@@ -55,13 +63,16 @@ h1,h2,h3{text-wrap:balance}
 .wrap{max-width:64rem;margin:0 auto;padding:0 1.25rem}
 .skip{position:absolute;left:-999px;top:0}
 .skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:30;border-radius:var(--r)}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.ic{width:20px;height:20px;flex:none}
 
 /* concept notice */
 .concept{background:#13261C;color:#DFE6DA;font-size:.875rem;line-height:1.45}
 .concept .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.4rem;padding-bottom:.4rem}
 .concept p{margin:0}
-.concept button{flex:none;font:600 .875rem var(--slab);color:#DFE6DA;background:transparent;border:1px solid #4F6B5A;border-radius:var(--r);padding:.2rem .65rem;cursor:pointer}
+.concept button{flex:none;font:600 .875rem var(--slab);color:#DFE6DA;background:transparent;border:1px solid #4F6B5A;border-radius:var(--r);padding:.2rem .65rem;min-height:2rem;cursor:pointer}
 .concept button:hover{background:var(--green-2)}
+.concept :focus-visible,.site-head :focus-visible,.hero :focus-visible,.site-foot :focus-visible,.bar :focus-visible{outline-color:var(--butter)}
 .concept[hidden]{display:none}
 
 /* sticky header */
@@ -72,19 +83,24 @@ h1,h2,h3{text-wrap:balance}
 .nav{display:none;gap:1.5rem;font-weight:600}
 .nav a{color:var(--sage);text-decoration:none}
 .nav a:hover{color:var(--butter);text-decoration:underline;text-underline-offset:4px}
-.head-call{display:inline-flex;align-items:center;min-height:2.5rem;padding:0 .9rem;border:2px solid var(--butter);border-radius:var(--r);color:var(--butter);text-decoration:none;font-weight:700;font-size:1rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.head-call{display:inline-flex;align-items:center;gap:.4rem;min-height:2.75rem;padding:0 .9rem;border:2px solid var(--butter);border-radius:var(--r);color:var(--butter);text-decoration:none;font-weight:700;font-size:1rem;font-variant-numeric:tabular-nums;white-space:nowrap}
 .head-call:hover{background:var(--green-2);color:var(--butter)}
+.head-call .ic{width:18px;height:18px;display:none}
+@media (min-width:64rem){.head-call .ic{display:block}}
 
 /* hero */
 .hero{background:var(--green);color:var(--sage)}
 .hero .wrap{padding-top:2.5rem;padding-bottom:3.5rem}
 h1{font:700 clamp(3.75rem,17vw,8rem)/.88 var(--slab);color:var(--butter);margin:0;letter-spacing:-.03em}
 .lede{margin:1.25rem 0 0;max-width:36ch;font-size:1.25rem}
-.status{display:inline-flex;align-items:center;gap:.6rem;margin:1.25rem 0 0;font-weight:700;font-size:1.2rem;color:#B9E3C6}
-.status::before{content:"";width:.7rem;height:.7rem;border-radius:50%;background:currentColor;flex:none}
+.status{display:inline-flex;align-items:center;flex-wrap:wrap;gap:.25rem .6rem;margin:1.25rem 0 0;font-weight:700;font-size:1.2rem;color:var(--sage)}
+.status a{color:var(--butter)}
+.status::before{content:"";width:.7rem;height:.7rem;border-radius:50%;background:var(--steel-2);flex:none}
+.status.open{color:#B9E3C6}
 .status.closed{color:#F3B9A2}
+.status.open::before,.status.closed::before{background:currentColor}
 .actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:0 1.35rem;border-radius:var(--r);font:700 1.1rem var(--slab);text-decoration:none;border:2px solid var(--butter);transition:background-color .15s,color .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3.25rem;cursor:pointer;padding:0 1.35rem;border-radius:var(--r);font:700 1.1rem var(--slab);text-decoration:none;border:2px solid var(--butter);transition:background-color .15s,color .15s}
 .btn-main{background:var(--butter);color:var(--green)}
 .btn-main:hover{background:var(--butter-2);color:var(--green)}
 .btn-alt{color:var(--butter)}
@@ -95,7 +111,7 @@ h1{font:700 clamp(3.75rem,17vw,8rem)/.88 var(--slab);color:var(--butter);margin:
 /* sections */
 main section{padding:3.5rem 0;border-bottom:1px solid var(--sage-2);scroll-margin-top:var(--head)}
 h2{font:700 clamp(2rem,6vw,2.8rem)/1.05 var(--slab);margin:0 0 .6rem;color:var(--green)}
-h3{font:700 1.4rem/1.2 var(--slab);margin:0 0 .6rem;color:var(--green)}
+h3{font:700 1.4rem/1.2 var(--slab);margin:0 0 .6rem;color:var(--green);scroll-margin-top:calc(var(--head) + 1rem)}
 .sub{margin:0 0 1.75rem;color:var(--muted);max-width:46ch}
 
 /* the steam table */
@@ -122,9 +138,11 @@ h3{font:700 1.4rem/1.2 var(--slab);margin:0 0 .6rem;color:var(--green)}
 
 /* about */
 .about p{max-width:38ch;font-size:clamp(1.25rem,3vw,1.5rem);line-height:1.5;margin:0}
+.about p + p{margin-top:1rem}
 
 /* location */
 .find{display:grid;gap:2rem}
+.find > *{min-width:0}
 address{font-style:normal;font-size:1.25rem;margin:0 0 1.5rem}
 .hours{width:100%;max-width:26rem;border-collapse:collapse;font-size:1.1rem;font-variant-numeric:tabular-nums}
 .hours th,.hours td{text-align:left;padding:.45rem .75rem;border-bottom:1px solid var(--sage-2)}
@@ -133,9 +151,28 @@ address{font-style:normal;font-size:1.25rem;margin:0 0 1.5rem}
 .hours tr.today{background:var(--butter)}
 .hours tr.today th::after{content:", today";font-weight:400}
 .bfast{margin:.9rem 0 1.75rem;font-weight:600}
-.links{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;margin-top:1.25rem;font-weight:600}
-.map{aspect-ratio:4/3;border-radius:var(--r-lg);overflow:hidden;background:var(--sage-2);border:1px solid var(--sage-2)}
-.map iframe{display:block;width:100%;height:100%}
+.links{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;margin-top:1rem;font-weight:600}
+.links a{display:inline-flex;align-items:center;gap:.4rem;min-height:2.75rem;overflow-wrap:anywhere}
+.links .ic{width:18px;height:18px}
+.site-foot a{overflow-wrap:anywhere}
+/* map: a static plate until the visitor asks for Google Maps */
+.map{position:relative;aspect-ratio:1/1;border-radius:var(--r-lg);overflow:hidden;background:var(--sage-2);border:1px solid var(--sage-2)}
+.map iframe{position:absolute;inset:0;display:block;width:100%;height:100%;border:0}
+.map-facade{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;justify-content:flex-end;gap:.9rem;padding:1.5rem;
+  background-color:var(--sage-2);
+  background-image:linear-gradient(var(--sage) 0 0),linear-gradient(var(--sage) 0 0),linear-gradient(var(--sage) 0 0);
+  background-size:100% 16px,12px 100%,100% 8px;background-position:0 16%,72% 0,0 4%;background-repeat:no-repeat}
+.map-facade .pin{display:flex;align-items:center;justify-content:center;width:3rem;height:3rem;border-radius:50%;background:var(--green);color:var(--butter)}
+.map-facade .pin .ic{width:22px;height:22px}
+.map-addr{margin:0;font:700 clamp(1.35rem,4vw,1.75rem)/1.15 var(--slab);color:var(--green)}
+.map-facade .btn{align-self:flex-start}
+.map-facade .btn[aria-disabled="true"]{cursor:progress}
+.map-small{margin:0;font-size:.95rem;color:var(--muted)}
+.spin{display:none}
+.loading .spin{display:block}
+.loading .mapi{display:none}
+@media (prefers-reduced-motion:no-preference){.loading .spin{animation:turn 1s linear infinite}}
+@keyframes turn{to{transform:rotate(1turn)}}
 
 /* footer */
 .site-foot{background:var(--green);color:#CFD9CC;padding:2.5rem 0 7rem;font-size:.95rem}
@@ -148,10 +185,14 @@ address{font-style:normal;font-size:1.25rem;margin:0 0 1.5rem}
 /* sticky mobile bar */
 .bar{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:.5rem;padding:.6rem max(.75rem,env(safe-area-inset-right)) calc(.6rem + env(safe-area-inset-bottom)) max(.75rem,env(safe-area-inset-left));background:var(--green);border-top:2px solid var(--butter);z-index:15;transition:transform .2s ease-out}
 .bar.away{transform:translateY(110%)}
-.bar a{display:flex;align-items:center;justify-content:center;min-height:3rem;border-radius:var(--r);font-weight:700;text-decoration:none}
+.bar a{display:flex;align-items:center;justify-content:center;gap:.45rem;min-height:3rem;border-radius:var(--r);font-weight:700;text-decoration:none}
 .bar .c{background:var(--butter);color:var(--green)}
 .bar .d{color:var(--butter);border:2px solid var(--butter)}
-@media (prefers-reduced-motion:reduce){.bar{transition:none}}
+@media (prefers-reduced-motion:reduce){.bar,.btn{transition:none}}
+@media (max-width:25rem){
+  .site-head .wrap{gap:.5rem}
+  .head-call{padding:0 .55rem;font-size:.9rem}
+}
 
 @media (min-width:40rem){
   .pans{grid-template-columns:repeat(3,1fr)}
@@ -163,6 +204,7 @@ address{font-style:normal;font-size:1.25rem;margin:0 0 1.5rem}
   .well{height:7rem}
   .line{padding:2rem 1.1rem 2rem}
   .find{grid-template-columns:1fr 1.25fr;gap:3rem;align-items:start}
+  .map{aspect-ratio:4/3}
   .foot-grid{grid-template-columns:1.2fr 1fr 1fr}
   .bar{display:none}
   .site-foot{padding-bottom:2.5rem}
@@ -170,6 +212,7 @@ address{font-style:normal;font-size:1.25rem;margin:0 0 1.5rem}
 </style>
 </head>
 <body>
+<!-- Icons: Lucide (lucide.dev), ISC license. -->
 <a class="skip" href="#main">Skip to content</a>
 
 <div class="concept" id="concept" role="region" aria-label="About this site">
@@ -191,7 +234,7 @@ try{if(sessionStorage.getItem("concept-hidden")==="1")document.getElementById("c
       <a href="#hours">Hours</a>
       <a href="#location">Location</a>
     </nav>
-    <a class="head-call" href="tel:+14053389330">(405) 338-9330</a>
+    <a class="head-call" href="tel:+14053389330"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg>(405) 338-9330</a>
   </div>
 </header>
 
@@ -200,10 +243,10 @@ try{if(sessionStorage.getItem("concept-hidden")==="1")document.getElementById("c
     <div class="wrap">
       <h1>Welcome home.</h1>
       <p class="lede">Roscoe’s Feed Shack is a homestyle cafeteria line on West 6th Avenue, cooking from Roscoe’s family recipes.</p>
-      <p class="status" id="status" aria-live="polite">Mon–Sat 10:30&nbsp;AM to 8&nbsp;PM</p>
+      <p class="status" id="status" aria-live="polite">Mon–Fri 10:30&nbsp;AM–8&nbsp;PM, Sat 7:30&nbsp;AM–8&nbsp;PM. <a href="#hours">Hours below</a></p>
       <div class="actions" id="hero-actions">
-        <a class="btn btn-main" href="tel:+14053389330">Call (405) 338-9330</a>
-        <a class="btn btn-alt" href="https://www.google.com/maps/dir/?api=1&amp;destination=Roscoe%27s%20Feed%20Shack%2C%20523%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074">Get directions</a>
+        <a class="btn btn-main" href="tel:+14053389330"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg>Call (405) 338-9330</a>
+        <a class="btn btn-alt" href="https://www.google.com/maps/dir/?api=1&amp;destination=Roscoe%27s%20Feed%20Shack%2C%20523%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074" rel="noopener"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /></svg>Get directions</a>
       </div>
     </div>
   </div>
@@ -223,7 +266,7 @@ try{if(sessionStorage.getItem("concept-hidden")==="1")document.getElementById("c
         </ul>
       </div>
       <div class="line-foot" id="line-foot">
-        <a class="btn btn-dark" href="tel:+14053389330">Call to ask what’s on the line today</a>
+        <a class="btn btn-dark" href="tel:+14053389330"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg>Call to ask what’s on the line today</a>
       </div>
 
       <div class="plate">
@@ -243,7 +286,8 @@ try{if(sessionStorage.getItem("concept-hidden")==="1")document.getElementById("c
   <section id="about" class="about" aria-labelledby="about-h">
     <div class="wrap">
       <h2 id="about-h">About Roscoe</h2>
-      <p>Roscoe was raised in rural northeast Oklahoma. The food on the line comes from his family’s recipes, and every guest is greeted with “Welcome home.”</p>
+      <p>Roscoe’s belongs to Ross Hendren. “Roscoe” is what his grandmother called him. He was raised in rural northeast Oklahoma and started out in a food trailer in November 2020.</p>
+      <p>The food on the line comes from his family’s recipes, and every guest is greeted with “Welcome home.”</p>
     </div>
   </section>
 
@@ -260,18 +304,26 @@ try{if(sessionStorage.getItem("concept-hidden")==="1")document.getElementById("c
             <tr data-day="3"><th scope="row">Wednesday</th><td>10:30 AM – 8 PM</td></tr>
             <tr data-day="4"><th scope="row">Thursday</th><td>10:30 AM – 8 PM</td></tr>
             <tr data-day="5"><th scope="row">Friday</th><td>10:30 AM – 8 PM</td></tr>
-            <tr data-day="6"><th scope="row">Saturday</th><td>10:30 AM – 8 PM</td></tr>
+            <!-- Saturday 7:30 AM opening is from Visit Stillwater; confirm with the owner. -->
+            <tr data-day="6"><th scope="row">Saturday</th><td>7:30 AM – 8 PM</td></tr>
             <tr data-day="0"><th scope="row">Sunday</th><td>Closed</td></tr>
           </tbody>
         </table>
         <p class="bfast">Breakfast on Saturdays</p>
-        <a class="btn btn-dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=Roscoe%27s%20Feed%20Shack%2C%20523%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074">Get directions</a>
+        <a class="btn btn-dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=Roscoe%27s%20Feed%20Shack%2C%20523%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074" rel="noopener"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /></svg>Get directions</a>
         <div class="links">
-          <a href="tel:+14053389330">Call (405) 338-9330</a>
+          <a href="tel:+14053389330"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg>Call (405) 338-9330</a>
+          <a href="mailto:contactus@roscoesfeedshack.com"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /><rect x="2" y="4" width="20" height="16" rx="2" /></svg>contactus@roscoesfeedshack.com</a>
         </div>
       </div>
-      <div class="map">
-        <iframe src="https://www.google.com/maps?q=Roscoe%27s+Feed+Shack+523+W+6th+Ave+Stillwater+OK+74074&amp;output=embed" loading="lazy" title="Map to Roscoe’s Feed Shack, 523 W 6th Ave, Stillwater" width="600" height="400" style="border:0" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <div class="map" id="map" data-src="https://www.google.com/maps?q=Roscoe%27s+Feed+Shack+523+W+6th+Ave+Stillwater+OK+74074&amp;output=embed" data-title="Map to Roscoe’s Feed Shack, 523 W 6th Ave, Stillwater">
+        <div class="map-facade" id="map-facade">
+          <span class="pin"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg></span>
+          <p class="map-addr">523 W 6th Ave<br>Stillwater, OK 74074</p>
+          <button type="button" class="btn btn-dark" id="map-btn"><svg class="ic mapi" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /><path d="M15 5.764v15" /><path d="M9 3.236v15" /></svg><svg class="ic spin" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-6.219-8.56" /></svg><span class="lbl">Show map</span></button>
+          <p class="map-small">Loads Google Maps on this page.</p>
+        </div>
+        <p class="sr" id="map-note" role="status"></p>
       </div>
     </div>
   </section>
@@ -284,14 +336,15 @@ try{if(sessionStorage.getItem("concept-hidden")==="1")document.getElementById("c
         <p class="foot-name">Roscoe’s Feed Shack</p>
         <p>523 W 6th Ave, Stillwater, OK 74074</p>
         <p><a href="tel:+14053389330">(405) 338-9330</a></p>
+        <p><a href="mailto:contactus@roscoesfeedshack.com">contactus@roscoesfeedshack.com</a></p>
       </div>
       <div>
-        <p>Mon–Sat 10:30 AM – 8 PM</p>
-        <p>Breakfast on Saturdays</p>
+        <p>Mon–Fri 10:30 AM – 8 PM</p>
+        <p>Sat 7:30 AM – 8 PM, with breakfast</p>
         <p>Closed Sunday</p>
       </div>
       <div>
-        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Roscoe%27s%20Feed%20Shack%2C%20523%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074">See our reviews on Google</a></p>
+        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Roscoe%27s%20Feed%20Shack%2C%20523%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074" rel="noopener">See our reviews on Google</a></p>
       </div>
     </div>
     <div class="fine">
@@ -302,80 +355,9 @@ try{if(sessionStorage.getItem("concept-hidden")==="1")document.getElementById("c
 </footer>
 
 <nav class="bar" id="bar" aria-label="Quick actions">
-  <a class="c" href="tel:+14053389330">Call Roscoe’s</a>
-  <a class="d" href="https://www.google.com/maps/dir/?api=1&amp;destination=Roscoe%27s%20Feed%20Shack%2C%20523%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074">Get directions</a>
+  <a class="c" href="tel:+14053389330"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg>Call Roscoe’s</a>
+  <a class="d" href="https://www.google.com/maps/dir/?api=1&amp;destination=Roscoe%27s%20Feed%20Shack%2C%20523%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074" rel="noopener"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /></svg>Get directions</a>
 </nav>
 
-<script>
-/* ===== Today's line: update this each morning =====
-   Type what's in the pans between the quotes. While every list below is
-   empty, the page shows "Some of what Roscoe cooks" and a button to call.
-   Example:
-     updated: "Tuesday, Dec 15",
-     meats: ["Meatloaf", "Pork chops"],
-     sides: ["Mashed potatoes", "Cabbage", "Green beans"],
-     cake: "Chocolate cake"
-*/
-var TODAY = {
-  updated: "",
-  meats: [],
-  sides: [],
-  cake: ""
-};
-/* ================================================== */
-
-document.getElementById("concept-close").addEventListener("click", function(){
-  document.getElementById("concept").hidden = true;
-  try{sessionStorage.setItem("concept-hidden","1")}catch(e){}
-});
-
-(function(){
-  var bar = document.getElementById("bar"), acts = document.getElementById("hero-actions");
-  if(!("IntersectionObserver" in window)) return;
-  new IntersectionObserver(function(e){ bar.classList.toggle("away", e[0].isIntersecting); }).observe(acts);
-})();
-
-// Only replace the fact-based pans when the owner has typed today's food.
-(function(){
-  function clean(a){ var out=[]; for(var i=0;i<(a||[]).length;i++){ var t=String(a[i]||"").trim(); if(t) out.push(t); } return out; }
-  var items = clean(TODAY.meats).concat(clean(TODAY.sides), clean([TODAY.cake]));
-  if(!items.length) return;
-  var ul = document.getElementById("pans"); ul.textContent = "";
-  for(var i=0;i<items.length;i++){
-    var li = document.createElement("li"); li.className = "pan";
-    var well = document.createElement("div"); well.className = "well"; well.setAttribute("aria-hidden","true");
-    var tape = document.createElement("span"); tape.className = "tape"; tape.textContent = items[i];
-    li.appendChild(well); li.appendChild(tape); ul.appendChild(li);
-  }
-  document.getElementById("line-h").textContent = "On the line today";
-  var u = String(TODAY.updated||"").trim();
-  document.getElementById("line-sub").textContent = (u ? "Updated " + u + ". " : "") + "There’s no printed menu, so this changes every day.";
-  document.getElementById("line-foot").hidden = true;
-})();
-
-// Hours in minutes after midnight, Stillwater time. 0 = Sunday.
-var HOURS = {0:null,1:[630,1200],2:[630,1200],3:[630,1200],4:[630,1200],5:[630,1200],6:[630,1200]};
-var DAYS = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
-function localNow(d){
-  var p = new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",weekday:"short",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(d);
-  var g = function(t){for(var i=0;i<p.length;i++){if(p[i].type===t)return p[i].value}};
-  return {day:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(g("weekday")), min:(parseInt(g("hour"),10)%24)*60+parseInt(g("minute"),10)};
-}
-function fmt(m){var h=Math.floor(m/60),mm=m%60,ap=h>=12?"PM":"AM";h=h%12||12;return h+(mm?":"+(mm<10?"0":"")+mm:"")+" "+ap}
-function shopStatus(d){
-  var n = localNow(d||new Date()), t = HOURS[n.day];
-  if(t && n.min>=t[0] && n.min<t[1]) return {open:true,day:n.day,text:"Open now until "+fmt(t[1])};
-  if(t && n.min<t[0]) return {open:false,day:n.day,text:"Closed now. Opens today at "+fmt(t[0])};
-  for(var i=1;i<=7;i++){var dd=(n.day+i)%7;if(HOURS[dd])return {open:false,day:n.day,text:"Closed now. Opens "+(i===1?"tomorrow":DAYS[dd])+" at "+fmt(HOURS[dd][0])}}
-}
-function paint(){
-  var s = shopStatus(), el = document.getElementById("status");
-  if(el.textContent !== s.text) el.textContent = s.text;
-  el.className = "status"+(s.open?"":" closed");
-  var rows = document.querySelectorAll(".hours tr");
-  for(var i=0;i<rows.length;i++){rows[i].className = (+rows[i].getAttribute("data-day")===s.day)?"today":""}
-}
-paint(); setInterval(paint, 60000);
-</script>
 </body>
 </html>

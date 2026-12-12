@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-GlMXA/eyoxQCDtidyXp+QIhTNr556bzWkTvD1BddWvc='; frame-src https://www.google.com; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex, nofollow">
 <title>Triple H Auto | Auto repair in Stillwater, OK</title>
-<meta name="description" content="Triple H Auto at 1112 E 6th Ave in Stillwater, OK. Diagnostics, clutches, brakes and general repair. Open Mon–Thu 8–5, Fri 8–3. Call (405) 249-3404.">
+<meta name="description" content="Triple H Auto at 1112 E 6th Ave in Stillwater, OK. Diagnostics, brakes, clutches, engine repair, exhaust, A/C and heating. Open Mon–Thu 8–5, Fri 8–3. Call (405) 249-3404.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Triple H Auto, Stillwater, OK">
-<meta property="og:description" content="Diagnostics, clutches, brakes and general repair at 1112 E 6th Ave. Call (405) 249-3404.">
+<meta property="og:description" content="Diagnostics, brakes, clutches, engine repair, exhaust, A/C and heating at 1112 E 6th Ave. Call (405) 249-3404.">
 <meta name="theme-color" content="#DCE1E4">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M14 6h36l8 10v42H6V16z' fill='%23EFD27A'/%3E%3Ccircle cx='32' cy='16' r='5' fill='%231F4E79'/%3E%3Ctext x='32' y='50' font-family='Arial' font-weight='900' font-size='22' text-anchor='middle' fill='%23A8281F'%3EHHH%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&amp;family=Barlow+Condensed:wght@500;600;700&amp;family=Big+Shoulders+Stencil+Display:wght@800&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/big-shoulders-stencil-display-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -33,13 +33,33 @@
     {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:00", "closes": "15:00"}
   ],
   "founder": {"@type": "Person", "name": "Houston"},
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Auto repair services",
+    "itemListElement": [
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Diagnostics"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Brakes"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Clutches"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Engine repair"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Exhaust"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "A/C and heating"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "General repair"}}
+    ]
+  },
   "hasMap": "https://www.google.com/maps/search/?api=1&query=Triple%20H%20Auto%2C%201112%20E%206th%20Ave%2C%20Stillwater%2C%20OK%2074074"
 }
 </script>
+<script src="site.js" defer></script>
 <style>
+@font-face{font-family:"Big Shoulders Stencil Display";font-style:normal;font-weight:800;font-display:swap;src:url(fonts/big-shoulders-stencil-display-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/barlow-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/barlow-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/barlow-condensed-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/barlow-condensed-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-latin-700-normal.woff2) format("woff2")}
 :root{
   --steel:#DCE1E4; --steel-2:#C9D0D5; --steel-3:#7D878F; --blue:#1F4E79; --blue-dk:#163A5B;
-  --ink:#18222E; --muted:#44505D; --tag:#EFD27A; --red:#A8281F; --white:#fff;
+  --ink:#18222E; --muted:#44505D; --tag:#EFD27A; --red:#A8281F; --green:#1F6B40; --white:#fff;
   --sans:"Barlow",system-ui,sans-serif; --cond:"Barlow Condensed","Arial Narrow",sans-serif;
   --stencil:"Big Shoulders Stencil Display","Arial Narrow",Impact,sans-serif;
   --r-sm:2px; --r:4px; --r-lg:8px;
@@ -47,7 +67,7 @@
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;touch-action:manipulation;scroll-padding-top:calc(var(--head) + 1rem)}
-body{margin:0;background:var(--steel);color:var(--ink);font:400 1.0625rem/1.55 var(--sans);-webkit-tap-highlight-color:rgba(31,78,121,.15)}
+body{margin:0;background:var(--steel);color:var(--ink);font:400 1.0625rem/1.55 var(--sans);-webkit-tap-highlight-color:rgba(31,78,121,.15);overflow-wrap:break-word}
 a{color:var(--blue)}
 a:hover{color:var(--blue-dk)}
 :focus-visible{outline:3px solid var(--red);outline-offset:3px}
@@ -55,13 +75,16 @@ h1,h2,h3{text-wrap:balance}
 .wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
 .skip{position:absolute;left:-999px;top:0}
 .skip:focus{left:1rem;top:1rem;background:var(--white);padding:.5rem 1rem;z-index:30;border-radius:var(--r)}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.ic{width:20px;height:20px;flex:none}
 
 /* concept notice */
 .concept{background:var(--ink);color:#E6EAED;font-size:.875rem}
 .concept .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.4rem;padding-bottom:.4rem}
 .concept p{margin:0}
-.concept button{flex:none;font:600 .875rem var(--sans);color:#E6EAED;background:transparent;border:1px solid #5B6773;border-radius:var(--r);padding:.2rem .65rem;cursor:pointer}
+.concept button{flex:none;font:600 .875rem var(--sans);color:#E6EAED;background:transparent;border:1px solid #5B6773;border-radius:var(--r);padding:.2rem .65rem;min-height:2rem;cursor:pointer}
 .concept button:hover{background:#2A3644}
+.concept :focus-visible{outline-color:var(--tag)}
 .concept[hidden]{display:none}
 
 /* sticky header */
@@ -72,7 +95,8 @@ h1,h2,h3{text-wrap:balance}
 .nav{display:none;gap:1.5rem;font:600 1.1rem var(--cond)}
 .nav a{color:var(--ink);text-decoration:none}
 .nav a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
-.head-call{display:inline-flex;align-items:center;min-height:2.5rem;padding:0 .9rem;border:2px solid var(--blue);border-radius:var(--r);color:var(--blue);text-decoration:none;font:600 1.05rem var(--cond);font-variant-numeric:tabular-nums;white-space:nowrap}
+.head-call{display:inline-flex;align-items:center;gap:.4rem;min-height:2.75rem;padding:0 .9rem;border:2px solid var(--blue);border-radius:var(--r);color:var(--blue);text-decoration:none;font:600 1.05rem var(--cond);font-variant-numeric:tabular-nums;white-space:nowrap}
+.head-call .ic{width:18px;height:18px}
 .head-call:hover{background:var(--white)}
 
 /* hero */
@@ -81,11 +105,13 @@ h1{font:800 clamp(3.6rem,17vw,7.5rem)/.88 var(--stencil);margin:0;color:var(--bl
 h1 span{display:block}
 .lede{font-size:1.2rem;max-width:34ch;margin:1.1rem 0 0}
 .status{display:inline-flex;align-items:center;gap:.6rem;margin:1.4rem 0 0;font:700 1.3rem/1.2 var(--cond)}
-.status::before{content:"";width:.7rem;height:.7rem;border-radius:50%;background:#2E7D4F;flex:none}
+.status::before{content:"";width:.7rem;height:.7rem;border-radius:50%;background:var(--steel-3);flex:none}
+.status.open{color:var(--green)}
+.status.open::before{background:var(--green)}
 .status.closed{color:var(--red)}
 .status.closed::before{background:var(--red)}
 .actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:0 1.35rem;border-radius:var(--r);font:600 1.2rem var(--cond);letter-spacing:.01em;text-decoration:none;border:2px solid var(--blue);transition:background-color .15s,color .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3.25rem;padding:0 1.35rem;border-radius:var(--r);font:600 1.2rem var(--cond);letter-spacing:.01em;text-decoration:none;border:2px solid var(--blue);cursor:pointer;transition:background-color .15s,color .15s,border-color .15s}
 .btn-main{background:var(--blue);color:var(--white)}
 .btn-main:hover{background:var(--blue-dk);border-color:var(--blue-dk);color:var(--white)}
 .btn-alt{background:transparent;color:var(--blue)}
@@ -112,8 +138,9 @@ h2{font:700 clamp(2rem,5vw,2.7rem)/1.05 var(--cond);margin:0 0 1.25rem;color:var
 
 /* location */
 .find{display:grid;gap:2rem}
+.find > *{min-width:0}
 address{font-style:normal;font-size:1.2rem;margin:0 0 1.5rem}
-h3{font:700 1.4rem/1.2 var(--cond);margin:0 0 .5rem}
+h3{font:700 1.4rem/1.2 var(--cond);margin:0 0 .5rem;scroll-margin-top:calc(var(--head) + 1rem)}
 .hours{width:100%;max-width:24rem;border-collapse:collapse;font:500 1.15rem var(--cond);font-variant-numeric:tabular-nums;margin-bottom:1.75rem}
 .hours th,.hours td{text-align:left;padding:.45rem .7rem;border-bottom:1px solid var(--steel-2)}
 .hours th{font-weight:600}
@@ -121,12 +148,32 @@ h3{font:700 1.4rem/1.2 var(--cond);margin:0 0 .5rem}
 .hours tr.today{background:var(--tag)}
 .hours tr.today th::after{content:", today";font-weight:500;color:var(--muted)}
 .links{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;margin-top:1.25rem;font-weight:600}
-.map{aspect-ratio:4/3;border-radius:var(--r-lg);overflow:hidden;background:var(--steel-2);border:2px solid var(--steel-2)}
-.map iframe{display:block;width:100%;height:100%}
+.links a{display:inline-flex;align-items:center;gap:.4rem;min-height:2.75rem}
+
+/* map: a static plate until the visitor asks for Google Maps */
+.map{position:relative;aspect-ratio:1/1;border-radius:var(--r-lg);overflow:hidden;background:var(--steel-2);border:2px solid var(--steel-2)}
+.map iframe{position:absolute;inset:0;display:block;width:100%;height:100%;border:0}
+.map-facade{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;justify-content:flex-end;gap:.9rem;padding:1.5rem;
+  background-color:var(--steel-2);
+  background-image:linear-gradient(var(--steel) 0 0),linear-gradient(var(--steel) 0 0),linear-gradient(var(--steel) 0 0);
+  background-size:100% 14px,14px 100%,100% 8px;background-position:0 22%,64% 0,0 6%;background-repeat:no-repeat}
+.map-facade .pin{display:flex;align-items:center;justify-content:center;width:3rem;height:3rem;border-radius:50%;background:var(--red);color:var(--white)}
+.map-facade .pin .ic{width:22px;height:22px}
+.map-addr{margin:0;font:700 clamp(1.4rem,4vw,1.9rem)/1.1 var(--cond);color:var(--ink)}
+.map-facade .btn{align-self:flex-start;background:var(--steel)}
+.map-facade .btn:hover{background:var(--white)}
+.map-facade .btn[aria-disabled="true"]{cursor:progress}
+.map-small{margin:0;font-size:.95rem;color:var(--muted)}
+.spin{display:none}
+.loading .spin{display:block}
+.loading .mapi{display:none}
+@media (prefers-reduced-motion:no-preference){.loading .spin{animation:turn 1s linear infinite}}
+@keyframes turn{to{transform:rotate(1turn)}}
 
 /* footer */
 .site-foot{background:var(--ink);color:#C7CED4;padding:2.5rem 0 7rem;font-size:.95rem}
 .site-foot a{color:var(--white)}
+.site-foot :focus-visible{outline-color:var(--tag)}
 .foot-grid{display:grid;gap:1.25rem}
 .foot-name{font:800 1.6rem/1 var(--stencil);color:var(--white);margin:0 0 .5rem}
 .site-foot p{margin:.2rem 0}
@@ -135,10 +182,11 @@ h3{font:700 1.4rem/1.2 var(--cond);margin:0 0 .5rem}
 /* sticky mobile bar */
 .bar{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:.5rem;padding:.6rem max(.75rem,env(safe-area-inset-right)) calc(.6rem + env(safe-area-inset-bottom)) max(.75rem,env(safe-area-inset-left));background:var(--ink);z-index:15;transition:transform .2s ease-out}
 .bar.away{transform:translateY(110%)}
-.bar a{display:flex;align-items:center;justify-content:center;min-height:3rem;border-radius:var(--r);font:600 1.15rem var(--cond);text-decoration:none}
+.bar a{display:flex;align-items:center;justify-content:center;gap:.45rem;min-height:3rem;border-radius:var(--r);font:600 1.15rem var(--cond);text-decoration:none}
 .bar .c{background:var(--tag);color:var(--ink)}
 .bar .d{color:var(--white);border:2px solid #6B7783}
-@media (prefers-reduced-motion:reduce){.bar{transition:none}}
+.bar :focus-visible{outline-color:var(--tag)}
+@media (prefers-reduced-motion:reduce){.bar,.btn{transition:none}}
 
 @media (min-width:52rem){
   .nav{display:flex}
@@ -146,6 +194,7 @@ h3{font:700 1.4rem/1.2 var(--cond);margin:0 0 .5rem}
   .tag{display:block}
   .work li{grid-template-columns:12rem 1fr;align-items:baseline}
   .find{grid-template-columns:1fr 1.25fr;gap:3rem;align-items:start}
+  .map{aspect-ratio:4/3}
   .foot-grid{grid-template-columns:1.2fr 1fr 1fr}
   .bar{display:none}
   .site-foot{padding-bottom:2.5rem}
@@ -153,6 +202,7 @@ h3{font:700 1.4rem/1.2 var(--cond);margin:0 0 .5rem}
 </style>
 </head>
 <body>
+<!-- Icons: Lucide (lucide.dev), ISC license. -->
 <a class="skip" href="#main">Skip to content</a>
 
 <div class="concept" id="concept" role="region" aria-label="About this site">
@@ -168,7 +218,7 @@ try{if(sessionStorage.getItem("concept-hidden")==="1")document.getElementById("c
 <header class="site-head">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Triple H Auto, back to top">
-      <svg viewBox="0 0 24 30" aria-hidden="true"><path d="M5 1h14l4 4v24H1V5z" fill="#EFD27A"/><circle cx="12" cy="6" r="2.2" fill="#DCE1E4"/><path d="M6 13v10M10 13v10M6 18h4M14 13v10M18 13v10M14 18h4" stroke="#A8281F" stroke-width="2"/></svg>
+      <svg viewBox="0 0 24 30" aria-hidden="true" focusable="false"><path d="M5 1h14l4 4v24H1V5z" fill="#EFD27A"/><circle cx="12" cy="6" r="2.2" fill="#DCE1E4"/><path d="M6 13v10M10 13v10M6 18h4M14 13v10M18 13v10M14 18h4" stroke="#A8281F" stroke-width="2"/></svg>
       Triple H Auto
     </a>
     <nav class="nav" aria-label="Main">
@@ -176,7 +226,7 @@ try{if(sessionStorage.getItem("concept-hidden")==="1")document.getElementById("c
       <a href="#hours">Hours</a>
       <a href="#location">Location</a>
     </nav>
-    <a class="head-call" href="tel:+14052493404">(405) 249-3404</a>
+    <a class="head-call" href="tel:+14052493404"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg>(405) 249-3404</a>
   </div>
 </header>
 
@@ -184,11 +234,11 @@ try{if(sessionStorage.getItem("concept-hidden")==="1")document.getElementById("c
   <div class="wrap hero" id="top">
     <div>
       <h1><span>Triple H</span> <span>Auto</span></h1>
-      <p class="lede">Houston’s repair shop on East 6th Avenue. Diagnostics, clutches, brakes and general repair.</p>
-      <p class="status" id="status" aria-live="polite">Mon–Thu 8 AM–5 PM, Fri 8 AM–3 PM</p>
+      <p class="lede">Houston’s repair shop on East 6th Avenue. Diagnostics, brakes, clutches, engine and exhaust work, A/C and heating.</p>
+      <p class="status" id="status" aria-live="polite">Mon–Thu 8&nbsp;AM–5&nbsp;PM, Fri 8&nbsp;AM–3&nbsp;PM. <a href="#hours">Hours below</a></p>
       <div class="actions" id="hero-actions">
-        <a class="btn btn-main" href="tel:+14052493404">Call (405) 249-3404</a>
-        <a class="btn btn-alt" href="https://www.google.com/maps/dir/?api=1&amp;destination=Triple%20H%20Auto%2C%201112%20E%206th%20Ave%2C%20Stillwater%2C%20OK%2074074">Get directions</a>
+        <a class="btn btn-main" href="tel:+14052493404"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg>Call (405) 249-3404</a>
+        <a class="btn btn-alt" href="https://www.google.com/maps/dir/?api=1&amp;destination=Triple%20H%20Auto%2C%201112%20E%206th%20Ave%2C%20Stillwater%2C%20OK%2074074" rel="noopener"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /></svg>Get directions</a>
       </div>
     </div>
     <div class="tag" aria-hidden="true">
@@ -208,8 +258,11 @@ try{if(sessionStorage.getItem("concept-hidden")==="1")document.getElementById("c
       <h2 id="work-h">What we work on</h2>
       <ul class="work">
         <li><strong>Diagnostics</strong><span>Warning light on, or a noise you can’t place.</span></li>
-        <li><strong>Clutches</strong><span>Slipping, grabbing or hard to press.</span></li>
         <li><strong>Brakes</strong><span>Squealing, grinding or a soft pedal.</span></li>
+        <li><strong>Clutches</strong><span>Slipping, grabbing or hard to press.</span></li>
+        <li><strong>Engine repair</strong><span>Running rough, down on power or hard to start.</span></li>
+        <li><strong>Exhaust</strong><span>Louder than it should be, or rattling underneath.</span></li>
+        <li><strong>A/C and heating</strong><span>Blowing warm in summer or cold in winter.</span></li>
         <li><strong>General repair</strong><span>Not on this list? Call and ask.</span></li>
       </ul>
       <p class="after"><strong>Call for current prices.</strong> Tell us what the car is doing and we’ll set up a time to bring it in.</p>
@@ -233,13 +286,19 @@ try{if(sessionStorage.getItem("concept-hidden")==="1")document.getElementById("c
             <tr data-day="0"><th scope="row">Sunday</th><td>Closed</td></tr>
           </tbody>
         </table>
-        <a class="btn btn-main" href="https://www.google.com/maps/dir/?api=1&amp;destination=Triple%20H%20Auto%2C%201112%20E%206th%20Ave%2C%20Stillwater%2C%20OK%2074074">Get directions</a>
+        <a class="btn btn-main" href="https://www.google.com/maps/dir/?api=1&amp;destination=Triple%20H%20Auto%2C%201112%20E%206th%20Ave%2C%20Stillwater%2C%20OK%2074074" rel="noopener"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /></svg>Get directions</a>
         <div class="links">
-          <a href="tel:+14052493404">Call (405) 249-3404</a>
+          <a href="tel:+14052493404"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg>Call (405) 249-3404</a>
         </div>
       </div>
-      <div class="map">
-        <iframe src="https://www.google.com/maps?q=Triple+H+Auto+1112+E+6th+Ave+Stillwater+OK+74074&amp;output=embed" loading="lazy" title="Map to Triple H Auto, 1112 E 6th Ave, Stillwater" width="600" height="400" style="border:0" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <div class="map" id="map" data-src="https://www.google.com/maps?q=Triple+H+Auto+1112+E+6th+Ave+Stillwater+OK+74074&amp;output=embed" data-title="Map to Triple H Auto, 1112 E 6th Ave, Stillwater">
+        <div class="map-facade" id="map-facade">
+          <span class="pin"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg></span>
+          <p class="map-addr">1112 E 6th Ave<br>Stillwater, OK 74074</p>
+          <button type="button" class="btn btn-alt" id="map-btn"><svg class="ic mapi" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /><path d="M15 5.764v15" /><path d="M9 3.236v15" /></svg><svg class="ic spin" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-6.219-8.56" /></svg><span class="lbl">Show map</span></button>
+          <p class="map-small">Loads Google Maps on this page.</p>
+        </div>
+        <p class="sr" id="map-note" role="status"></p>
       </div>
     </div>
   </section>
@@ -259,7 +318,7 @@ try{if(sessionStorage.getItem("concept-hidden")==="1")document.getElementById("c
         <p>Closed Saturday and Sunday</p>
       </div>
       <div>
-        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Triple%20H%20Auto%2C%201112%20E%206th%20Ave%2C%20Stillwater%2C%20OK%2074074">See our reviews on Google</a></p>
+        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Triple%20H%20Auto%2C%201112%20E%206th%20Ave%2C%20Stillwater%2C%20OK%2074074" rel="noopener">See our reviews on Google</a></p>
       </div>
     </div>
     <div class="fine">
@@ -270,46 +329,8 @@ try{if(sessionStorage.getItem("concept-hidden")==="1")document.getElementById("c
 </footer>
 
 <nav class="bar" id="bar" aria-label="Quick actions">
-  <a class="c" href="tel:+14052493404">Call the shop</a>
-  <a class="d" href="https://www.google.com/maps/dir/?api=1&amp;destination=Triple%20H%20Auto%2C%201112%20E%206th%20Ave%2C%20Stillwater%2C%20OK%2074074">Get directions</a>
+  <a class="c" href="tel:+14052493404"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg>Call the shop</a>
+  <a class="d" href="https://www.google.com/maps/dir/?api=1&amp;destination=Triple%20H%20Auto%2C%201112%20E%206th%20Ave%2C%20Stillwater%2C%20OK%2074074" rel="noopener"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /></svg>Get directions</a>
 </nav>
-
-<script>
-document.getElementById("concept-close").addEventListener("click", function(){
-  document.getElementById("concept").hidden = true;
-  try{sessionStorage.setItem("concept-hidden","1")}catch(e){}
-});
-
-// Hide the mobile call bar while the hero buttons are on screen.
-(function(){
-  var bar = document.getElementById("bar"), acts = document.getElementById("hero-actions");
-  if(!("IntersectionObserver" in window)) return;
-  new IntersectionObserver(function(e){ bar.classList.toggle("away", e[0].isIntersecting); }).observe(acts);
-})();
-
-// Hours in minutes after midnight, Stillwater time. 0 = Sunday.
-var HOURS = {0:null,1:[480,1020],2:[480,1020],3:[480,1020],4:[480,1020],5:[480,900],6:null};
-var DAYS = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
-function localNow(d){
-  var p = new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",weekday:"short",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(d);
-  var g = function(t){for(var i=0;i<p.length;i++){if(p[i].type===t)return p[i].value}};
-  return {day:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(g("weekday")), min:(parseInt(g("hour"),10)%24)*60+parseInt(g("minute"),10)};
-}
-function fmt(m){var h=Math.floor(m/60),mm=m%60,ap=h>=12?"PM":"AM";h=h%12||12;return h+(mm?":"+(mm<10?"0":"")+mm:"")+" "+ap}
-function shopStatus(d){
-  var n = localNow(d||new Date()), t = HOURS[n.day];
-  if(t && n.min>=t[0] && n.min<t[1]) return {open:true,day:n.day,text:"Open now until "+fmt(t[1])};
-  if(t && n.min<t[0]) return {open:false,day:n.day,text:"Closed now. Opens today at "+fmt(t[0])};
-  for(var i=1;i<=7;i++){var dd=(n.day+i)%7;if(HOURS[dd])return {open:false,day:n.day,text:"Closed now. Opens "+(i===1?"tomorrow":DAYS[dd])+" at "+fmt(HOURS[dd][0])}}
-}
-function paint(){
-  var s = shopStatus(), el = document.getElementById("status");
-  if(el.textContent !== s.text) el.textContent = s.text;
-  el.className = "status"+(s.open?"":" closed");
-  var rows = document.querySelectorAll(".hours tr");
-  for(var i=0;i<rows.length;i++){rows[i].className = (+rows[i].getAttribute("data-day")===s.day)?"today":""}
-}
-paint(); setInterval(paint, 60000);
-</script>
 </body>
 </html>

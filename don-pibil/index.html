@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Don Pibil Grill | Mexican food truck in Stillwater, OK</title>
-<meta name="description" content="Don Pibil Grill is a Mexican food truck at 2313 W 6th Ave in Stillwater, OK, open Tuesday to Sunday 11 AM to 8 PM. Quesabirrias, adobo tacos, burritos, bowls, tortas, chimichangas and queso.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-WyrDdnXiY2ROsUXf+BWe4g67NA7oFWMQkOKsbdG42YE='; frame-src https://www.google.com; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Don Pibil Grill | Mexican food in Stillwater, OK</title>
+<meta name="description" content="Don Pibil Grill serves Mexican food in Stillwater, OK: a truck at 2313 W 6th Ave (Tuesday to Sunday, 11 AM to 8 PM), Stilly Express at 1911 N Boomer Rd with DoorDash ordering, and 423 S Main St. Quesabirrias, adobo tacos, burritos, bowls, tortas, chimichangas and queso.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Don Pibil Grill, Stillwater, OK">
-<meta property="og:description" content="Mexican food truck at 2313 W 6th Ave. Open Tuesday to Sunday, 11 AM to 8 PM.">
+<meta property="og:description" content="Mexican food from our truck at 2313 W 6th Ave, Stilly Express on N Boomer Rd and 423 S Main St.">
 <meta property="og:locale" content="en_US">
 <meta name="theme-color" content="#163A20">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231E4D2B'/%3E%3Cpath d='M0 0h64v20H0z' fill='%23A82C17'/%3E%3Cpath d='M0 20a8 8 0 0 0 16 0a8 8 0 0 0 16 0a8 8 0 0 0 16 0a8 8 0 0 0 16 0z' fill='%23A82C17'/%3E%3Ctext x='32' y='54' font-family='Georgia,serif' font-weight='700' font-size='28' text-anchor='middle' fill='%23F4E2A8'%3EDP%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&amp;family=Karla:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/alfa-slab-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -48,6 +48,7 @@
       "@id": "#boomer",
       "name": "Don Pibil Stilly Express",
       "servesCuisine": "Mexican",
+      "telephone": "+1-405-338-9149",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "1911 N Boomer Rd",
@@ -59,11 +60,29 @@
         "@type": "OrderAction",
         "target": "https://www.doordash.com/store/don-pibil-stilly-express-27478215/"
       }
+    },
+    {
+      "@type": "Restaurant",
+      "@id": "#main-st",
+      "name": "Don Pibil Grill",
+      "servesCuisine": "Mexican",
+      "telephone": "+1-405-385-8623",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "423 S Main St",
+        "addressLocality": "Stillwater",
+        "addressRegion": "OK",
+        "addressCountry": "US"
+      }
     }
   ]
 }
 </script>
 <style>
+@font-face{font-family:"Alfa Slab One";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/alfa-slab-one-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Karla";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/karla-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Karla";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/karla-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Karla";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/karla-latin-700-normal.woff2) format("woff2")}
 :root{
   --leaf:#1E4D2B; --leaf-deep:#163A20;
   --achiote:#A82C17; --achiote-dark:#8F2412;
@@ -78,14 +97,17 @@
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%;touch-action:manipulation;-webkit-tap-highlight-color:rgba(245,158,27,.25)}
-body{margin:0;background:var(--masa);color:var(--comal);font:400 1.0625rem/1.55 var(--body)}
+body{margin:0;background:var(--masa);color:var(--comal);font:400 1.0625rem/1.55 var(--body);overflow-wrap:break-word}
 a{color:inherit}
 h1,h2,h3{text-wrap:balance}
 :focus-visible{outline:3px solid var(--habanero);outline-offset:3px}
+section :focus-visible{outline-color:var(--achiote)}
+.i{width:20px;height:20px;flex:none}
 .wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
 .skip{position:absolute;left:-999px;top:0;background:var(--comal);color:var(--masa);padding:.6rem 1rem;z-index:50;border-radius:var(--r-sm)}
 .skip:focus{left:1rem;top:1rem}
 section[id],div[id]{scroll-margin-top:calc(var(--header-h) + 1rem)}
+html{scroll-padding-top:calc(var(--header-h) + 1.5rem);scroll-padding-bottom:5.5rem}
 
 /* concept notice */
 .concept{background:var(--comal);color:var(--masa);font-size:.9rem}
@@ -98,12 +120,13 @@ section[id],div[id]{scroll-margin-top:calc(var(--header-h) + 1rem)}
 /* sticky header */
 .site-head{position:sticky;top:0;z-index:30;background:var(--leaf-deep);color:var(--masa);border-bottom:1px solid rgba(244,226,168,.18)}
 .site-head .wrap{display:flex;align-items:center;gap:1.5rem;min-height:var(--header-h)}
-.wordmark{font:400 1.35rem/1 var(--slab);text-decoration:none;color:var(--masa);margin-right:auto}
+.wordmark{font:400 1.35rem/1 var(--slab);text-decoration:none;color:var(--masa);margin-right:auto;white-space:nowrap}
 .site-nav{display:flex;gap:1.4rem;font-weight:600}
 .site-nav a{text-decoration:none;padding:.4rem 0}
 .site-nav a:hover{text-decoration:underline;text-underline-offset:4px}
-.head-call{display:inline-flex;align-items:center;min-height:44px;padding:.5rem .95rem;border:2px solid var(--habanero);border-radius:var(--r-md);color:var(--masa);font-weight:700;text-decoration:none;font-variant-numeric:tabular-nums;transition:background-color .15s}
+.head-call{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;padding:.5rem .95rem;border:2px solid var(--habanero);border-radius:var(--r-md);color:var(--masa);font-weight:700;text-decoration:none;font-variant-numeric:tabular-nums;white-space:nowrap;transition:background-color .15s}
 .head-call:hover{background:rgba(245,158,27,.16)}
+.head-call .i{width:18px;height:18px}
 
 /* hero */
 .hero{background:var(--leaf);color:var(--masa);padding:0 0 3.5rem}
@@ -113,22 +136,22 @@ section[id],div[id]{scroll-margin-top:calc(var(--header-h) + 1rem)}
 .hero-inner{padding-top:2.75rem}
 .hero h1{font:400 clamp(3rem,10vw,6.25rem)/.95 var(--slab);margin:0 0 1.75rem;color:var(--masa)}
 .hero-row{display:grid;gap:1.75rem}
-.lede{font-size:1.25rem;line-height:1.45;max-width:36ch;margin:0 0 1rem}
+.lede{font-size:1.25rem;line-height:1.45;max-width:38ch;margin:0 0 1rem}
 .status{display:flex;align-items:center;gap:.6rem;font-weight:700;margin:0}
 .status .dot{width:.75rem;height:.75rem;border-radius:50%;background:#C9B98A;flex:none}
 .status.is-open .dot{background:#7BD389}
-.status .where{font-weight:400;opacity:.85}
 .actions{display:flex;flex-wrap:wrap;gap:.75rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.8rem 1.3rem;border-radius:var(--r-md);font:700 1.05rem/1.15 var(--body);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background-color .15s,border-color .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:52px;padding:.8rem 1.3rem;border-radius:var(--r-md);font:700 1.05rem/1.15 var(--body);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background-color .15s,border-color .15s}
 .btn-primary{background:var(--habanero);color:var(--comal)}
 .btn-primary:hover{background:var(--habanero-hi)}
-.btn-line{border-color:var(--masa);color:var(--masa)}
+.btn-line{border-color:var(--masa);color:var(--masa);background:transparent}
 .btn-line:hover{background:rgba(244,226,168,.12)}
-.btn-line-dark{border-color:var(--comal);color:var(--comal)}
+.btn-line-dark{border-color:var(--comal);color:var(--comal);background:transparent}
 .btn-line-dark:hover{background:rgba(36,23,15,.07)}
 .btn-dark{background:var(--comal);color:var(--masa)}
 .btn-dark:hover{background:#3a271b}
-.hero-note{font-size:.95rem;margin:.75rem 0 0;opacity:.85}
+.btn[aria-busy="true"]{cursor:progress}
+.hero-note{font-size:.95rem;margin:.75rem 0 0;opacity:.9}
 
 /* menu board */
 section{padding:4rem 0}
@@ -142,11 +165,22 @@ h2{font:400 clamp(2rem,6vw,3rem)/1.05 var(--slab);margin:0 0 1.5rem;color:var(--
 .menu-after{margin:1.5rem 0 0;max-width:60ch}
 .menu-after a{font-weight:700}
 
-/* hours and location */
+/* hours and locations */
 .loc{background:var(--masa-soft);border-top:3px solid var(--comal)}
 .loc-grid{display:grid;grid-template-columns:1fr;gap:2rem;align-items:start}
-.map{position:relative;aspect-ratio:3/2;border-radius:var(--r-md);overflow:hidden;background:#E8D79C;border:2px solid var(--comal)}
+.map{position:relative;aspect-ratio:3/2;border-radius:var(--r-md);overflow:hidden;border:2px solid var(--comal);
+  background:
+    linear-gradient(90deg,transparent 0 46%,rgba(36,23,15,.16) 46% 54%,transparent 54%),
+    linear-gradient(0deg,transparent 0 58%,rgba(36,23,15,.16) 58% 64%,transparent 64%),
+    repeating-linear-gradient(90deg,transparent 0 59px,rgba(36,23,15,.07) 59px 61px),
+    repeating-linear-gradient(0deg,transparent 0 59px,rgba(36,23,15,.07) 59px 61px),
+    #EFDDA2}
 .map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map iframe.is-loading{visibility:hidden}
+.map-face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:.75rem;padding:1.25rem}
+.map-pin{fill:var(--masa);position:absolute;left:50%;top:36%;width:44px;height:44px;margin:-44px 0 0 -22px;color:var(--achiote)}
+.map-addr{margin:0;background:var(--masa);border:2px solid var(--comal);border-radius:var(--r-sm);padding:.45rem .75rem;font-weight:700;line-height:1.3}
+.map-err{margin:0;background:var(--masa);padding:.3rem .6rem;border-radius:var(--r-sm);font-weight:700;color:var(--achiote-dark)}
 .loc h3{font:400 1.6rem/1.1 var(--slab);margin:0 0 .25rem}
 .addr{font-size:1.15rem;margin:0 0 1.25rem}
 .hours{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:0 0 1.5rem}
@@ -156,31 +190,46 @@ h2{font:400 clamp(2rem,6vw,3rem)/1.05 var(--slab);margin:0 0 1.5rem;color:var(--
 .hours tr.today{background:var(--leaf);color:var(--masa);font-weight:700}
 .hours tr.today th{font-weight:700}
 .hours tr.today th::after{content:" (today)";font-weight:400}
-.express{margin-top:3rem;padding-top:1.75rem;border-top:2px solid rgba(36,23,15,.2);display:grid;gap:.25rem}
-.express h3{font-size:1.35rem}
-.express p{margin:0}
-.express a{font-weight:700}
+.spots{margin-top:3rem;padding-top:1.75rem;border-top:2px solid rgba(36,23,15,.2);display:grid;gap:2rem}
+.spot h3{font-size:1.35rem;margin-bottom:.35rem}
+.spot p{margin:0 0 .2rem}
+.spot .tel{font-weight:700;font-variant-numeric:tabular-nums}
+.spot .links{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin-top:.5rem}
+.spot .links a{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;font-weight:700;text-underline-offset:3px}
+.spot .links .i{width:18px;height:18px}
+.spots-note{grid-column:1/-1;margin:0;max-width:60ch}
 
 footer{background:var(--comal);color:var(--masa);padding:2.75rem 0 7rem}
 .foot-grid{display:grid;gap:1.5rem}
 footer p{margin:0}
 .foot-grid .fname{font:400 1.6rem/1 var(--slab);margin:0 0 .6rem}
 footer a{text-underline-offset:3px}
-.foot-small{border-top:1px solid rgba(244,226,168,.22);margin-top:2rem;padding-top:1rem;font-size:.875rem;opacity:.85;display:grid;gap:.35rem}
+.foot-small{border-top:1px solid rgba(244,226,168,.22);margin-top:2rem;padding-top:1rem;font-size:.875rem;display:grid;gap:.35rem}
 
 /* sticky mobile bar */
 .dock{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:.5rem;padding:.6rem max(.6rem,env(safe-area-inset-right)) calc(.6rem + env(safe-area-inset-bottom)) max(.6rem,env(safe-area-inset-left));background:var(--comal)}
-.dock .btn{min-height:50px;padding:.5rem;font-size:1rem}
+.dock .btn{min-height:50px;padding:.5rem;font-size:1rem;gap:.35rem}
+.dock .i{width:18px;height:18px}
 
 @media (max-width:759px){
   .site-nav{display:none}
   .hero .actions .btn{flex:1 1 100%}
+}
+@media (max-width:419px){
+  .head-call .i{display:none}
+  .head-call{padding:.5rem .7rem}
+  .site-head .wrap{gap:.75rem}
+}
+@media (max-width:380px){
+  .dock .i{display:none}
+  .wordmark{font-size:1.2rem}
 }
 @media (min-width:760px){
   .hero-row{grid-template-columns:1fr auto;align-items:end;column-gap:3rem}
   .board{padding:2rem 2.25rem 1.5rem}
   .board ul{grid-template-columns:1fr 1fr}
   .loc-grid{grid-template-columns:1.25fr 1fr;gap:3rem}
+  .spots{grid-template-columns:1fr 1fr;column-gap:3rem}
 }
 @media (min-width:960px){
   .dock{display:none}
@@ -190,6 +239,7 @@ footer a{text-underline-offset:3px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
+<script src="site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -197,7 +247,7 @@ footer a{text-underline-offset:3px}
 <div class="concept" id="concept">
   <div class="wrap">
     <p>Concept site for Don Pibil Grill, made by Tait Kegans. Not the official site yet.</p>
-    <button class="concept-x" type="button" id="concept-x" aria-label="Dismiss this notice"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    <button class="concept-x" type="button" id="concept-x" aria-label="Dismiss this notice"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
   </div>
 </div>
 <script>try{if(sessionStorage.getItem("conceptDismissed")==="1")document.getElementById("concept").hidden=true;}catch(e){}</script>
@@ -208,9 +258,9 @@ footer a{text-underline-offset:3px}
     <nav class="site-nav" aria-label="Sections">
       <a href="#menu">Menu</a>
       <a href="#hours">Hours</a>
-      <a href="#location">Location</a>
+      <a href="#locations">Locations</a>
     </nav>
-    <a class="head-call" href="tel:+14053389475">(405) 338-9475</a>
+    <a class="head-call" href="tel:+14053389475"><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>(405) 338-9475</a>
   </div>
 </header>
 
@@ -221,15 +271,15 @@ footer a{text-underline-offset:3px}
       <h1 translate="no">Don Pibil Grill</h1>
       <div class="hero-row">
         <div>
-          <p class="lede">Mexican food truck at 2313 W 6th Ave, with quesabirrias, adobo tacos, burritos, bowls and tortas.</p>
-          <p class="status" id="status"><span class="dot" aria-hidden="true"></span><span id="status-text" aria-live="polite">Tuesday to Sunday, 11 AM to 8 PM</span></p>
+          <p class="lede">Quesabirrias, adobo tacos, burritos, bowls and tortas from our truck on W 6th Ave, plus two more spots in town.</p>
+          <p class="status" id="status"><span class="dot" aria-hidden="true"></span><span id="status-text" aria-live="polite">Hours below for the W 6th Ave truck</span></p>
         </div>
         <div>
           <div class="actions">
-            <a class="btn btn-primary" href="tel:+14053389475">Call (405) 338-9475</a>
-            <a class="btn btn-line" href="https://www.doordash.com/store/don-pibil-stilly-express-27478215/" target="_blank" rel="noopener">Order online</a>
+            <a class="btn btn-primary" href="tel:+14053389475"><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Call (405) 338-9475</a>
+            <a class="btn btn-line" href="https://www.doordash.com/store/don-pibil-stilly-express-27478215/" target="_blank" rel="noopener">Order on DoorDash<svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
           </div>
-          <p class="hero-note">Online orders go through DoorDash from our Boomer Rd spot.</p>
+          <p class="hero-note">Online orders go through DoorDash from Stilly Express on N Boomer Rd.</p>
         </div>
       </div>
     </div>
@@ -253,19 +303,24 @@ footer a{text-underline-offset:3px}
           <p class="price">Prices posted at the truck.</p>
         </div>
       </div>
-      <p class="menu-after">Ordering ahead? <a href="https://www.doordash.com/store/don-pibil-stilly-express-27478215/" target="_blank" rel="noopener">See the Boomer Rd menu on DoorDash</a>.</p>
+      <p class="menu-after">Ordering ahead? <a href="https://www.doordash.com/store/don-pibil-stilly-express-27478215/" target="_blank" rel="noopener">See the Stilly Express menu on DoorDash</a>.</p>
     </div>
   </section>
 
-  <section class="loc" id="location" aria-labelledby="loc-h">
+  <section class="loc" id="locations" aria-labelledby="loc-h">
     <div class="wrap">
-      <h2 id="loc-h">Hours and location</h2>
+      <h2 id="loc-h">Hours and locations</h2>
       <div class="loc-grid">
-        <div class="map">
-          <iframe src="https://www.google.com/maps?q=Don+Pibil+Grill+2313+W+6th+Ave+Stillwater+OK+74074&amp;output=embed" loading="lazy" title="Map to Don Pibil Grill, 2313 W 6th Ave, Stillwater" width="600" height="400" style="border:0" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="map" id="map" data-src="https://www.google.com/maps?q=Don+Pibil+Grill+2313+W+6th+Ave+Stillwater+OK+74074&amp;output=embed" data-title="Google map of Don Pibil Grill, 2313 W 6th Ave, Stillwater">
+          <div class="map-face" id="map-face">
+            <svg class="map-pin" aria-hidden="true" focusable="false" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+            <p class="map-addr">The truck: 2313 W 6th Ave, Stillwater</p>
+            <button class="btn btn-dark" type="button" id="map-btn" hidden><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></svg>Show map</button>
+            <p class="map-err" id="map-err" role="status" hidden></p>
+          </div>
         </div>
         <div id="hours">
-          <h3>2313 W 6th Ave</h3>
+          <h3>The truck at 2313 W 6th Ave</h3>
           <p class="addr">Stillwater, OK 74074</p>
           <table class="hours" id="hours-table">
             <caption>Truck hours</caption>
@@ -280,16 +335,31 @@ footer a{text-underline-offset:3px}
             </tbody>
           </table>
           <div class="actions">
-            <a class="btn btn-dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=2313%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074" target="_blank" rel="noopener">Get directions</a>
-            <a class="btn btn-line-dark" href="tel:+14053389475">Call (405) 338-9475</a>
+            <a class="btn btn-dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=2313%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074" target="_blank" rel="noopener"><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/></svg>Get directions</a>
+            <a class="btn btn-line-dark" href="tel:+14053389475"><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Call (405) 338-9475</a>
           </div>
         </div>
       </div>
 
-      <div class="express">
-        <h3>Don Pibil Stilly Express</h3>
-        <p>1911 N Boomer Rd, Stillwater, OK</p>
-        <p><a href="https://www.doordash.com/store/don-pibil-stilly-express-27478215/" target="_blank" rel="noopener">Order from Boomer Rd on DoorDash</a></p>
+      <div class="spots">
+        <div class="spot">
+          <h3>Don Pibil Stilly Express</h3>
+          <p>1911 N Boomer Rd, Stillwater, OK</p>
+          <p><a class="tel" href="tel:+14053389149">(405) 338-9149</a></p>
+          <div class="links">
+            <a href="https://www.doordash.com/store/don-pibil-stilly-express-27478215/" target="_blank" rel="noopener">Order on DoorDash<svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=1911%20N%20Boomer%20Rd%2C%20Stillwater%2C%20OK" target="_blank" rel="noopener"><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/></svg>Directions</a>
+          </div>
+        </div>
+        <div class="spot">
+          <h3>Don Pibil on S Main St</h3>
+          <p>423 S Main St, Stillwater, OK</p>
+          <p><a class="tel" href="tel:+14053858623">(405) 385-8623</a></p>
+          <div class="links">
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=423%20S%20Main%20St%2C%20Stillwater%2C%20OK" target="_blank" rel="noopener"><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/></svg>Directions</a>
+          </div>
+        </div>
+        <p class="spots-note">The hours above are for the W 6th Ave truck. Call Boomer Rd or Main St for their hours.</p>
       </div>
     </div>
   </section>
@@ -300,16 +370,17 @@ footer a{text-underline-offset:3px}
     <div class="foot-grid">
       <div>
         <p class="fname" translate="no">Don Pibil Grill</p>
-        <p>2313 W 6th Ave, Stillwater, OK 74074</p>
+        <p>Truck: 2313 W 6th Ave, Stillwater, OK 74074</p>
         <p><a href="tel:+14053389475">(405) 338-9475</a></p>
+        <p>Tuesday–Sunday, 11 AM–8 PM. Closed Monday.</p>
       </div>
       <div>
-        <p>Tuesday–Sunday, 11 AM–8 PM</p>
-        <p>Closed Monday</p>
+        <p>Stilly Express: 1911 N Boomer Rd</p>
+        <p><a href="tel:+14053389149">(405) 338-9149</a></p>
+        <p>S Main St: 423 S Main St</p>
+        <p><a href="tel:+14053858623">(405) 385-8623</a></p>
       </div>
       <div>
-        <p>Don Pibil Stilly Express</p>
-        <p>1911 N Boomer Rd</p>
         <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Don%20Pibil%20Grill%202313%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074" target="_blank" rel="noopener">See our reviews on Google</a></p>
       </div>
     </div>
@@ -321,46 +392,9 @@ footer a{text-underline-offset:3px}
 </footer>
 
 <nav class="dock" aria-label="Quick actions">
-  <a class="btn btn-primary" href="tel:+14053389475">Call</a>
+  <a class="btn btn-primary" href="tel:+14053389475"><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Call</a>
   <a class="btn btn-line" href="https://www.doordash.com/store/don-pibil-stilly-express-27478215/" target="_blank" rel="noopener">Order</a>
   <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=2313%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074" target="_blank" rel="noopener">Directions</a>
 </nav>
-
-<script>
-(function(){
-  var bar=document.getElementById("concept");
-  document.getElementById("concept-x").addEventListener("click",function(){
-    bar.hidden=true;
-    try{sessionStorage.setItem("conceptDismissed","1");}catch(e){}
-  });
-
-  // W 6th Ave truck hours, minutes after midnight. 0 = Sunday.
-  var HOURS={0:[660,1200],1:null,2:[660,1200],3:[660,1200],4:[660,1200],5:[660,1200],6:[660,1200]};
-  var DAYS=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
-  function fmt(m){var h=Math.floor(m/60),mm=m%60,ap=h>=12?"PM":"AM";h=h%12||12;return h+(mm?":"+String(mm).padStart(2,"0"):"")+" "+ap;}
-  function status(day,min){
-    var t=HOURS[day];
-    if(t&&min>=t[0]&&min<t[1]) return {open:true,text:"Open now until "+fmt(t[1])};
-    if(t&&min<t[0]) return {open:false,text:"Opens today at "+fmt(t[0])};
-    for(var k=1;k<=7;k++){var d=(day+k)%7;if(HOURS[d]){
-      var when=k===1?"tomorrow":DAYS[d];
-      return {open:false,text:(t?"Closed for the day. ":"Closed today. ")+"Opens "+when+" at "+fmt(HOURS[d][0])};}}
-    return {open:false,text:"Call for hours"};
-  }
-  function nowInStillwater(){
-    var p=new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date());
-    var o={};p.forEach(function(x){o[x.type]=x.value;});
-    return {day:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(o.weekday),min:(parseInt(o.hour,10)%24)*60+parseInt(o.minute,10)};
-  }
-  window.hoursStatus=status;
-  try{
-    var n=nowInStillwater(),s=status(n.day,n.min);
-    document.getElementById("status-text").textContent=s.text;
-    if(s.open) document.getElementById("status").classList.add("is-open");
-    var row=document.querySelector('#hours-table tr[data-day="'+n.day+'"]');
-    if(row) row.classList.add("today");
-  }catch(e){}
-})();
-</script>
 </body>
 </html>

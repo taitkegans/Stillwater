@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-WyrDdnXiY2ROsUXf+BWe4g67NA7oFWMQkOKsbdG42YE='; frame-src https://www.google.com; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Bloom With Grace Boutique | 813 S Main St, Stillwater, OK</title>
-<meta name="description" content="Bloom With Grace is a mother-daughter women’s boutique at 813 S Main St in Stillwater, OK. Dresses, jeans, jewelry, OSU tees, Bibles and Bible covers, and gifts. Open Monday to Saturday, 10 AM to 6 PM.">
+<meta name="description" content="Bloom With Grace is a mother-daughter women’s boutique at 813 S Main St in Stillwater, OK. Dresses, jeans, jewelry, OSU tees, Bibles and Bible covers, journals and devotionals, and gifts. Shop in store or online. Open Monday to Saturday, 10 AM to 6 PM.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Bloom With Grace Boutique, Stillwater, OK">
@@ -12,15 +14,13 @@
 <meta property="og:locale" content="en_US">
 <meta name="theme-color" content="#FBF2F3">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M14 4h36l10 12v44H4V16z' fill='%23E9A9B8'/%3E%3Ccircle cx='32' cy='14' r='4' fill='%23FBF2F3'/%3E%3Cpath d='M32 54V30' stroke='%235F7D5B' stroke-width='3' fill='none'/%3E%3Cpath d='M32 40c-8-1-11-6-11-10 6 0 10 4 11 10zM32 36c7-1 10-6 10-10-6 0-9 4-10 10z' fill='%235F7D5B'/%3E%3Ccircle cx='32' cy='27' r='5' fill='%235E1F42'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gloock&amp;family=Figtree:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/gloock-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ClothingStore",
   "name": "Bloom With Grace Boutique",
-  "description": "Mother-daughter owned women’s boutique that blends faith and fashion: dresses, jeans, jewelry, OSU tees, Bibles and Bible covers, and gifts for men, women and kids.",
+  "description": "Mother-daughter owned women’s boutique that blends faith and fashion: dresses, jeans, jewelry, OSU tees, Bibles and Bible covers, journals and devotionals, and gifts for men, women and kids.",
   "telephone": "+1-405-714-4247",
   "address": {
     "@type": "PostalAddress",
@@ -38,6 +38,11 @@
       "closes": "18:00"
     }
   ],
+  "sameAs": [
+    "https://www.instagram.com/bloomwithgracebiz/",
+    "https://www.facebook.com/bloomwithgracebiz/",
+    "https://shopbloomwithgrace.com/"
+  ],
   "founder": [
     {"@type": "Person", "name": "Maggie"},
     {"@type": "Person", "name": "Amy"}
@@ -45,6 +50,13 @@
 }
 </script>
 <style>
+@font-face{font-family:"Gloock";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/gloock-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/figtree-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/figtree-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/figtree-latin-700-normal.woff2) format("woff2")}
+/* metric-matched fallback so text doesn't reflow when Figtree arrives */
+@font-face{font-family:"Figtree Fallback";font-weight:400;src:local("Arial"),local("ArialMT"),local("Liberation Sans"),local("LiberationSans");size-adjust:100.6%;ascent-override:94.4%;descent-override:24.8%;line-gap-override:0%}
+@font-face{font-family:"Figtree Fallback";font-weight:500 700;src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("LiberationSans-Bold");size-adjust:96.8%;ascent-override:98.2%;descent-override:25.8%;line-gap-override:0%}
 :root{
   --mulberry:#5E1F42; --mulberry-ink:#4A1834;
   --peony:#E9A9B8; --peony-soft:#F6D9DF;
@@ -54,20 +66,23 @@
   --osu:#FF7300;
   --r-sm:4px; --r-md:12px; --r-pill:999px;
   --display:"Gloock", "Didot", "Bodoni 72", Georgia, serif;
-  --body:"Figtree", "Avenir Next", "Segoe UI", sans-serif;
+  --body:"Figtree", "Figtree Fallback", Arial, sans-serif;
   --header-h:68px;
 }
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%;touch-action:manipulation;-webkit-tap-highlight-color:rgba(94,31,66,.15)}
-body{margin:0;background:var(--petal);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
+body{margin:0;background:var(--petal);color:var(--ink);font:400 1.0625rem/1.6 var(--body);overflow-wrap:break-word}
+.i{width:20px;height:20px;flex:none}
 a{color:var(--mulberry)}
 h1,h2,h3{text-wrap:balance}
 :focus-visible{outline:3px solid var(--sage);outline-offset:3px}
+.visit :focus-visible,.concept :focus-visible{outline-color:#fff}
 .wrap{width:min(1100px,100% - 2.5rem);margin-inline:auto}
 .skip{position:absolute;left:-999px;top:0;background:var(--mulberry);color:#fff;padding:.6rem 1rem;z-index:50;border-radius:var(--r-sm)}
 .skip:focus{left:1rem;top:1rem}
 section[id],div[id]{scroll-margin-top:calc(var(--header-h) + 1rem)}
+html{scroll-padding-top:calc(var(--header-h) + 1.5rem);scroll-padding-bottom:5.5rem}
 
 /* concept notice */
 .concept{background:var(--mulberry);color:#fff;font-size:.9rem}
@@ -91,15 +106,17 @@ section[id],div[id]{scroll-margin-top:calc(var(--header-h) + 1rem)}
 .hero{padding:2.5rem 0 4rem}
 .hero-grid{display:grid;grid-template-columns:1fr;gap:1.5rem;align-items:center}
 .hero h1{font:400 clamp(3rem,10vw,5.6rem)/.95 var(--display);color:var(--mulberry);margin:0 0 1.25rem;letter-spacing:-.01em}
+.hero h1 span{display:block}
 .lede{font-size:1.2rem;max-width:38ch;margin:0 0 1.25rem}
 .status{display:flex;align-items:center;gap:.6rem;font-weight:700;margin:0 0 1.75rem}
 .status .dot{width:.75rem;height:.75rem;border-radius:50%;background:#B49AA6;flex:none}
 .status.is-open .dot{background:var(--sage)}
 .actions{display:flex;flex-wrap:wrap;gap:.75rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.8rem 1.4rem;border-radius:var(--r-pill);font:700 1.03rem/1.15 var(--body);text-decoration:none;border:2px solid var(--mulberry);transition:background-color .15s,color .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;cursor:pointer;min-height:52px;padding:.8rem 1.4rem;border-radius:var(--r-pill);font:700 1.03rem/1.15 var(--body);text-decoration:none;border:2px solid var(--mulberry);transition:background-color .15s,color .15s}
 .btn-fill{background:var(--mulberry);color:#fff}
 .btn-fill:hover{background:var(--mulberry-ink)}
 .btn-ghost{color:var(--mulberry);background:transparent}
+.btn[aria-busy="true"]{cursor:progress}
 .btn-ghost:hover{background:var(--peony-soft)}
 
 /* the hang tag (brand mark) */
@@ -127,6 +144,11 @@ h2{font:400 clamp(2.1rem,5.5vw,3.1rem)/1.05 var(--display);color:var(--mulberry)
 .racks-foot{display:flex;flex-wrap:wrap;gap:.5rem 2.5rem;margin:1.75rem 0 0}
 .racks-foot p{margin:0}
 .racks-foot strong{color:var(--mulberry)}
+.racks-foot a{display:inline-flex;align-items:center;gap:.35rem;font-weight:700}
+.racks-foot .i{width:18px;height:18px}
+.follow{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;margin:1.25rem 0 0;padding:0;list-style:none}
+.follow a{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;font-weight:700;text-underline-offset:3px}
+.follow .i{width:18px;height:18px}
 
 /* story */
 .story{display:grid;gap:0 4rem;grid-template-columns:1fr}
@@ -137,8 +159,19 @@ h2{font:400 clamp(2.1rem,5.5vw,3.1rem)/1.05 var(--display);color:var(--mulberry)
 .visit h2{color:#fff}
 .visit a{color:#fff}
 .visit-grid{display:grid;grid-template-columns:1fr;gap:2.5rem;align-items:start}
-.map{position:relative;aspect-ratio:3/2;border-radius:var(--r-md);overflow:hidden;background:var(--mulberry-ink)}
+.map{position:relative;aspect-ratio:3/2;border-radius:var(--r-md);overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  background:
+    linear-gradient(90deg,transparent 0 47%,rgba(246,217,223,.22) 47% 53%,transparent 53%),
+    linear-gradient(0deg,transparent 0 40%,rgba(246,217,223,.14) 40% 45%,transparent 45%),
+    repeating-linear-gradient(90deg,transparent 0 63px,rgba(255,255,255,.06) 63px 65px),
+    repeating-linear-gradient(0deg,transparent 0 63px,rgba(255,255,255,.06) 63px 65px),
+    var(--mulberry-ink)}
 .map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map iframe.is-loading{visibility:hidden}
+.map-face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:.75rem;padding:1.25rem}
+.map-pin{position:absolute;left:50%;top:38%;width:44px;height:44px;margin:-44px 0 0 -22px;color:var(--peony);fill:var(--mulberry)}
+.map-addr{margin:0;background:var(--petal);color:var(--mulberry-ink);border-radius:var(--r-sm);padding:.4rem .75rem;font-weight:700;line-height:1.3}
+.map-err{margin:0;background:var(--petal);color:var(--mulberry-ink);padding:.3rem .6rem;border-radius:var(--r-sm);font-weight:700}
 .addr{font:400 1.6rem/1.2 var(--display);margin:0 0 1.25rem}
 .hours{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:0 0 1.75rem}
 .hours caption{text-align:left;font-weight:700;margin-bottom:.4rem}
@@ -158,9 +191,11 @@ footer p{margin:0}
 .foot-grid{display:grid;gap:1.25rem}
 .foot-grid .fname{font:400 1.5rem/1.1 var(--display);color:var(--mulberry);margin-bottom:.4rem}
 .foot-small{border-top:1px solid rgba(94,31,66,.16);margin-top:2rem;padding-top:1rem;font-size:.875rem;color:#6b5560;display:grid;gap:.35rem}
+.foot-grid a{display:inline-block;padding:.2rem 0}
 
 .dock{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:1fr 1fr;gap:.6rem;padding:.6rem max(.7rem,env(safe-area-inset-right)) calc(.6rem + env(safe-area-inset-bottom)) max(.7rem,env(safe-area-inset-left));background:var(--petal);border-top:1px solid rgba(94,31,66,.2)}
-.dock .btn{min-height:50px;padding:.5rem}
+.dock .btn{min-height:50px;padding:.5rem;gap:.4rem}
+.dock .i{width:18px;height:18px}
 
 @media (max-width:759px){
   .site-nav{display:none}
@@ -193,6 +228,7 @@ footer p{margin:0}
 }
 @media (prefers-reduced-motion:reduce){.tag{animation:none}*{transition:none!important}}
 </style>
+<script src="site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -200,7 +236,7 @@ footer p{margin:0}
 <div class="concept" id="concept">
   <div class="wrap">
     <p>Concept site for Bloom With Grace Boutique, made by Tait Kegans. Not the official site yet.</p>
-    <button class="concept-x" type="button" id="concept-x" aria-label="Dismiss this notice"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    <button class="concept-x" type="button" id="concept-x" aria-label="Dismiss this notice"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
   </div>
 </div>
 <script>try{if(sessionStorage.getItem("conceptDismissed")==="1")document.getElementById("concept").hidden=true;}catch(e){}</script>
@@ -222,22 +258,23 @@ footer p{margin:0}
   <div class="hero" id="top">
     <div class="wrap hero-grid">
       <div>
-        <h1 translate="no">Bloom With Grace</h1>
-        <p class="lede">A mother-daughter women’s boutique on South Main with dresses, jeans, jewelry, OSU tees, Bibles and gifts.</p>
-        <p class="status" id="status"><span class="dot" aria-hidden="true"></span><span id="status-text" aria-live="polite">Open Monday to Saturday, 10 AM to 6 PM</span></p>
+        <h1 translate="no"><span>Bloom With</span> <span>Grace</span></h1>
+        <p class="lede">A mother-daughter women’s boutique on South Main with dresses, jeans, jewelry, OSU tees, Bibles, devotionals and gifts.</p>
+        <p class="status" id="status"><span class="dot" aria-hidden="true"></span><span id="status-text" aria-live="polite">Store hours below</span></p>
         <div class="actions">
-          <a class="btn btn-fill" href="tel:+14057144247">Call (405) 714-4247</a>
-          <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=813%20S%20Main%20St%2C%20Stillwater%2C%20OK%2074074" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn btn-fill" href="tel:+14057144247"><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Call (405) 714-4247</a>
+          <a class="btn btn-ghost" href="https://shopbloomwithgrace.com/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10a4 4 0 0 1-8 0"/><path d="M3.103 6.034h17.794"/><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"/></svg>Shop online</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=813%20S%20Main%20St%2C%20Stillwater%2C%20OK%2074074" target="_blank" rel="noopener"><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/></svg>Get directions</a>
         </div>
       </div>
 
       <div class="tag-stage" aria-hidden="true">
         <div class="tag">
-          <svg class="string" viewBox="0 0 60 70"><path d="M30 0 C18 22, 42 40, 30 70" fill="none" stroke="#5E1F42" stroke-width="2"/></svg>
+          <svg class="string" focusable="false" viewBox="0 0 60 70"><path d="M30 0 C18 22, 42 40, 30 70" fill="none" stroke="#5E1F42" stroke-width="2"/></svg>
           <div class="tag-body">
             <span class="t-name">Bloom With Grace</span>
             <span class="t-sub">Boutique</span>
-            <svg class="flower" viewBox="0 0 70 92"><path d="M35 90 V40" stroke="#5F7D5B" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M35 66 C22 66 14 56 14 48 C26 48 34 56 35 66Z M35 56 C47 56 55 46 55 38 C43 38 36 46 35 56Z" fill="#5F7D5B"/><g fill="#5E1F42"><circle cx="35" cy="22" r="9"/><circle cx="24" cy="28" r="9"/><circle cx="46" cy="28" r="9"/><circle cx="29" cy="40" r="9"/><circle cx="41" cy="40" r="9"/></g><circle cx="35" cy="31" r="6" fill="#F6D9DF"/></svg>
+            <svg class="flower" focusable="false" viewBox="0 0 70 92"><path d="M35 90 V40" stroke="#5F7D5B" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M35 66 C22 66 14 56 14 48 C26 48 34 56 35 66Z M35 56 C47 56 55 46 55 38 C43 38 36 46 35 56Z" fill="#5F7D5B"/><g fill="#5E1F42"><circle cx="35" cy="22" r="9"/><circle cx="24" cy="28" r="9"/><circle cx="46" cy="28" r="9"/><circle cx="29" cy="40" r="9"/><circle cx="41" cy="40" r="9"/></g><circle cx="35" cy="31" r="6" fill="#F6D9DF"/></svg>
             <span class="t-addr">813 S Main St</span>
           </div>
         </div>
@@ -254,11 +291,13 @@ footer p{margin:0}
         <li>Jewelry</li>
         <li><span>OSU tees<span class="osu" aria-hidden="true"></span></span></li>
         <li>Bibles and Bible covers</li>
+        <li>Journals and devotionals</li>
         <li>Gifts for men, women and kids</li>
       </ul>
       <div class="racks-foot">
         <p><strong>Call for current prices.</strong></p>
         <p>Looking for something specific? <a href="tel:+14057144247">Call and ask</a> before you come in.</p>
+        <p>Can’t make it downtown? <a href="https://shopbloomwithgrace.com/" target="_blank" rel="noopener">Shop online<svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a></p>
       </div>
     </div>
   </section>
@@ -268,7 +307,12 @@ footer p{margin:0}
       <h2 id="story-h">Maggie and Amy</h2>
       <div>
         <p>Bloom With Grace is owned and run by Maggie and Amy, a mother and daughter.</p>
-        <p>The shop blends faith and fashion. Dresses and jewelry sit next to Bibles and Bible covers, and there are gifts for the men and kids in your life too.</p>
+        <p>The shop blends faith and fashion. Dresses and jewelry sit next to Bibles, Bible covers, journals and devotionals, and there are gifts for the men and kids in your life too.</p>
+        <p>See what’s new on the racks:</p>
+        <ul class="follow">
+          <li><a href="https://www.instagram.com/bloomwithgracebiz/" target="_blank" rel="noopener">Instagram<svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a></li>
+          <li><a href="https://www.facebook.com/bloomwithgracebiz/" target="_blank" rel="noopener">Facebook<svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a></li>
+        </ul>
       </div>
     </div>
   </section>
@@ -277,8 +321,13 @@ footer p{margin:0}
     <div class="wrap">
       <h2 id="visit-h">Hours and location</h2>
       <div class="visit-grid">
-        <div class="map">
-          <iframe src="https://www.google.com/maps?q=Bloom+With+Grace+Boutique+813+S+Main+St+Stillwater+OK+74074&amp;output=embed" loading="lazy" title="Map to Bloom With Grace Boutique, 813 S Main St, Stillwater" width="600" height="400" style="border:0" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="map" id="map" data-src="https://www.google.com/maps?q=Bloom+With+Grace+Boutique+813+S+Main+St+Stillwater+OK+74074&amp;output=embed" data-title="Google map of Bloom With Grace Boutique, 813 S Main St, Stillwater">
+          <div class="map-face" id="map-face">
+            <svg class="map-pin" aria-hidden="true" focusable="false" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+            <p class="map-addr">813 S Main St, Stillwater</p>
+            <button class="btn btn-fill" type="button" id="map-btn" hidden><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></svg>Show map</button>
+            <p class="map-err" id="map-err" role="status" hidden></p>
+          </div>
         </div>
         <div id="hours">
           <p class="addr">813 S Main St<br>Stillwater, OK 74074</p>
@@ -295,8 +344,8 @@ footer p{margin:0}
             </tbody>
           </table>
           <div class="actions">
-            <a class="btn btn-fill" href="https://www.google.com/maps/dir/?api=1&amp;destination=813%20S%20Main%20St%2C%20Stillwater%2C%20OK%2074074" target="_blank" rel="noopener">Get directions</a>
-            <a class="btn btn-ghost" href="tel:+14057144247">Call (405) 714-4247</a>
+            <a class="btn btn-fill" href="https://www.google.com/maps/dir/?api=1&amp;destination=813%20S%20Main%20St%2C%20Stillwater%2C%20OK%2074074" target="_blank" rel="noopener"><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/></svg>Get directions</a>
+            <a class="btn btn-ghost" href="tel:+14057144247"><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Call (405) 714-4247</a>
           </div>
         </div>
       </div>
@@ -317,6 +366,9 @@ footer p{margin:0}
         <p>Closed Sunday</p>
       </div>
       <div>
+        <p><a href="https://shopbloomwithgrace.com/" target="_blank" rel="noopener">Shop online</a></p>
+        <p><a href="https://www.instagram.com/bloomwithgracebiz/" target="_blank" rel="noopener">Instagram</a></p>
+        <p><a href="https://www.facebook.com/bloomwithgracebiz/" target="_blank" rel="noopener">Facebook</a></p>
         <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Bloom%20With%20Grace%20Boutique%20813%20S%20Main%20St%2C%20Stillwater%2C%20OK%2074074" target="_blank" rel="noopener">See our reviews on Google</a></p>
       </div>
     </div>
@@ -328,44 +380,9 @@ footer p{margin:0}
 </footer>
 
 <nav class="dock" aria-label="Quick actions">
-  <a class="btn btn-fill" href="tel:+14057144247">Call</a>
-  <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=813%20S%20Main%20St%2C%20Stillwater%2C%20OK%2074074" target="_blank" rel="noopener">Directions</a>
+  <a class="btn btn-fill" href="tel:+14057144247"><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Call</a>
+  <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=813%20S%20Main%20St%2C%20Stillwater%2C%20OK%2074074" target="_blank" rel="noopener"><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/></svg>Directions</a>
 </nav>
 
-<script>
-(function(){
-  var bar=document.getElementById("concept");
-  document.getElementById("concept-x").addEventListener("click",function(){
-    bar.hidden=true;
-    try{sessionStorage.setItem("conceptDismissed","1");}catch(e){}
-  });
-
-  var HOURS={0:null,1:[600,1080],2:[600,1080],3:[600,1080],4:[600,1080],5:[600,1080],6:[600,1080]};
-  var DAYS=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
-  function fmt(m){var h=Math.floor(m/60),mm=m%60,ap=h>=12?"PM":"AM";h=h%12||12;return h+(mm?":"+String(mm).padStart(2,"0"):"")+" "+ap;}
-  function status(day,min){
-    var t=HOURS[day];
-    if(t&&min>=t[0]&&min<t[1]) return {open:true,text:"Open today until "+fmt(t[1])};
-    if(t&&min<t[0]) return {open:false,text:"Opens today at "+fmt(t[0])};
-    for(var k=1;k<=7;k++){var d=(day+k)%7;if(HOURS[d]){
-      var when=k===1?"tomorrow":DAYS[d];
-      return {open:false,text:(t?"Closed for the day. ":"Closed today. ")+"Opens "+when+" at "+fmt(HOURS[d][0])};}}
-    return {open:false,text:"Call for hours"};
-  }
-  function nowInStillwater(){
-    var p=new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date());
-    var o={};p.forEach(function(x){o[x.type]=x.value;});
-    return {day:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(o.weekday),min:(parseInt(o.hour,10)%24)*60+parseInt(o.minute,10)};
-  }
-  window.hoursStatus=status;
-  try{
-    var n=nowInStillwater(),s=status(n.day,n.min);
-    document.getElementById("status-text").textContent=s.text;
-    if(s.open) document.getElementById("status").classList.add("is-open");
-    var row=document.querySelector('#hours-table tr[data-day="'+n.day+'"]');
-    if(row) row.classList.add("today");
-  }catch(e){}
-})();
-</script>
 </body>
 </html>

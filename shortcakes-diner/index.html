@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-GlMXA/eyoxQCDtidyXp+QIhTNr556bzWkTvD1BddWvc='; frame-src https://www.google.com; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex, nofollow">
 <title>Shortcake’s Diner | Breakfast all day on Main St, Stillwater</title>
-<meta name="description" content="Shortcake’s Diner at 219 N Main St, Stillwater, OK. Breakfast all day, counter seats facing the grill. Open every day 6 AM to 9 PM. Call (405) 624-1057.">
+<meta name="description" content="Shortcake’s Diner at 219 N Main St, Stillwater, OK, since 1984. Breakfast all day, counter seats facing the grill. Open every day 6 AM to 9 PM. Call (405) 624-1057.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Shortcake’s Diner, Stillwater, OK">
-<meta property="og:description" content="Breakfast all day on North Main. Open every day 6 AM to 9 PM. (405) 624-1057.">
+<meta property="og:description" content="Breakfast all day on North Main since 1984. Open every day 6 AM to 9 PM. (405) 624-1057.">
 <meta name="theme-color" content="#D6ECE2">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2326211F'/%3E%3Ctext x='32' y='46' font-family='Georgia' font-weight='700' font-size='40' text-anchor='middle' fill='%23F6F4EF'%3ES%3C/text%3E%3Crect x='10' y='52' width='44' height='4' fill='%23B5261B'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&amp;family=Shrikhand&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/shrikhand-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -21,6 +21,7 @@
   "name": "Shortcake's Diner",
   "telephone": "+1-405-624-1057",
   "servesCuisine": ["Breakfast", "American"],
+  "foundingDate": "1984",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "219 N Main St",
@@ -32,20 +33,24 @@
   "openingHoursSpecification": [
     {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "06:00", "closes": "21:00"}
   ],
+  "sameAs": ["https://www.facebook.com/ShortcakesDiner/"],
   "hasMap": "https://www.google.com/maps/search/?api=1&query=Shortcake%27s%20Diner%2C%20219%20N%20Main%20St%2C%20Stillwater%2C%20OK%2074075"
 }
 </script>
+<script src="site.js" defer></script>
 <style>
+@font-face{font-family:"Shrikhand";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/shrikhand-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Archivo";font-style:normal;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(fonts/archivo-latin-wdth-normal.woff2) format("woff2-variations"),url(fonts/archivo-latin-wdth-normal.woff2) format("woff2")}
 :root{
   --mint:#D6ECE2; --mint-2:#E9F5EF; --mint-line:#A9CDBD; --felt:#26211F; --frame:#4A3D33; --letter:#F6F4EF;
-  --red:#B5261B; --red-dk:#8E1C13; --ink:#1D2A26; --muted:#3F5049; --mustard:#DFA328; --green:#2E6B4A;
+  --red:#B5261B; --red-dk:#8E1C13; --ink:#1D2A26; --muted:#3F5049; --mustard:#DFA328; --green:#1F5C3C;
   --sans:"Archivo",system-ui,sans-serif; --sign:"Shrikhand",Georgia,serif;
   --r-sm:3px; --r:6px; --r-lg:10px;
   --head:4rem;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;touch-action:manipulation;scroll-padding-top:calc(var(--head) + 1rem)}
-body{margin:0;background:var(--mint);color:var(--ink);font:400 1.0625rem/1.6 var(--sans);-webkit-tap-highlight-color:rgba(181,38,27,.15)}
+body{margin:0;background:var(--mint);color:var(--ink);font:400 1.0625rem/1.6 var(--sans);-webkit-tap-highlight-color:rgba(181,38,27,.15);overflow-wrap:break-word}
 a{color:var(--red)}
 a:hover{color:var(--red-dk)}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
@@ -53,23 +58,28 @@ h1,h2,h3{text-wrap:balance}
 .wrap{max-width:64rem;margin:0 auto;padding:0 1.25rem}
 .skip{position:absolute;left:-999px;top:0}
 .skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:30;border-radius:var(--r)}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.ic{width:20px;height:20px;flex:none}
 
 /* concept notice */
 .concept{background:var(--felt);color:var(--letter);font-size:.875rem}
 .concept .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.4rem;padding-bottom:.4rem}
 .concept p{margin:0}
-.concept button{flex:none;font:600 .875rem var(--sans);color:var(--letter);background:transparent;border:1px solid #6A5F58;border-radius:var(--r-sm);padding:.2rem .65rem;cursor:pointer}
+.concept button{flex:none;font:600 .875rem var(--sans);color:var(--letter);background:transparent;border:1px solid #6A5F58;border-radius:var(--r-sm);padding:.2rem .65rem;min-height:2rem;cursor:pointer}
 .concept button:hover{background:#3A332F}
+.concept :focus-visible{outline-color:var(--mustard)}
 .concept[hidden]{display:none}
 
 /* sticky header */
 .site-head{position:sticky;top:0;z-index:20;background:var(--mint);border-bottom:1px solid var(--mint-line)}
-.site-head .wrap{display:flex;align-items:center;gap:1.5rem;min-height:var(--head)}
+.site-head .wrap{display:flex;align-items:center;gap:1rem;min-height:var(--head)}
 .brand{font:400 clamp(1.3rem,5.5vw,1.6rem)/1 var(--sign);color:var(--red);text-decoration:none;margin-right:auto;white-space:nowrap}
 .nav{display:none;gap:1.5rem;font-weight:600}
 .nav a{color:var(--ink);text-decoration:none}
 .nav a:hover{color:var(--red);text-decoration:underline;text-underline-offset:4px}
-.head-call{display:inline-flex;align-items:center;min-height:2.5rem;padding:0 .9rem;border:2px solid var(--red);border-radius:var(--r);color:var(--red);text-decoration:none;font-weight:700;font-size:.95rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.head-call{display:inline-flex;align-items:center;gap:.4rem;min-height:2.75rem;padding:0 .9rem;border:2px solid var(--red);border-radius:var(--r);color:var(--red);text-decoration:none;font-weight:700;font-size:.95rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.head-call .ic{width:18px;height:18px;display:none}
+@media (min-width:64rem){.head-call .ic{display:block}}
 .head-call:hover{background:var(--mint-2)}
 
 /* hero */
@@ -77,14 +87,16 @@ h1,h2,h3{text-wrap:balance}
 h1{font:400 clamp(3rem,13vw,5.75rem)/.98 var(--sign);color:var(--red);margin:0;letter-spacing:-.01em}
 h1 span{display:block}
 .lede{font-size:1.2rem;max-width:34ch;margin:1.1rem 0 0}
-.status{display:inline-flex;align-items:center;gap:.6rem;margin:1.25rem 0 0;font-weight:700;font-size:1.15rem;color:var(--green)}
-.status::before{content:"";width:.7rem;height:.7rem;border-radius:50%;background:currentColor;flex:none}
+.status{display:inline-flex;align-items:center;flex-wrap:wrap;gap:.25rem .6rem;margin:1.25rem 0 0;font-weight:700;font-size:1.15rem;color:var(--ink)}
+.status::before{content:"";width:.7rem;height:.7rem;border-radius:50%;background:var(--mint-line);flex:none}
+.status.open{color:var(--green)}
 .status.closed{color:var(--red)}
+.status.open::before,.status.closed::before{background:currentColor}
 .actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:0 1.4rem;border-radius:var(--r);font:700 1.05rem var(--sans);text-decoration:none;border:2px solid var(--red);transition:background-color .15s,color .15s,border-color .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3.25rem;padding:0 1.4rem;border-radius:var(--r);font:700 1.05rem var(--sans);text-decoration:none;border:2px solid var(--red);cursor:pointer;transition:background-color .15s,color .15s,border-color .15s}
 .btn-main{background:var(--red);color:#fff}
 .btn-main:hover{background:var(--red-dk);border-color:var(--red-dk);color:#fff}
-.btn-alt{color:var(--ink);border-color:var(--ink)}
+.btn-alt{color:var(--ink);border-color:var(--ink);background:transparent}
 .btn-alt:hover{background:var(--mint-2);color:var(--ink)}
 
 /* the letterboard: the diner's sign */
@@ -94,6 +106,7 @@ h1 span{display:block}
   padding:1.1rem .75rem;border-radius:var(--r-sm);text-align:center}
 .felt p{margin:0;color:var(--letter);font:600 clamp(1.4rem,6.5vw,2.1rem)/1.3 var(--sans);font-stretch:72%;letter-spacing:.12em;text-transform:uppercase}
 .felt .small{font-size:clamp(1rem,4.2vw,1.3rem);letter-spacing:.16em;color:#D9D5CC;margin-top:.35rem}
+.felt .w{white-space:nowrap}
 .felt .lt{display:inline-block}
 @media (prefers-reduced-motion:no-preference){
   .felt .lt{animation:pushin .3s ease-out both;animation-delay:calc(var(--i) * 22ms + 100ms)}
@@ -119,18 +132,40 @@ h2{font:700 clamp(1.9rem,5vw,2.5rem)/1.1 var(--sans);font-stretch:85%;margin:0 0
 
 /* location */
 .find{display:grid;gap:2rem}
+.find > *{min-width:0}
 address{font-style:normal;font-size:1.2rem;margin:0 0 1.5rem}
-h3.small-h{font:700 1.25rem/1.2 var(--sans);margin:0 0 .4rem}
+h3.small-h{font:700 1.25rem/1.2 var(--sans);margin:0 0 .4rem;scroll-margin-top:calc(var(--head) + 1rem)}
 .hours{border-collapse:collapse;font-size:1.15rem;font-variant-numeric:tabular-nums;margin:0 0 1.75rem}
 .hours th,.hours td{text-align:left;padding:.35rem 1.5rem .35rem 0}
 .hours th{font-weight:600}
-.links{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;margin-top:1.25rem;font-weight:600}
-.map{aspect-ratio:4/3;border-radius:var(--r-lg);overflow:hidden;background:var(--mint-2);border:1px solid var(--mint-line)}
-.map iframe{display:block;width:100%;height:100%}
+.links{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;margin-top:1rem;font-weight:600}
+.links a{display:inline-flex;align-items:center;gap:.4rem;min-height:2.75rem}
+.links .ic{width:18px;height:18px}
+
+/* map: a static plate until the visitor asks for Google Maps */
+.map{position:relative;aspect-ratio:1/1;border-radius:var(--r-lg);overflow:hidden;background:var(--mint);border:1px solid var(--mint-line)}
+.map iframe{position:absolute;inset:0;display:block;width:100%;height:100%;border:0}
+.map-facade{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;justify-content:flex-end;gap:.9rem;padding:1.5rem;
+  background-color:var(--mint);
+  background-image:linear-gradient(var(--mint-2) 0 0),linear-gradient(var(--mint-2) 0 0),linear-gradient(var(--mint-2) 0 0);
+  background-size:14px 100%,100% 10px,100% 10px;background-position:30% 0,0 8%,0 24%;background-repeat:no-repeat}
+.map-facade .pin{display:flex;align-items:center;justify-content:center;width:3rem;height:3rem;border-radius:50%;background:var(--red);color:#fff}
+.map-facade .pin .ic{width:22px;height:22px}
+.map-addr{margin:0;font:700 clamp(1.3rem,4vw,1.7rem)/1.15 var(--sans);font-stretch:85%}
+.map-facade .btn{align-self:flex-start;background:var(--mint-2)}
+.map-facade .btn:hover{background:#fff}
+.map-facade .btn[aria-disabled="true"]{cursor:progress}
+.map-small{margin:0;font-size:.95rem;color:var(--muted)}
+.spin{display:none}
+.loading .spin{display:block}
+.loading .mapi{display:none}
+@media (prefers-reduced-motion:no-preference){.loading .spin{animation:turn 1s linear infinite}}
+@keyframes turn{to{transform:rotate(1turn)}}
 
 /* footer */
 .site-foot{background:var(--felt);color:#D9D5CC;padding:2.5rem 0 7rem;font-size:.95rem}
 .site-foot a{color:var(--letter)}
+.site-foot :focus-visible{outline-color:var(--mustard)}
 .foot-grid{display:grid;gap:1.25rem}
 .foot-name{font:400 1.6rem/1 var(--sign);color:var(--letter);margin:0 0 .5rem}
 .site-foot p{margin:.2rem 0}
@@ -139,19 +174,28 @@ h3.small-h{font:700 1.25rem/1.2 var(--sans);margin:0 0 .4rem}
 /* sticky mobile bar */
 .bar{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:.5rem;padding:.6rem max(.75rem,env(safe-area-inset-right)) calc(.6rem + env(safe-area-inset-bottom)) max(.75rem,env(safe-area-inset-left));background:var(--felt);z-index:15;transition:transform .2s ease-out}
 .bar.away{transform:translateY(110%)}
-.bar a{display:flex;align-items:center;justify-content:center;min-height:3rem;border-radius:var(--r);font-weight:700;text-decoration:none}
+.bar a{display:flex;align-items:center;justify-content:center;gap:.45rem;min-height:3rem;border-radius:var(--r);font-weight:700;text-decoration:none}
 .bar .c{background:var(--red);color:#fff}
 .bar .d{color:var(--letter);border:2px solid #6A5F58}
-@media (prefers-reduced-motion:reduce){.bar{transition:none}}
+.bar :focus-visible{outline-color:var(--mustard)}
+@media (prefers-reduced-motion:reduce){.bar,.btn{transition:none}}
+@media (max-width:25rem){
+  .site-head .wrap{gap:.5rem}
+  .brand{font-size:1.2rem}
+  .head-call{padding:0 .55rem;font-size:.9rem}
+}
 
 @media (min-width:48rem){
   .nav{display:flex}
   .hero{grid-template-columns:1.2fr 1fr;align-items:center;padding-top:4rem;padding-bottom:4.5rem}
+  .hero > *{min-width:0}
+  h1{font-size:clamp(3rem,7vw,4.75rem)}
   .board{justify-self:end}
   .menu{columns:2}
   .menu-grid{grid-template-columns:1.6fr 1fr;gap:3.5rem}
   .counter{grid-template-columns:1fr 1.1fr;align-items:center}
   .find{grid-template-columns:1fr 1.25fr;gap:3rem;align-items:start}
+  .map{aspect-ratio:4/3}
   .foot-grid{grid-template-columns:1.2fr 1fr 1fr}
   .bar{display:none}
   .site-foot{padding-bottom:2.5rem}
@@ -159,6 +203,7 @@ h3.small-h{font:700 1.25rem/1.2 var(--sans);margin:0 0 .4rem}
 </style>
 </head>
 <body>
+<!-- Icons: Lucide (lucide.dev), ISC license. -->
 <a class="skip" href="#main">Skip to content</a>
 
 <div class="concept" id="concept" role="region" aria-label="About this site">
@@ -179,7 +224,7 @@ try{if(sessionStorage.getItem("concept-hidden")==="1")document.getElementById("c
       <a href="#hours">Hours</a>
       <a href="#location">Location</a>
     </nav>
-    <a class="head-call" href="tel:+14056241057">(405) 624-1057</a>
+    <a class="head-call" href="tel:+14056241057"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg>(405) 624-1057</a>
   </div>
 </header>
 
@@ -188,10 +233,10 @@ try{if(sessionStorage.getItem("concept-hidden")==="1")document.getElementById("c
     <div>
       <h1><span>Shortcake’s</span> <span>Diner</span></h1>
       <p class="lede">Breakfast all day at the counter on North Main Street in Stillwater.</p>
-      <p class="status" id="status" aria-live="polite">Open every day, 6&nbsp;AM to 9&nbsp;PM</p>
+      <p class="status" id="status" aria-live="polite">Open every day, 6&nbsp;AM to 9&nbsp;PM. <a href="#hours">Hours below</a></p>
       <div class="actions" id="hero-actions">
-        <a class="btn btn-main" href="tel:+14056241057">Call (405) 624-1057</a>
-        <a class="btn btn-alt" href="https://www.google.com/maps/dir/?api=1&amp;destination=Shortcake%27s%20Diner%2C%20219%20N%20Main%20St%2C%20Stillwater%2C%20OK%2074075">Get directions</a>
+        <a class="btn btn-main" href="tel:+14056241057"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg>Call (405) 624-1057</a>
+        <a class="btn btn-alt" href="https://www.google.com/maps/dir/?api=1&amp;destination=Shortcake%27s%20Diner%2C%20219%20N%20Main%20St%2C%20Stillwater%2C%20OK%2074075" rel="noopener"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /></svg>Get directions</a>
       </div>
     </div>
     <div class="board" role="img" aria-label="Letterboard sign: Breakfast all day, 6 AM to 9 PM daily">
@@ -232,7 +277,7 @@ try{if(sessionStorage.getItem("concept-hidden")==="1")document.getElementById("c
     <div class="wrap counter">
       <div>
         <h2 id="counter-h">Pull up a stool</h2>
-        <p>The counter faces the grill, so you can watch your eggs cook. Shortcake’s has been a Stillwater staple on Main Street for nearly 30 years.</p>
+        <p>The counter faces the grill, so you can watch your eggs cook. Shortcake’s has been a Stillwater staple on Main Street since 1984.</p>
       </div>
       <svg viewBox="0 0 480 220" role="img" aria-label="Drawing of the counter stools facing the grill">
         <rect x="0" y="20" width="480" height="64" fill="#26211F"/>
@@ -265,13 +310,20 @@ try{if(sessionStorage.getItem("concept-hidden")==="1")document.getElementById("c
             <tr><th scope="row">Monday–Sunday</th><td>6 AM – 9 PM</td></tr>
           </tbody>
         </table>
-        <a class="btn btn-main" href="https://www.google.com/maps/dir/?api=1&amp;destination=Shortcake%27s%20Diner%2C%20219%20N%20Main%20St%2C%20Stillwater%2C%20OK%2074075">Get directions</a>
+        <a class="btn btn-main" href="https://www.google.com/maps/dir/?api=1&amp;destination=Shortcake%27s%20Diner%2C%20219%20N%20Main%20St%2C%20Stillwater%2C%20OK%2074075" rel="noopener"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /></svg>Get directions</a>
         <div class="links">
-          <a href="tel:+14056241057">Call (405) 624-1057</a>
+          <a href="tel:+14056241057"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg>Call (405) 624-1057</a>
+          <a href="https://www.facebook.com/ShortcakesDiner/" rel="noopener"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg>Shortcake’s on Facebook</a>
         </div>
       </div>
-      <div class="map">
-        <iframe src="https://www.google.com/maps?q=Shortcake%27s+Diner+219+N+Main+St+Stillwater+OK+74075&amp;output=embed" loading="lazy" title="Map to Shortcake’s Diner, 219 N Main St, Stillwater" width="600" height="400" style="border:0" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <div class="map" id="map" data-src="https://www.google.com/maps?q=Shortcake%27s+Diner+219+N+Main+St+Stillwater+OK+74075&amp;output=embed" data-title="Map to Shortcake’s Diner, 219 N Main St, Stillwater">
+        <div class="map-facade" id="map-facade">
+          <span class="pin"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg></span>
+          <p class="map-addr">219 N Main St<br>Stillwater, OK 74075</p>
+          <button type="button" class="btn btn-alt" id="map-btn"><svg class="ic mapi" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /><path d="M15 5.764v15" /><path d="M9 3.236v15" /></svg><svg class="ic spin" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-6.219-8.56" /></svg><span class="lbl">Show map</span></button>
+          <p class="map-small">Loads Google Maps on this page.</p>
+        </div>
+        <p class="sr" id="map-note" role="status"></p>
       </div>
     </div>
   </section>
@@ -288,9 +340,11 @@ try{if(sessionStorage.getItem("concept-hidden")==="1")document.getElementById("c
       <div>
         <p>Open every day</p>
         <p>6 AM – 9 PM</p>
+        <p>Since 1984</p>
       </div>
       <div>
-        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Shortcake%27s%20Diner%2C%20219%20N%20Main%20St%2C%20Stillwater%2C%20OK%2074075">See our reviews on Google</a></p>
+        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Shortcake%27s%20Diner%2C%20219%20N%20Main%20St%2C%20Stillwater%2C%20OK%2074075" rel="noopener">See our reviews on Google</a></p>
+        <p><a href="https://www.facebook.com/ShortcakesDiner/" rel="noopener">Facebook</a></p>
       </div>
     </div>
     <div class="fine">
@@ -301,57 +355,8 @@ try{if(sessionStorage.getItem("concept-hidden")==="1")document.getElementById("c
 </footer>
 
 <nav class="bar" id="bar" aria-label="Quick actions">
-  <a class="c" href="tel:+14056241057">Call the diner</a>
-  <a class="d" href="https://www.google.com/maps/dir/?api=1&amp;destination=Shortcake%27s%20Diner%2C%20219%20N%20Main%20St%2C%20Stillwater%2C%20OK%2074075">Get directions</a>
+  <a class="c" href="tel:+14056241057"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg>Call the diner</a>
+  <a class="d" href="https://www.google.com/maps/dir/?api=1&amp;destination=Shortcake%27s%20Diner%2C%20219%20N%20Main%20St%2C%20Stillwater%2C%20OK%2074075" rel="noopener"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /></svg>Get directions</a>
 </nav>
-
-<script>
-document.getElementById("concept-close").addEventListener("click", function(){
-  document.getElementById("concept").hidden = true;
-  try{sessionStorage.setItem("concept-hidden","1")}catch(e){}
-});
-
-(function(){
-  var bar = document.getElementById("bar"), acts = document.getElementById("hero-actions");
-  if(!("IntersectionObserver" in window)) return;
-  new IntersectionObserver(function(e){ bar.classList.toggle("away", e[0].isIntersecting); }).observe(acts);
-})();
-
-// Letterboard: split each line into letters for the one push-in animation.
-(function(){
-  var n = 0, ps = document.querySelectorAll("#felt p");
-  for(var i=0;i<ps.length;i++){
-    var words = ps[i].textContent.split(" "), out = "";
-    for(var j=0;j<words.length;j++){
-      out += '<span style="white-space:nowrap">';
-      for(var k=0;k<words[j].length;k++){ out += '<span class="lt" style="--i:'+(n++)+'">'+words[j][k]+'</span>'; }
-      out += '</span>'+(j<words.length-1?" ":"");
-    }
-    ps[i].innerHTML = out;
-  }
-})();
-
-// Hours in minutes after midnight, Stillwater time. 0 = Sunday.
-var HOURS = {0:[360,1260],1:[360,1260],2:[360,1260],3:[360,1260],4:[360,1260],5:[360,1260],6:[360,1260]};
-var DAYS = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
-function localNow(d){
-  var p = new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",weekday:"short",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(d);
-  var g = function(t){for(var i=0;i<p.length;i++){if(p[i].type===t)return p[i].value}};
-  return {day:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(g("weekday")), min:(parseInt(g("hour"),10)%24)*60+parseInt(g("minute"),10)};
-}
-function fmt(m){var h=Math.floor(m/60),mm=m%60,ap=h>=12?"PM":"AM";h=h%12||12;return h+(mm?":"+(mm<10?"0":"")+mm:"")+" "+ap}
-function shopStatus(d){
-  var n = localNow(d||new Date()), t = HOURS[n.day];
-  if(t && n.min>=t[0] && n.min<t[1]) return {open:true,day:n.day,text:"Open now until "+fmt(t[1])};
-  if(t && n.min<t[0]) return {open:false,day:n.day,text:"Closed now. Opens today at "+fmt(t[0])};
-  for(var i=1;i<=7;i++){var dd=(n.day+i)%7;if(HOURS[dd])return {open:false,day:n.day,text:"Closed now. Opens "+(i===1?"tomorrow":DAYS[dd])+" at "+fmt(HOURS[dd][0])}}
-}
-function paint(){
-  var s = shopStatus(), el = document.getElementById("status");
-  if(el.textContent !== s.text) el.textContent = s.text;
-  el.className = "status"+(s.open?"":" closed");
-}
-paint(); setInterval(paint, 60000);
-</script>
 </body>
 </html>

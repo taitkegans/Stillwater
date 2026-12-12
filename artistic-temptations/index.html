@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; frame-src https://www.google.com; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Artistic Temptations Tattoo | 906 W 6th Ave, Stillwater, OK</title>
-<meta name="description" content="Artistic Temptations Tattoo, open since 2007 at 906 W 6th Ave in Stillwater, OK. Custom work, back pieces and first tattoos with Shane and Lete. Call (405) 533-1003 to book a consult.">
+<meta name="description" content="Artistic Temptations Tattoo, open since 2007 at 906 W 6th Ave in Stillwater, OK. Family owned. Custom work, back pieces and first tattoos with Shane O. and Lete. Open Tuesday to Saturday. Call (405) 533-1003 to book a consult.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Artistic Temptations Tattoo, Stillwater">
-<meta property="og:description" content="Open since 2007 at 906 W 6th Ave. Custom work, back pieces, first tattoos welcome. Call (405) 533-1003.">
+<meta property="og:description" content="Family-owned tattoo shop at 906 W 6th Ave since 2007. Custom work, back pieces, first tattoos welcome. Call (405) 533-1003.">
 <meta name="theme-color" content="#3B0D10">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23561518'/%3E%3Crect x='3' y='3' width='26' height='26' fill='none' stroke='%23D6A84B'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='18' font-weight='bold' text-anchor='middle' fill='%23D6A84B'%3EA%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rye&amp;family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/rye-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "TattooParlor",
   "name": "Artistic Temptations Tattoo",
-  "description": "Custom tattoos and back pieces. First tattoos welcome. Open since 2007.",
+  "description": "Family-owned and operated tattoo shop. Custom tattoos and back pieces. First tattoos welcome. Open since 2007.",
   "telephone": "+1-405-533-1003",
   "foundingDate": "2007",
   "address": {
@@ -30,13 +30,27 @@
     "postalCode": "74074",
     "addressCountry": "US"
   },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "10:00",
+      "closes": "17:00"
+    }
+  ],
   "employee": [
-    { "@type": "Person", "name": "Shane", "jobTitle": "Owner and tattoo artist" },
+    { "@type": "Person", "name": "Shane O.", "jobTitle": "Owner and tattoo artist" },
     { "@type": "Person", "name": "Lete", "jobTitle": "Tattoo artist" }
   ]
 }
 </script>
 <style>
+@font-face{font-family:"Rye";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/rye-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/alegreya-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-style:italic;font-weight:400;font-display:swap;src:url(fonts/alegreya-sans-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/alegreya-sans-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/alegreya-sans-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-style:normal;font-weight:800;font-display:swap;src:url(fonts/alegreya-sans-latin-800-normal.woff2) format("woff2")}
 :root{
   --blood:#561518; --blood-dk:#3B0D10; --gold:#D6A84B; --gold-lt:#F1D488; --plaster:#EDE9E4; --green:#1F4C43; --ink:#231816; --muted:#5E4E4A;
   --r-sm:2px;
@@ -44,7 +58,7 @@
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;touch-action:manipulation;-webkit-tap-highlight-color:rgba(214,168,75,.25)}
-body{margin:0;background:var(--plaster);color:var(--ink);font-family:"Alegreya Sans",system-ui,sans-serif;font-size:1.125rem;line-height:1.55}
+body{margin:0;background:var(--plaster);color:var(--ink);font-family:"Alegreya Sans",system-ui,sans-serif;font-size:1.125rem;line-height:1.55;overflow-wrap:break-word}
 a{color:var(--green);text-underline-offset:.2em}
 a:hover{color:var(--blood)}
 :focus-visible{outline:3px solid var(--green);outline-offset:3px}
@@ -52,6 +66,7 @@ h1,h2,h3{margin:0;line-height:1.1;text-wrap:balance}
 h2{font-family:"Rye",Georgia,serif;font-weight:400;font-size:clamp(1.8rem,5.4vw,2.6rem);color:var(--blood);margin-bottom:.6em}
 h3{font-weight:800;font-size:1.3rem}
 p{margin:0 0 1em;max-width:58ch}
+.i{width:20px;height:20px;flex:none}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .skip{position:absolute;left:-999px;top:8px;z-index:50;background:#fff;color:var(--ink);padding:8px 12px;border-radius:var(--r-sm)}
@@ -64,7 +79,7 @@ a[href^="tel:"]{white-space:nowrap}
 .notice{background:#240709;color:#E3D2CC;font-size:.92rem}
 .notice .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:40px}
 .notice p{margin:0;padding:8px 0}
-.notice button{flex:none;display:grid;place-items:center;width:36px;height:36px;background:none;border:0;color:#fff;cursor:pointer;border-radius:var(--r-sm)}
+.notice button{flex:none;display:grid;place-items:center;width:40px;height:40px;background:none;border:0;color:#fff;cursor:pointer;border-radius:var(--r-sm)}
 .notice button:hover{background:rgba(255,255,255,.1)}
 
 /* header */
@@ -75,7 +90,7 @@ a[href^="tel:"]{white-space:nowrap}
 .nav{display:none;gap:24px}
 .nav a{color:var(--plaster);text-decoration:none;font-weight:500}
 .nav a:hover{color:var(--gold-lt);text-decoration:underline}
-.head-call{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:2px solid var(--gold);border-radius:var(--r-sm);color:var(--gold-lt);font-weight:700;text-decoration:none;font-variant-numeric:tabular-nums}
+.head-call{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:2px solid var(--gold);border-radius:var(--r-sm);color:var(--gold-lt);font-weight:700;text-decoration:none;font-variant-numeric:tabular-nums}
 .head-call:hover{background:rgba(214,168,75,.14);color:var(--gold-lt)}
 
 /* hero: the shop window */
@@ -84,9 +99,12 @@ a[href^="tel:"]{white-space:nowrap}
 .sign text{font-family:"Rye",Georgia,serif}
 .est{font-family:"Rye",Georgia,serif;color:var(--gold);font-size:1.05rem;margin:6px auto 22px;max-width:none}
 .lede{font-size:1.25rem;margin:0 auto 12px;max-width:34ch}
-.status{margin:0 auto 24px;color:var(--gold-lt);font-weight:700}
+.status{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 auto 24px;color:var(--gold-lt);font-weight:700;max-width:none}
+.status a{color:var(--gold-lt)}
+.status i{width:10px;height:10px;border-radius:50%;background:#B79A94;flex:none}
+.status.open i{background:#7FD18B}
 .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
-.btn{flex:1 1 220px;max-width:320px;display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:10px 22px;border-radius:var(--r-sm);text-decoration:none;font-weight:800;font-size:1.12rem;line-height:1.15;border:2px solid var(--gold);transition:background-color .15s,color .15s}
+.btn{flex:1 1 220px;max-width:320px;display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:inherit;cursor:pointer;min-height:56px;padding:10px 22px;border-radius:var(--r-sm);text-decoration:none;font-weight:800;font-size:1.12rem;line-height:1.15;border:2px solid var(--gold);transition:background-color .15s,color .15s}
 .btn.gold{background:var(--gold);color:var(--blood-dk)}
 .btn.gold:hover{background:var(--gold-lt);color:var(--blood-dk)}
 .btn.line{color:var(--gold-lt)}
@@ -114,13 +132,27 @@ section{padding:60px 0}
 
 /* hours + location */
 .visit{display:grid;gap:40px}
-.callhours{font-size:1.5rem;font-weight:800;margin:0 0 .2em}
+.hours{border-collapse:collapse;width:100%;max-width:420px;font-variant-numeric:tabular-nums;margin:0 0 12px}
+.hours th,.hours td{text-align:left;padding:9px 10px;border-bottom:1px solid #CDBFB6}
+.hours th{font-weight:700}
+.hours tr.today{background:var(--blood);color:var(--plaster)}
+.hours tr.today th::after{content:" (today)";font-weight:400}
+.vary{display:flex;align-items:center;gap:8px;font-style:italic;color:var(--muted);margin:0 0 .4em}
 address{font-style:normal;font-size:1.25rem;line-height:1.4;margin:28px 0 18px}
 .visit .btn.line{color:var(--green);border-color:var(--green)}
 .visit .btn.line:hover{background:#fff;color:var(--green)}
 .visit .actions{justify-content:flex-start}
-.map{position:relative;aspect-ratio:4/3;background:#DDD6CF;border:2px solid var(--blood);border-radius:var(--r-sm);overflow:hidden}
+.map{position:relative;width:100%;aspect-ratio:4/3;min-height:300px;background-color:#E4DDD6;background-image:linear-gradient(#D3C8BF 2px,transparent 2px),linear-gradient(90deg,#D3C8BF 2px,transparent 2px),linear-gradient(#DCD3CB 1px,transparent 1px),linear-gradient(90deg,#DCD3CB 1px,transparent 1px);background-size:96px 96px,96px 96px,24px 24px,24px 24px;border:2px solid var(--blood);border-radius:var(--r-sm);overflow:hidden}
 .map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map-facade{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px;text-align:center}
+.map.loaded .map-facade{display:none}
+.pin{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--blood);color:var(--gold-lt);border:2px solid var(--gold)}
+.pin .i{width:24px;height:24px}
+.map-facade p{margin:0;background:#fff;padding:6px 12px;border-radius:var(--r-sm);line-height:1.4}
+.map-facade .map-note{font-size:.92rem;color:var(--muted)}
+.map-facade .btn.line{flex:0 0 auto;min-width:0;background:#fff;color:var(--green);border-color:var(--green)}
+.map-facade .btn.line:hover{background:var(--plaster)}
+.map-facade .btn[disabled]{cursor:progress;color:var(--muted);border-color:var(--muted)}
 
 /* footer */
 footer{background:var(--blood-dk);color:#E9DCD6;padding:40px 0 calc(112px + env(safe-area-inset-bottom));font-size:1rem}
@@ -138,6 +170,7 @@ footer a:hover{color:#fff}
 .mbar .btn{min-height:50px;max-width:none;font-size:1.02rem;padding:6px 10px}
 @media (prefers-reduced-motion:reduce){.mbar,.mbar.away{transition:none}}
 
+@media (max-width:400px){.head-call .i{display:none}.head-call{padding:0 10px}}
 @media (min-width:760px){.nav{display:flex}}
 @media (min-width:860px){
   .hero{padding:56px 0 68px}
@@ -168,7 +201,7 @@ footer a:hover{color:#fff}
       <a href="#artists">Artists</a>
       <a href="#visit">Hours &amp; location</a>
     </nav>
-    <a class="head-call" href="tel:+14055331003">(405) 533-1003</a>
+    <a class="head-call" href="tel:+14055331003"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>(405) 533-1003</a>
   </div>
 </header>
 
@@ -196,10 +229,10 @@ footer a:hover{color:#fff}
     </h1>
     <p class="est">Tattoo, est. 2007</p>
     <p class="lede">Custom work, back pieces and first tattoos at 906 W 6th Ave.</p>
-    <p class="status" id="status" role="status" aria-live="polite">Call for hours</p>
+    <p class="status" id="status" role="status" aria-live="polite"><i aria-hidden="true"></i><span><a href="#hours">Hours below</a></span></p>
     <div class="actions" id="heroActions">
-      <a class="btn gold" href="tel:+14055331003">Call to book a consult</a>
-      <a class="btn line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Artistic%20Temptations%20Tattoo%2C%20906%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074">Get directions</a>
+      <a class="btn gold" href="tel:+14055331003"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Call to book a consult</a>
+      <a class="btn line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Artistic%20Temptations%20Tattoo%2C%20906%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074" rel="noopener"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/></svg>Get directions</a>
     </div>
   </div>
 </div>
@@ -207,7 +240,7 @@ footer a:hover{color:#fff}
 <section id="tattoos" aria-labelledby="doH">
   <div class="wrap">
     <h2 id="doH">Tattoos</h2>
-    <p>Open since 2007.</p>
+    <p>Family owned and operated, and open since 2007.</p>
     <ul class="offer">
       <li><h3>Custom work</h3><p>Bring your idea and we’ll draw it up for you.</p></li>
       <li><h3>Back pieces</h3><p>Large custom work across the back.</p></li>
@@ -221,7 +254,7 @@ footer a:hover{color:#fff}
     <div>
       <h2 id="artistsH">The artists</h2>
       <ul class="artists">
-        <li><h3>Shane</h3><p>Owner and artist</p></li>
+        <li><h3>Shane O.</h3><p>Owner and artist. From Colorado Springs, tattooing for about 20 years.</p></li>
         <li><h3>Lete</h3><p>Artist</p></li>
       </ul>
     </div>
@@ -236,15 +269,32 @@ footer a:hover{color:#fff}
   <div class="wrap visit">
     <div>
       <h2 id="visitH">Hours &amp; location</h2>
-      <p class="callhours">Call for hours</p>
+      <table class="hours" id="hours" aria-labelledby="visitH">
+        <caption class="vh">Shop hours, Central Time</caption>
+        <tbody>
+          <tr data-d="1"><th scope="row">Monday</th><td>Closed</td></tr>
+          <tr data-d="2"><th scope="row">Tuesday</th><td>10 AM to 5 PM</td></tr>
+          <tr data-d="3"><th scope="row">Wednesday</th><td>10 AM to 5 PM</td></tr>
+          <tr data-d="4"><th scope="row">Thursday</th><td>10 AM to 5 PM</td></tr>
+          <tr data-d="5"><th scope="row">Friday</th><td>10 AM to 5 PM</td></tr>
+          <tr data-d="6"><th scope="row">Saturday</th><td>10 AM to 5 PM</td></tr>
+          <tr data-d="0"><th scope="row">Sunday</th><td>Closed</td></tr>
+        </tbody>
+      </table>
+      <p class="vary"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Hours may vary; call ahead.</p>
       <p>Call <a href="tel:+14055331003">(405) 533-1003</a> to check before you come in.</p>
       <address>Artistic Temptations Tattoo<br>906 W 6th Ave<br>Stillwater, OK 74074</address>
       <div class="actions">
-        <a class="btn line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Artistic%20Temptations%20Tattoo%2C%20906%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074">Get directions</a>
+        <a class="btn line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Artistic%20Temptations%20Tattoo%2C%20906%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074" rel="noopener"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/></svg>Get directions</a>
       </div>
     </div>
-    <div class="map">
-      <iframe src="https://www.google.com/maps?q=Artistic%20Temptations%20Tattoo%2C%20906%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074&amp;output=embed" loading="lazy" title="Map to Artistic Temptations Tattoo, 906 W 6th Ave" width="600" height="400" style="border:0" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <div class="map" id="map">
+      <div class="map-facade">
+        <span class="pin"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg></span>
+        <p><strong>Artistic Temptations Tattoo</strong><br>906 W 6th Ave, Stillwater</p>
+        <button type="button" class="btn line" id="mapBtn" data-src="https://www.google.com/maps?q=Artistic%20Temptations%20Tattoo%2C%20906%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074&amp;output=embed" data-title="Map to Artistic Temptations Tattoo, 906 W 6th Ave"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></svg><span>Show map</span></button>
+        <p class="map-note" id="mapNote" role="status" aria-live="polite">The map loads from Google when you ask for it.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -254,8 +304,8 @@ footer a:hover{color:#fff}
   <div class="wrap">
     <div class="foot">
       <p><strong translate="no">Artistic Temptations Tattoo</strong><br>906 W 6th Ave<br>Stillwater, OK 74074</p>
-      <p><a href="tel:+14055331003">(405) 533-1003</a><br>Call for hours</p>
-      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Artistic%20Temptations%20Tattoo%2C%20906%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074">See our reviews on Google</a></p>
+      <p><a href="tel:+14055331003">(405) 533-1003</a><br>Tuesday to Saturday, 10 AM to 5 PM<br>Hours may vary; call ahead</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Artistic%20Temptations%20Tattoo%2C%20906%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074" rel="noopener">See our reviews on Google</a></p>
     </div>
     <div class="legal">
       <p>© 2026 Artistic Temptations Tattoo</p>
@@ -265,25 +315,10 @@ footer a:hover{color:#fff}
 </footer>
 
 <nav class="mbar" id="mbar" aria-label="Quick contact">
-  <a class="btn gold" href="tel:+14055331003">Book a consult</a>
-  <a class="btn line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Artistic%20Temptations%20Tattoo%2C%20906%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074">Directions</a>
+  <a class="btn gold" href="tel:+14055331003"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Book a consult</a>
+  <a class="btn line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Artistic%20Temptations%20Tattoo%2C%20906%20W%206th%20Ave%2C%20Stillwater%2C%20OK%2074074" rel="noopener"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/></svg>Directions</a>
 </nav>
 
-<script>
-(function(){
-  var notice=document.getElementById("notice");
-  try{if(sessionStorage.getItem("conceptNoticeDismissed")==="1")notice.hidden=true;}catch(e){}
-  notice.querySelector("button").addEventListener("click",function(){
-    notice.hidden=true;
-    try{sessionStorage.setItem("conceptNoticeDismissed","1");}catch(e){}
-    document.querySelector(".mark").focus();
-  });
-  var mbar=document.getElementById("mbar"),ha=document.getElementById("heroActions");
-  if("IntersectionObserver" in window){
-    new IntersectionObserver(function(es){mbar.classList.toggle("away",es[0].isIntersecting);}).observe(ha);
-  }
-  // Hours are not published, so the status stays "Call for hours" (no open/closed computation).
-})();
-</script>
+<script src="site.js" defer></script>
 </body>
 </html>

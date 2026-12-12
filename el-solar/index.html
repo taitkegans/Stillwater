@@ -3,17 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; frame-src https://www.google.com; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex, nofollow">
 <title>El Solar Mexican Kitchen | Taco truck on N Main St, Stillwater OK</title>
 <meta name="description" content="El Solar Mexican Kitchen is an owner-run taco truck at 700 N Main St, Stillwater, OK. Quesabirria with consomé, asada, elotes and birria pizza. Open Sun–Thu 10 AM to 9 PM, Fri–Sat 10 AM to 10 PM.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="El Solar Mexican Kitchen, Stillwater OK">
 <meta property="og:description" content="Quesabirria with consomé, asada, elotes and birria pizza from an owner-run truck on North Main.">
+<meta property="og:url" content="https://taitkegans.github.io/Stillwater/el-solar/">
 <meta name="theme-color" content="#3F0E0E">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23F5A320'/%3E%3Ccircle cx='16' cy='18' r='7' fill='%23B8321C'/%3E%3Cpath d='M0 21h32v11H0z' fill='%23561515'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&amp;family=Instrument+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<script src="site.js" defer></script>
+<link rel="preload" href="fonts/unbounded-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -48,8 +50,13 @@
 }
 </script>
 <style>
+@font-face{font-family:"Unbounded";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/unbounded-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Unbounded";font-style:normal;font-weight:800;font-display:swap;src:url(fonts/unbounded-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/instrument-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/instrument-sans-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/instrument-sans-latin-700-normal.woff2) format("woff2")}
 :root{
-  --sun:#F5A320; --consome:#561515; --deep:#3F0E0E; --broth:#B8321C;
+  --sun:#F5A320; --sun-hi:#F8BD5C; --consome:#561515; --deep:#3F0E0E; --broth:#B8321C; --broth-dk:#4A1414;
   --masa:#FBE6C2; --masa-dim:#E0BF98; --char:#2A0A0A; --line:#74302A;
   --display:"Unbounded", "Arial Black", system-ui, sans-serif;
   --body:"Instrument Sans", "Segoe UI", system-ui, sans-serif;
@@ -57,25 +64,28 @@
   --head:4rem;
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;touch-action:manipulation;-webkit-tap-highlight-color:rgba(245,163,32,.25);scroll-behavior:smooth}
-body{margin:0;background:var(--consome);color:var(--masa);font:400 1.0625rem/1.55 var(--body)}
+html{color-scheme:dark;-webkit-text-size-adjust:100%;touch-action:manipulation;-webkit-tap-highlight-color:rgba(245,163,32,.25);scroll-behavior:smooth}
+body{margin:0;background:var(--consome);color:var(--masa);font:400 1.0625rem/1.55 var(--body);overflow-wrap:break-word}
 a{color:var(--sun)}
-a:hover{color:#F8BD5C}
+a:hover{color:var(--sun-hi)}
 :focus-visible{outline:3px solid var(--masa);outline-offset:3px;border-radius:var(--r1)}
 .hero :focus-visible{outline-color:var(--char)}
+main:focus{outline:none}
 h1,h2,h3{font-family:var(--display);margin:0;line-height:1.05;text-wrap:balance}
 h2{font-size:clamp(1.6rem,4.6vw,2.3rem);font-weight:800;letter-spacing:-.02em;margin-bottom:1rem}
 p{margin:0 0 1rem}
 .wrap{max-width:70rem;margin:0 auto;padding:0 1.25rem}
+.vh{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .skip{position:absolute;left:-999px;top:0}
 .skip:focus{left:1rem;top:1rem;background:var(--masa);color:var(--char);padding:.5rem 1rem;z-index:50}
 [id]{scroll-margin-top:calc(var(--head) + 1rem)}
+.i{width:1.15em;height:1.15em;flex:none}
 
 /* concept notice */
 .concept{background:var(--masa);color:var(--char);font-size:.875rem;line-height:1.35}
 .concept .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.4rem;padding-bottom:.4rem}
 .concept p{margin:0}
-.concept button{flex:none;width:2rem;height:2rem;border:0;border-radius:var(--r1);background:transparent;color:inherit;font:400 1.4rem/1 var(--body);cursor:pointer}
+.concept button{flex:none;display:grid;place-items:center;width:2.25rem;height:2.25rem;border:0;border-radius:var(--r1);background:transparent;color:inherit;cursor:pointer}
 .concept button:hover{background:rgba(42,10,10,.08)}
 .concept button:focus-visible{outline-color:var(--broth)}
 
@@ -87,22 +97,22 @@ p{margin:0 0 1rem}
 .logo svg{width:1.6rem;height:1.6rem;flex:none}
 .logo small{font:500 .8rem/1 var(--display);color:var(--masa-dim);letter-spacing:0}
 .nav{display:flex;gap:1rem}
-.nav a{color:var(--masa);text-decoration:none;font-weight:600;font-size:.95rem;padding:.4rem 0}
+.nav a{color:var(--masa);text-decoration:none;font-weight:600;font-size:.95rem;padding:.6rem 0}
 .nav a:hover{color:var(--sun);text-decoration:underline;text-underline-offset:.25em}
 .site-head .head-call{display:none}
 
 /* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:3.25rem;padding:.8rem 1.35rem;border-radius:var(--pill);font:700 1.0625rem/1 var(--body);text-decoration:none;border:2px solid var(--char);transition:background-color .15s,color .15s,border-color .15s}
-.btn svg{width:1.15em;height:1.15em;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:3.25rem;padding:.8rem 1.35rem;border-radius:var(--pill);font:700 1.0625rem/1 var(--body);text-decoration:none;border:2px solid var(--char);cursor:pointer;transition:background-color .15s,color .15s,border-color .15s}
 .btn-main{background:var(--char);color:var(--masa)}
-.btn-main:hover{background:#4A1414;border-color:#4A1414;color:var(--masa)}
+.btn-main:hover{background:var(--broth-dk);border-color:var(--broth-dk);color:var(--masa)}
 .btn-alt{color:var(--char);background:transparent}
 .btn-alt:hover{color:var(--char);background:rgba(42,10,10,.08)}
 .on-dark .btn-main{background:var(--sun);color:var(--char);border-color:var(--sun)}
-.on-dark .btn-main:hover{background:#F8BD5C;border-color:#F8BD5C;color:var(--char)}
+.on-dark .btn-main:hover{background:var(--sun-hi);border-color:var(--sun-hi);color:var(--char)}
 .on-dark .btn-alt{color:var(--masa);border-color:var(--masa-dim)}
 .on-dark .btn-alt:hover{color:var(--masa);border-color:var(--masa);background:rgba(251,230,194,.08)}
-.btn-sm{min-height:2.5rem;padding:.5rem .95rem;font-size:.95rem}
+.btn-sm{min-height:2.75rem;padding:.5rem .95rem;font-size:.95rem}
+.btn:active{transform:translateY(1px)}
 
 /* hero */
 .hero{background:var(--sun);color:var(--char);padding:2.5rem 0 0;overflow:hidden}
@@ -141,23 +151,40 @@ section{padding:4rem 0}
 /* location */
 .visit-band{background:var(--deep)}
 .visit{display:grid;gap:2.5rem}
-.map{position:relative;aspect-ratio:3/2;border-radius:var(--r2);overflow:hidden;background:var(--consome);border:1px solid var(--line)}
-.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map{position:relative;width:100%;height:17rem;border-radius:var(--r2);overflow:hidden;background:var(--consome);border:1px solid var(--line)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;visibility:hidden}
+.map.is-loaded iframe{visibility:visible}
+.map-face{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:1rem;padding:1.5rem}
+/* a sun sitting on the horizon, same as the hero */
+.map-face::before{content:"";position:absolute;right:1.5rem;top:1.5rem;width:4.5rem;height:2.25rem;border-radius:4.5rem 4.5rem 0 0;background:var(--broth)}
+.map-face::after{content:"";position:absolute;left:0;right:0;top:3.75rem;border-top:2px solid var(--sun)}
+.map-pin{display:flex;align-items:flex-start;gap:.6rem;font:800 clamp(1.15rem,3vw,1.4rem)/1.2 var(--display);letter-spacing:-.02em;margin:0}
+.map-pin .i{color:var(--sun);margin-top:.1rem}
+.map-note{color:var(--masa-dim);font-size:.95rem;margin:0}
+.map-face .btn{align-self:flex-start}
+.map.is-loaded .map-face{display:none}
+.map .spin{display:none}
+.map.is-loading .spin{display:block;animation:spin 1s linear infinite}
+.map.is-loading .show-ico{display:none}
+.map.is-loading .btn{cursor:progress}
+@keyframes spin{to{transform:rotate(360deg)}}
 address{font-style:normal;font-size:1.25rem;line-height:1.45;margin-bottom:.75rem}
 .visit h3{font:700 1.125rem/1.3 var(--body);margin:2rem 0 .5rem}
 table{border-collapse:collapse;width:100%;max-width:24rem;font-variant-numeric:tabular-nums}
-td{padding:.5rem .75rem;border-bottom:1px solid var(--line)}
-td:last-child{text-align:right}
-tr.today td{background:var(--sun);color:var(--char);font-weight:700;border-color:transparent}
-tr.today td:first-child{border-radius:var(--r1) 0 0 var(--r1)}
-tr.today td:last-child{border-radius:0 var(--r1) var(--r1) 0}
+th,td{padding:.5rem .75rem;border-bottom:1px solid var(--line);font-weight:400;text-align:left}
+td{text-align:right}
+tr.today th,tr.today td{background:var(--sun);color:var(--char);font-weight:700;border-color:transparent}
+tr.today th{border-radius:var(--r1) 0 0 var(--r1)}
+tr.today td{border-radius:0 var(--r1) var(--r1) 0}
 .links{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem;margin-top:1.75rem}
+.tlink{display:inline-flex;align-items:center;gap:.45rem;padding:.5rem 0;font-weight:600}
 
 /* footer */
 footer{padding:3rem 0 2rem;font-size:.95rem;border-top:1px solid var(--line)}
 .foot{display:grid;gap:1.5rem}
 .foot p{margin:0 0 .35rem}
 .foot .name{font:800 1.05rem/1.2 var(--display);letter-spacing:-.02em;margin-bottom:.5rem}
+.foot a{display:inline-block;padding:.25rem 0}
 .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--line);color:var(--masa-dim);font-size:.875rem}
 .legal p{margin:.2rem 0}
 
@@ -184,6 +211,7 @@ body{padding-bottom:calc(4.5rem + env(safe-area-inset-bottom))}
   .menu-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:3.5rem;align-items:start}
   .lead-dish{padding-top:1.25rem}
   .visit{grid-template-columns:1.35fr 1fr;gap:3.5rem;align-items:start}
+  .map{height:auto;aspect-ratio:3/2}
   .foot{grid-template-columns:1.2fr 1fr 1fr}
 }
 @media (prefers-reduced-motion:reduce){
@@ -198,39 +226,35 @@ body{padding-bottom:calc(4.5rem + env(safe-area-inset-bottom))}
 <div class="concept" id="concept" role="region" aria-label="About this site">
   <div class="wrap">
     <p>Concept site for El Solar Mexican Kitchen, made by Tait Kegans. Not the official site yet.</p>
-    <button type="button" id="concept-x" aria-label="Dismiss notice">×</button>
+    <button type="button" id="concept-x" aria-label="Dismiss notice"><svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
   </div>
 </div>
-<script>
-(function(){var b=document.getElementById("concept");try{if(sessionStorage.getItem("concept-dismissed")==="1")b.hidden=true;}catch(e){}
-document.getElementById("concept-x").addEventListener("click",function(){b.hidden=true;try{sessionStorage.setItem("concept-dismissed","1");}catch(e){}});})();
-</script>
 
 <header class="site-head on-dark">
   <div class="wrap">
-    <a class="logo" href="#top" translate="no"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#F5A320"/><circle cx="16" cy="19" r="7" fill="#B8321C"/><path d="M0 21h32v11H0z" fill="#3F0E0E"/></svg>El Solar <small>Mexican Kitchen</small></a>
+    <a class="logo" href="#top" translate="no"><svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="16" fill="#F5A320"/><circle cx="16" cy="19" r="7" fill="#B8321C"/><path d="M0 21h32v11H0z" fill="#3F0E0E"/></svg>El Solar <small>Mexican Kitchen</small></a>
     <nav class="nav" aria-label="Main">
       <a href="#menu">Menu</a>
       <a href="#hours">Hours</a>
       <a href="#location">Location</a>
     </nav>
-    <a class="btn btn-alt btn-sm head-call" href="tel:+14054384974"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(405) 438-4974</a>
+    <a class="btn btn-alt btn-sm head-call" href="tel:+14054384974"><svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>(405) 438-4974</a>
   </div>
 </header>
 
-<main id="main">
+<main id="main" tabindex="-1">
   <section class="hero" id="top" aria-labelledby="hero-h">
     <div class="wrap hero-grid">
       <div class="hero-text">
         <h1 id="hero-h">Quesabirria with consomé on North Main</h1>
         <p class="lede">An owner-run taco truck at 700&nbsp;N&nbsp;Main&nbsp;St. Asada, elotes and birria pizza too.</p>
-        <p class="status"><i aria-hidden="true"></i><span id="status" aria-live="polite">Open every day from 10 AM</span></p>
+        <p class="status"><i aria-hidden="true"></i><span id="status" aria-live="polite">Open every day from 10 AM. Hours below.</span></p>
         <div class="actions" id="hero-actions">
-          <a class="btn btn-main" href="tel:+14054384974"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (405) 438-4974</a>
-          <a class="btn btn-alt" href="https://www.google.com/maps/dir/?api=1&amp;destination=700%20N%20Main%20St%2C%20Stillwater%2C%20OK%2074075">Get directions</a>
+          <a class="btn btn-main" href="tel:+14054384974"><svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Call (405) 438-4974</a>
+          <a class="btn btn-alt" href="https://www.google.com/maps/dir/?api=1&amp;destination=700%20N%20Main%20St%2C%20Stillwater%2C%20OK%2074075" rel="noopener"><svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/></svg>Get directions</a>
         </div>
       </div>
-      <svg class="dial" viewBox="0 -16 400 266" role="img" aria-labelledby="dial-t">
+      <svg class="dial" viewBox="0 -16 400 266" width="400" height="266" role="img" aria-labelledby="dial-t">
         <title id="dial-t">Today’s hours drawn as the sun’s path</title>
         <defs><clipPath id="sky"><rect x="0" y="-16" width="400" height="216"/></clipPath></defs>
         <path class="path" d="M30 200 A170 170 0 0 1 370 200"/>
@@ -265,8 +289,8 @@ document.getElementById("concept-x").addEventListener("click",function(){b.hidde
         </div>
         <ul class="menu">
           <li>Birria pizza</li>
-          <li>Asada</li>
-          <li>Elotes</li>
+          <li lang="es">Asada</li>
+          <li lang="es">Elotes</li>
         </ul>
       </div>
     </div>
@@ -276,27 +300,32 @@ document.getElementById("concept-x").addEventListener("click",function(){b.hidde
     <div class="wrap on-dark">
       <h2 id="loc-h">Hours and location</h2>
       <div class="visit">
-        <div class="map">
-          <iframe src="https://www.google.com/maps?q=El+Solar+Mexican+Kitchen+700+N+Main+St+Stillwater+OK+74075&amp;output=embed" loading="lazy" title="Map to El Solar Mexican Kitchen, 700 N Main St" width="600" height="400" style="border:0" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="map" id="map" data-src="https://www.google.com/maps?q=El+Solar+Mexican+Kitchen+700+N+Main+St+Stillwater+OK+74075&amp;output=embed" data-title="Map to El Solar Mexican Kitchen, 700 N Main St">
+          <div class="map-face">
+            <p class="map-pin"><svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg><span>700 N Main St, Stillwater</span></p>
+            <p class="map-note">The map comes from Google and only loads when you ask for it.</p>
+            <button type="button" class="btn btn-alt btn-sm" id="map-btn" aria-describedby="map-msg"><svg class="i show-ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></svg><svg class="i spin" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg><span class="label">Show map</span></button>
+            <p class="vh" id="map-msg" aria-live="polite"></p>
+          </div>
         </div>
         <div>
           <address>700 N Main St<br>Stillwater, OK 74075</address>
           <h3 id="hours">Hours</h3>
           <table>
-            <caption class="skip">Opening hours</caption>
+            <caption class="vh">Opening hours</caption>
             <tbody id="hours-rows">
-              <tr data-d="0"><td>Sunday</td><td>10 AM – 9 PM</td></tr>
-              <tr data-d="1"><td>Monday</td><td>10 AM – 9 PM</td></tr>
-              <tr data-d="2"><td>Tuesday</td><td>10 AM – 9 PM</td></tr>
-              <tr data-d="3"><td>Wednesday</td><td>10 AM – 9 PM</td></tr>
-              <tr data-d="4"><td>Thursday</td><td>10 AM – 9 PM</td></tr>
-              <tr data-d="5"><td>Friday</td><td>10 AM – 10 PM</td></tr>
-              <tr data-d="6"><td>Saturday</td><td>10 AM – 10 PM</td></tr>
+              <tr data-d="0"><th scope="row">Sunday</th><td>10 AM – 9 PM</td></tr>
+              <tr data-d="1"><th scope="row">Monday</th><td>10 AM – 9 PM</td></tr>
+              <tr data-d="2"><th scope="row">Tuesday</th><td>10 AM – 9 PM</td></tr>
+              <tr data-d="3"><th scope="row">Wednesday</th><td>10 AM – 9 PM</td></tr>
+              <tr data-d="4"><th scope="row">Thursday</th><td>10 AM – 9 PM</td></tr>
+              <tr data-d="5"><th scope="row">Friday</th><td>10 AM – 10 PM</td></tr>
+              <tr data-d="6"><th scope="row">Saturday</th><td>10 AM – 10 PM</td></tr>
             </tbody>
           </table>
           <div class="links">
-            <a class="btn btn-main" href="https://www.google.com/maps/dir/?api=1&amp;destination=700%20N%20Main%20St%2C%20Stillwater%2C%20OK%2074075">Get directions</a>
-            <a href="tel:+14054384974">Call (405) 438-4974</a>
+            <a class="btn btn-main" href="https://www.google.com/maps/dir/?api=1&amp;destination=700%20N%20Main%20St%2C%20Stillwater%2C%20OK%2074075" rel="noopener"><svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/></svg>Get directions</a>
+            <a class="tlink" href="tel:+14054384974">Call (405) 438-4974</a>
           </div>
         </div>
       </div>
@@ -317,7 +346,7 @@ document.getElementById("concept-x").addEventListener("click",function(){b.hidde
         <p>Fri–Sat 10 AM – 10 PM</p>
       </div>
       <div>
-        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=El%20Solar%20Mexican%20Kitchen%20700%20N%20Main%20St%20Stillwater%20OK%2074075">See our reviews on Google</a></p>
+        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=El%20Solar%20Mexican%20Kitchen%20700%20N%20Main%20St%20Stillwater%20OK%2074075" rel="noopener">See our reviews on Google</a></p>
       </div>
     </div>
     <div class="legal">
@@ -329,51 +358,7 @@ document.getElementById("concept-x").addEventListener("click",function(){b.hidde
 
 <nav class="mbar on-dark" id="mbar" aria-label="Quick actions">
   <a class="btn btn-main" href="tel:+14054384974">Call</a>
-  <a class="btn btn-alt" href="https://www.google.com/maps/dir/?api=1&amp;destination=700%20N%20Main%20St%2C%20Stillwater%2C%20OK%2074075">Get directions</a>
+  <a class="btn btn-alt" href="https://www.google.com/maps/dir/?api=1&amp;destination=700%20N%20Main%20St%2C%20Stillwater%2C%20OK%2074075" rel="noopener">Get directions</a>
 </nav>
-
-<script>
-(function(){
-  // minutes after midnight, index 0 = Sunday. Sun-Thu 10 AM-9 PM, Fri-Sat 10 AM-10 PM.
-  var H=[[600,1260],[600,1260],[600,1260],[600,1260],[600,1260],[600,1320],[600,1320]];
-  var DAYS=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
-  function fmt(m){var h=Math.floor(m/60)%24,mm=m%60,ap=h>=12?"PM":"AM";h=h%12||12;return h+(mm?":"+(mm<10?"0":"")+mm:"")+" "+ap;}
-  function local(d){
-    var p={};
-    new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",weekday:"short",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(d).forEach(function(x){p[x.type]=x.value;});
-    return {day:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(p.weekday),min:(parseInt(p.hour,10)%24)*60+parseInt(p.minute,10)};
-  }
-  function status(d){
-    var n=local(d),t=H[n.day],r={day:n.day,min:n.min,hours:t};
-    if(t&&n.min>=t[0]&&n.min<t[1]){r.open=true;r.text=(t[1]-n.min<=30?"Open now, closing at ":"Open now until ")+fmt(t[1]);r.f=(n.min-t[0])/(t[1]-t[0]);return r;}
-    r.open=false;
-    if(t&&n.min<t[0]){r.text="Closed now. Opens today at "+fmt(t[0]);r.f=0;return r;}
-    r.f=1;
-    for(var i=1;i<=7;i++){var k=(n.day+i)%7;if(H[k]){r.text="Closed now. Opens "+(i===1?"tomorrow":DAYS[k])+" at "+fmt(H[k][0]);return r;}}
-    r.text="Call for hours";return r;
-  }
-  window.__status=status;
-  var el=document.getElementById("status");
-  function paint(){
-    var s=status(new Date()),t=s.hours;
-    if(el.textContent!==s.text) el.textContent=s.text;
-    document.body.classList.toggle("is-open",s.open);
-    // sun position on the arc: center (200,200), radius 170
-    var a=Math.PI*(1-s.f),x=200+170*Math.cos(a),y=200-170*Math.sin(a);
-    if(!s.open){x=s.f<.5?62:338;y=214;} // set at the horizon, at the near end
-    document.getElementById("sun").setAttribute("transform","translate("+x.toFixed(1)+" "+y.toFixed(1)+")");
-    document.getElementById("done").setAttribute("stroke-dasharray",(s.open?s.f*100:(s.f>=1?100:0)).toFixed(1)+" 100");
-    if(t){document.getElementById("t-open").textContent=fmt(t[0]);document.getElementById("t-close").textContent=fmt(t[1]);}
-    var rows=document.querySelectorAll("#hours-rows tr");
-    for(var j=0;j<rows.length;j++){var on=+rows[j].getAttribute("data-d")===s.day;rows[j].classList.toggle("today",on);if(on)rows[j].setAttribute("aria-current","date");else rows[j].removeAttribute("aria-current");}
-  }
-  paint();setInterval(paint,60000);
-
-  var bar=document.getElementById("mbar"),cta=document.getElementById("hero-actions");
-  if("IntersectionObserver" in window){
-    new IntersectionObserver(function(e){bar.classList.toggle("show",!e[0].isIntersecting);}).observe(cta);
-  }else{bar.classList.add("show");}
-})();
-</script>
 </body>
 </html>

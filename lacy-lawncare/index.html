@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-WyrDdnXiY2ROsUXf+BWe4g67NA7oFWMQkOKsbdG42YE='; frame-src https://www.google.com; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Lacy Lawncare | Mowing and yard care in Stillwater, OK</title>
-<meta name="description" content="Lacy Lawncare does mowing, edging, trimming, trees, bushes, flower beds and holiday light installs in Stillwater, OK. Homes and businesses, by appointment. Billed monthly, pay online. Call or text (405) 564-4233.">
+<meta name="description" content="Lacy Lawncare does mowing, edging, trimming, trees, bushes, flower beds, fall overseeding and aeration, and holiday light installs in Stillwater, OK. Homes and businesses, by appointment. Billed monthly, pay online. Call or text (405) 564-4233, or email lacylawncare17@gmail.com.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Lacy Lawncare, Stillwater, OK">
@@ -12,17 +14,16 @@
 <meta property="og:locale" content="en_US">
 <meta name="theme-color" content="#1F4A23">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3Cpattern id='p' width='16' height='16' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'%3E%3Crect width='8' height='16' fill='%232C6430'/%3E%3Crect x='8' width='8' height='16' fill='%233E7F3B'/%3E%3C/pattern%3E%3C/defs%3E%3Crect width='64' height='64' rx='6' fill='url(%23p)'/%3E%3Crect y='50' width='64' height='4' fill='%23fff'/%3E%3Ctext x='32' y='42' font-family='Arial Black,sans-serif' font-weight='900' font-size='34' text-anchor='middle' fill='%23fff'%3EL%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "additionalType": "https://en.wikipedia.org/wiki/Lawn_care",
   "name": "Lacy Lawncare",
-  "description": "Lawn care in Stillwater, OK: mowing, edging, trimming, trees, bushes, flower beds, weed treatment advice and holiday light installs. Residential and commercial. Monthly billing, pay online. By appointment.",
+  "description": "Lawn care in Stillwater, OK: mowing, edging, trimming, trees, bushes, flower beds, overseeding and aeration (fall), weed treatment advice and holiday light installs. Residential and commercial. Monthly billing, pay online. By appointment.",
   "telephone": "+1-405-564-4233",
+  "email": "lacylawncare17@gmail.com",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Stillwater",
@@ -30,7 +31,7 @@
     "addressCountry": "US"
   },
   "areaServed": {"@type": "City", "name": "Stillwater, Oklahoma"},
-  "founder": {"@type": "Person", "name": "Corbin"},
+  "founder": {"@type": "Person", "name": "Corbin Lacy"},
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Lawn and yard services",
@@ -40,6 +41,7 @@
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Trimming"}},
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Trees and bushes"}},
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Flower beds"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Overseeding and aeration"}},
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Weed treatment advice"}},
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Holiday light installation"}}
     ]
@@ -47,6 +49,7 @@
 }
 </script>
 <style>
+@font-face{font-family:"Archivo";font-style:normal;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(fonts/archivo-latin-wdth-normal.woff2) format("woff2-variations"),url(fonts/archivo-latin-wdth-normal.woff2) format("woff2")}
 :root{
   --fescue:#2C6430; --clover:#3E7F3B; --deep:#1F4A23;
   --chalk:#F6F7F1; --concrete:#D6D8CE;
@@ -60,15 +63,18 @@
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;touch-action:manipulation;-webkit-tap-highlight-color:rgba(242,182,50,.3)}
-body{margin:0;background:var(--chalk);color:var(--soil);font:400 1.0625rem/1.55 var(--f);font-stretch:100%}
+body{margin:0;background:var(--chalk);color:var(--soil);font:400 1.0625rem/1.55 var(--f);font-stretch:100%;overflow-wrap:break-word}
+.i{width:20px;height:20px;flex:none}
 a{color:var(--fescue)}
 h1,h2,h3{text-wrap:balance}
 :focus-visible{outline:3px solid var(--marigold);outline-offset:3px}
+#services :focus-visible,.quote :focus-visible{outline-color:var(--deep)}
 .wrap{width:min(1100px,100% - 2.5rem);margin-inline:auto}
 .skip{position:absolute;left:-999px;top:0;background:var(--soil);color:#fff;padding:.6rem 1rem;z-index:50;border-radius:var(--r-sm)}
 .skip:focus{left:1rem;top:1rem}
 .wide{font-stretch:125%;font-weight:800;letter-spacing:-.01em}
 section[id],div[id]{scroll-margin-top:calc(var(--header-h) + 1rem)}
+html{scroll-padding-top:calc(var(--header-h) + 1.5rem);scroll-padding-bottom:5.5rem}
 
 /* concept notice */
 .concept{background:var(--soil);color:#fff;font-size:.9rem}
@@ -85,7 +91,7 @@ section[id],div[id]{scroll-margin-top:calc(var(--header-h) + 1rem)}
 .site-nav{display:flex;gap:1.4rem;font-weight:600}
 .site-nav a{color:#fff;text-decoration:none;padding:.4rem 0}
 .site-nav a:hover{text-decoration:underline;text-underline-offset:4px}
-.head-call{white-space:nowrap;display:inline-flex;align-items:center;min-height:44px;padding:.45rem .95rem;border:2px solid var(--marigold);border-radius:var(--r-md);color:#fff;font-weight:700;text-decoration:none;font-variant-numeric:tabular-nums;transition:background-color .15s}
+.head-call{white-space:nowrap;display:inline-flex;align-items:center;gap:.45rem;min-height:44px;padding:.45rem .95rem;border:2px solid var(--marigold);border-radius:var(--r-md);color:#fff;font-weight:700;text-decoration:none;font-variant-numeric:tabular-nums;transition:background-color .15s}
 .head-call:hover{background:rgba(242,182,50,.18)}
 
 /* hero: the mowed lawn */
@@ -96,7 +102,7 @@ section[id],div[id]{scroll-margin-top:calc(var(--header-h) + 1rem)}
 .lede{font-size:1.3rem;line-height:1.4;max-width:32ch;margin:0 0 1rem;font-weight:500}
 .status{display:inline-block;background:var(--deep);padding:.4rem .8rem;border-radius:var(--r-sm);font-weight:600;margin:0 0 1.75rem}
 .actions{display:flex;flex-wrap:wrap;gap:.75rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.8rem 1.35rem;border-radius:var(--r-md);font:700 1.05rem/1.15 var(--f);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background-color .15s,border-color .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:52px;padding:.8rem 1.35rem;border-radius:var(--r-md);font:700 1.05rem/1.15 var(--f);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background-color .15s,border-color .15s}
 .btn-quote{background:var(--marigold);color:var(--soil);font-stretch:112%}
 .btn-quote:hover{background:var(--marigold-hi)}
 .btn-white{border-color:#fff;color:#fff;background:rgba(31,74,35,.55)}
@@ -141,7 +147,9 @@ form{display:grid;gap:1.2rem}
 label,legend{font-weight:700;display:block;margin-bottom:.35rem}
 .hint{font-weight:400;color:#5b5147}
 input[type=text],textarea{width:100%;font:400 1.05rem/1.4 var(--f);padding:.8rem .9rem;border:2px solid #9a948a;border-radius:var(--r-md);background:var(--chalk);color:var(--soil)}
-input:focus-visible,textarea:focus-visible{border-color:var(--fescue);outline:3px solid var(--marigold);outline-offset:1px}
+input:focus-visible,textarea:focus-visible{border-color:var(--fescue);outline:3px solid var(--deep);outline-offset:1px}
+input[aria-invalid="true"]{border-color:#A3261B}
+.field-err{color:#A3261B;font-weight:700;margin:.35rem 0 0}
 fieldset{border:0;margin:0;padding:0}
 .checks{display:grid;grid-template-columns:1fr;gap:.45rem}
 .checks label,.radios label{font-weight:500;display:flex;align-items:center;gap:.6rem;padding:.6rem .8rem;border:2px solid #cfcac0;border-radius:var(--r-md);cursor:pointer;margin:0;background:var(--chalk)}
@@ -149,6 +157,7 @@ fieldset{border:0;margin:0;padding:0}
 .checks label:has(input:checked),.radios label:has(input:checked){border-color:var(--fescue);background:#E6EFE2}
 .radios{display:flex;flex-wrap:wrap;gap:.5rem}
 .error{color:#A3261B;font-weight:700;margin:0}
+.submit-row{display:flex;flex-wrap:wrap;gap:.75rem}
 .sent{border:3px solid var(--fescue);border-radius:var(--r-md);padding:1.2rem;background:#EEF4EA}
 .sent h3{margin:0 0 .5rem;font-stretch:125%}
 .sent textarea{min-height:170px;margin:.6rem 0 .8rem;background:#fff}
@@ -157,6 +166,7 @@ fieldset{border:0;margin:0;padding:0}
 .side .big{font-size:clamp(1.6rem,5vw,2.2rem);font-stretch:125%;font-weight:800;margin:.2rem 0 1rem;line-height:1.1;font-variant-numeric:tabular-nums}
 .side .big a{color:var(--soil);text-decoration:none}
 .side .big a:hover{text-decoration:underline}
+.side .mail{display:inline-flex;align-items:center;gap:.45rem;font-weight:700;min-height:44px;word-break:break-all}
 
 footer{background:var(--deep);color:#fff;padding:2.75rem 0 7.5rem}
 footer p{margin:0}
@@ -166,13 +176,23 @@ footer a{color:#fff;text-underline-offset:3px}
 .foot-small{border-top:1px solid rgba(255,255,255,.25);margin-top:2rem;padding-top:1rem;font-size:.875rem;opacity:.85;display:grid;gap:.35rem}
 
 .dock{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:.5rem;padding:.6rem max(.6rem,env(safe-area-inset-right)) calc(.6rem + env(safe-area-inset-bottom)) max(.6rem,env(safe-area-inset-left));background:var(--soil);border-top:4px solid var(--clover)}
-.dock .btn{min-height:50px;padding:.5rem;font-size:1rem}
+.dock .btn{min-height:50px;padding:.5rem;font-size:1rem;gap:.35rem}
+.dock .i{width:18px;height:18px}
 .dock .btn-white{background:transparent}
 
 @media (max-width:759px){
   .site-nav{display:none}
   .site-head .wrap{gap:.75rem}
   .hero .actions .btn{flex:1 1 100%}
+}
+@media (max-width:419px){
+  .head-call .i{display:none}
+  .head-call{padding:.45rem .7rem}
+}
+@media (max-width:380px){
+  .dock .i{display:none}
+  .wordmark{font-size:1.1rem}
+  .head-call{font-size:.95rem}
 }
 @media (min-width:760px){
   .jobs{grid-template-columns:1fr 1fr;column-gap:3rem}
@@ -188,6 +208,7 @@ footer a{color:#fff;text-underline-offset:3px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
+<script src="site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -195,7 +216,7 @@ footer a{color:#fff;text-underline-offset:3px}
 <div class="concept" id="concept">
   <div class="wrap">
     <p>Concept site for Lacy Lawncare, made by Tait Kegans. Not the official site yet.</p>
-    <button class="concept-x" type="button" id="concept-x" aria-label="Dismiss this notice"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    <button class="concept-x" type="button" id="concept-x" aria-label="Dismiss this notice"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
   </div>
 </div>
 <script>try{if(sessionStorage.getItem("conceptDismissed")==="1")document.getElementById("concept").hidden=true;}catch(e){}</script>
@@ -208,7 +229,7 @@ footer a{color:#fff;text-underline-offset:3px}
       <a href="#area">Service area</a>
       <a href="#quote">Get a quote</a>
     </nav>
-    <a class="head-call" href="tel:+14055644233">(405) 564-4233</a>
+    <a class="head-call" href="tel:+14055644233"><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>(405) 564-4233</a>
   </div>
 </header>
 
@@ -221,7 +242,7 @@ footer a{color:#fff;text-underline-offset:3px}
         <p class="status" id="status" aria-live="polite">By appointment. Call or text to set a time.</p>
         <div class="actions">
           <a class="btn btn-quote" href="#quote">Get a quote</a>
-          <a class="btn btn-white" href="tel:+14055644233">Call (405) 564-4233</a>
+          <a class="btn btn-white" href="tel:+14055644233"><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Call (405) 564-4233</a>
         </div>
       </div>
     </div>
@@ -238,10 +259,11 @@ footer a{color:#fff;text-underline-offset:3px}
         <div class="job"><h3 class="wide">Edging and trimming</h3><p>Clean lines along walks, drives and beds.</p></div>
         <div class="job"><h3 class="wide">Trees and bushes</h3><p>Work on the trees and shrubs around your place.</p></div>
         <div class="job"><h3 class="wide">Flower beds</h3><p>Care for the beds around your house or storefront.</p></div>
+        <div class="job"><h3 class="wide">Overseeding and aeration</h3><p>Done in the fall. Ask ahead to get your lawn on the schedule.</p></div>
         <div class="job"><h3 class="wide">Weed treatment advice</h3><p>Ask about the weeds you’re fighting and what to do about them.</p></div>
         <div class="job"><h3 class="wide">Holiday lights</h3><p>Lights put up on your house or business.</p></div>
       </div>
-      <p class="price-note">Prices depend on the yard. Call, text or send a quote request for a price on yours.</p>
+      <p class="price-note">Prices depend on the yard. Call, text, email or send a quote request for a price on yours.</p>
     </div>
   </section>
 
@@ -249,11 +271,11 @@ footer a{color:#fff;text-underline-offset:3px}
     <div class="wrap area-grid">
       <div>
         <h2 class="wide" id="area-h">Serving Stillwater</h2>
-        <p>Lacy Lawncare is owned and run by Corbin. There’s no shop to visit: the work happens at your home or business here in Stillwater.</p>
+        <p>Lacy Lawncare is owned and run by Corbin Lacy. There’s no shop to visit: the work happens at your home or business here in Stillwater.</p>
         <p>Commercial properties too. Ask about your lot.</p>
       </div>
       <ol class="steps">
-        <li><h3 class="wide">Ask for a quote</h3><p>Send the form below, call or text (405) 564-4233.</p></li>
+        <li><h3 class="wide">Ask for a quote</h3><p>Send the form below, call or text (405) 564-4233, or email.</p></li>
         <li><h3 class="wide">Set a time</h3><p>All work is by appointment.</p></li>
         <li><h3 class="wide">Pay once a month</h3><p>You get one bill a month and can pay it online.</p></li>
       </ol>
@@ -265,15 +287,17 @@ footer a{color:#fff;text-underline-offset:3px}
     <div class="wrap quote-grid">
       <div>
         <h2 class="wide" id="quote-h">Get a quote</h2>
-        <p class="intro">Fill this in and tap the button. Your phone opens a text to Lacy Lawncare with everything filled in. Nothing is sent until you hit send.</p>
+        <p class="intro">Fill this in, then choose text or email. Your messages or email app opens with everything filled in. Nothing is sent until you hit send.</p>
         <form id="qform" novalidate>
           <div>
             <label for="q-name">Your name</label>
-            <input type="text" id="q-name" name="name" autocomplete="name" required>
+            <input type="text" id="q-name" name="name" autocomplete="name" required aria-describedby="q-name-err">
+            <p class="field-err" id="q-name-err" hidden></p>
           </div>
           <div>
             <label for="q-addr">Property address <span class="hint">(or nearest cross streets)</span></label>
-            <input type="text" id="q-addr" name="address" autocomplete="street-address" required>
+            <input type="text" id="q-addr" name="address" autocomplete="address-line1" required aria-describedby="q-addr-err">
+            <p class="field-err" id="q-addr-err" hidden></p>
           </div>
           <fieldset>
             <legend>What kind of property?</legend>
@@ -290,6 +314,7 @@ footer a{color:#fff;text-underline-offset:3px}
               <label><input type="checkbox" name="svc" value="Trimming"> Trimming</label>
               <label><input type="checkbox" name="svc" value="Trees and bushes"> Trees and bushes</label>
               <label><input type="checkbox" name="svc" value="Flower beds"> Flower beds</label>
+              <label><input type="checkbox" name="svc" value="Overseeding and aeration (fall)"> Overseeding and aeration (fall)</label>
               <label><input type="checkbox" name="svc" value="Weed treatment advice"> Weed treatment advice</label>
               <label><input type="checkbox" name="svc" value="Holiday lights"> Holiday lights</label>
             </div>
@@ -307,11 +332,14 @@ footer a{color:#fff;text-underline-offset:3px}
             <textarea id="q-notes" name="notes" rows="3" autocomplete="off"></textarea>
           </div>
           <p class="error" id="q-err" role="alert" hidden></p>
-          <div><button class="btn btn-quote" type="submit">Text my quote request</button></div>
+          <div class="submit-row">
+            <button class="btn btn-quote" type="submit" data-route="sms"><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></svg>Text my quote request</button>
+            <button class="btn btn-outline" type="submit" data-route="email"><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>Email it instead</button>
+          </div>
         </form>
         <div class="sent" id="q-sent" hidden tabindex="-1">
-          <h3>Your text is ready</h3>
-          <p>If your messages app didn’t open, copy this and text it to (405) 564-4233, or just call.</p>
+          <h3 id="q-sent-h">Your text is ready</h3>
+          <p>If nothing opened, copy this and text it to (405) 564-4233, email it to lacylawncare17@gmail.com, or just call.</p>
           <label for="q-msg" class="hint">Your message</label>
           <textarea id="q-msg" readonly></textarea>
           <div class="actions">
@@ -325,6 +353,7 @@ footer a{color:#fff;text-underline-offset:3px}
         <h3 class="wide" id="side-h">Rather just talk?</h3>
         <p class="big"><a href="tel:+14055644233">(405) 564-4233</a></p>
         <p>Call or <a href="sms:+14055644233">send a text</a>. Work is by appointment, so you’ll set a time that works for you.</p>
+        <p>Prefer email?<br><a class="mail" href="mailto:lacylawncare17@gmail.com"><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>lacylawncare17@gmail.com</a></p>
       </aside>
     </div>
   </section>
@@ -337,6 +366,7 @@ footer a{color:#fff;text-underline-offset:3px}
         <p class="fname wide" translate="no">Lacy Lawncare</p>
         <p>Serving Stillwater, OK</p>
         <p><a href="tel:+14055644233">(405) 564-4233</a></p>
+        <p><a href="mailto:lacylawncare17@gmail.com">lacylawncare17@gmail.com</a></p>
       </div>
       <div>
         <p>By appointment</p>
@@ -355,60 +385,9 @@ footer a{color:#fff;text-underline-offset:3px}
 
 <nav class="dock" aria-label="Quick actions">
   <a class="btn btn-quote" href="#quote">Get a quote</a>
-  <a class="btn btn-white" href="tel:+14055644233">Call</a>
-  <a class="btn btn-white" href="sms:+14055644233">Text</a>
+  <a class="btn btn-white" href="tel:+14055644233"><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Call</a>
+  <a class="btn btn-white" href="sms:+14055644233"><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></svg>Text</a>
 </nav>
 
-<script>
-(function(){
-  var PHONE="+14055644233";
-  var bar=document.getElementById("concept");
-  document.getElementById("concept-x").addEventListener("click",function(){
-    bar.hidden=true;
-    try{sessionStorage.setItem("conceptDismissed","1");}catch(e){}
-  });
-
-  // No set hours (by appointment). Holiday lights are a listed service: mention them Nov through Jan.
-  try{
-    var m=parseInt(new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",month:"numeric"}).format(new Date()),10);
-    if(m===11||m===12||m===1){
-      document.getElementById("status").textContent="By appointment. Ask about holiday light installs.";
-    }
-  }catch(e){}
-
-  var f=document.getElementById("qform"),err=document.getElementById("q-err"),sent=document.getElementById("q-sent"),msg=document.getElementById("q-msg");
-  function val(n){var el=f.elements[n];return el&&el.value?el.value.trim():"";}
-  function build(){
-    var svc=[].slice.call(f.querySelectorAll('input[name="svc"]:checked')).map(function(i){return i.value;});
-    var lines=["Hi Lacy Lawncare, I’d like a quote.","Name: "+val("name"),"Address: "+val("address"),
-      "Property: "+f.querySelector('input[name="ptype"]:checked').value,
-      "Services: "+(svc.length?svc.join(", "):"Not sure, please advise"),
-      "How often: "+f.querySelector('input[name="freq"]:checked').value];
-    if(val("notes")) lines.push("Notes: "+val("notes"));
-    return lines.join("\n");
-  }
-  window.buildQuoteMessage=build;
-  f.addEventListener("submit",function(e){
-    e.preventDefault();
-    var missing=[];
-    if(!val("name")) missing.push("your name");
-    if(!val("address")) missing.push("the property address");
-    if(missing.length){
-      err.textContent="Add "+missing.join(" and ")+" so we know where to look.";err.hidden=false;
-      (val("name")?f.elements.address:f.elements.name).focus();return;
-    }
-    err.hidden=true;
-    var text=build();
-    msg.value=text;sent.hidden=false;
-    window.location.href="sms:"+PHONE+"?&body="+encodeURIComponent(text);
-  });
-  document.getElementById("q-copy").addEventListener("click",function(){
-    var note=document.getElementById("q-copied");
-    function done(){note.textContent="Copied. Paste it into a text to (405) 564-4233.";}
-    if(navigator.clipboard){navigator.clipboard.writeText(msg.value).then(done,function(){msg.select();document.execCommand("copy");done();});}
-    else{msg.select();document.execCommand("copy");done();}
-  });
-})();
-</script>
 </body>
 </html>
